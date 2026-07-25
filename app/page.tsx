@@ -100,9 +100,6 @@ export default function Home() {
                 <a className="button button-primary" href="#research">
                   Explore my research <span aria-hidden="true">↓</span>
                 </a>
-                <a className="button button-light" href="/Matthias-Chung-CV-2026.pdf">
-                  Download CV <span aria-hidden="true">↓</span>
-                </a>
               </div>
             </div>
 
@@ -168,7 +165,7 @@ export default function Home() {
             </div>
 
             <div className="research-grid">
-              <article className="research-card featured">
+              <article className="research-card research-card-sciml featured">
                 <span className="card-number">01</span>
                 <h3>Scientific machine learning</h3>
                 <p>
@@ -182,7 +179,7 @@ export default function Home() {
                   <span>Surrogate models</span>
                 </div>
               </article>
-              <article className="research-card">
+              <article className="research-card research-card-inverse">
                 <span className="card-number">02</span>
                 <h3>Inverse problems</h3>
                 <p>
@@ -190,8 +187,13 @@ export default function Home() {
                   observations—with applications in imaging and the physical
                   sciences.
                 </p>
+                <div className="mini-tags">
+                  <span>Imaging</span>
+                  <span>Regularization</span>
+                  <span>Uncertainty</span>
+                </div>
               </article>
-              <article className="research-card">
+              <article className="research-card research-card-linear">
                 <span className="card-number">03</span>
                 <h3>Numerical linear algebra</h3>
                 <p>
@@ -199,6 +201,11 @@ export default function Home() {
                   large-scale computation, regularization, and uncertainty
                   quantification.
                 </p>
+                <div className="mini-tags">
+                  <span>Randomized methods</span>
+                  <span>Low-rank models</span>
+                  <span>Optimization</span>
+                </div>
               </article>
             </div>
           </div>
@@ -231,7 +238,7 @@ export default function Home() {
               </article>
               <article>
                 <span className="highlight-year">2024–28</span>
-                <h3>Active collaborative research</h3>
+                <h3>Collaborative research</h3>
                 <p>
                   USDA-supported precision feeding research and an NSF REU in
                   computational mathematics for data science.
@@ -295,17 +302,15 @@ export default function Home() {
                 Before joining Emory in 2022, I was an Associate Professor at
                 Virginia Tech and an Alexander von Humboldt Fellow at TU
                 Berlin. I received my doctorate in mathematics from the
-                University of Lübeck, summa cum laude.
+                University of Lübeck.
               </p>
               <p>
-                Across research and mentoring, I am interested in the same
-                central question: how can mathematical structure help us learn
-                more from data while computing less?
+                The most interesting scientific problems live in the gap
+                between what we can observe and what we hope to know. I build
+                mathematical tools for crossing that gap—without losing the
+                structure that makes the answer meaningful.
               </p>
               <div className="about-links">
-                <a href="/Matthias-Chung-CV-2026.pdf">
-                  Curriculum vitae <span aria-hidden="true">↓</span>
-                </a>
                 <a
                   href="https://www.math.emory.edu/~mchun45/"
                   target="_blank"
