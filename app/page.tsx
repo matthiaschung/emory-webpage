@@ -304,12 +304,10 @@ export default function Home() {
                 Berlin. I received my doctorate in mathematics from the
                 University of Lübeck.
               </p>
-              <p>
-                The most interesting scientific problems live in the gap
-                between what we can observe and what we hope to know. I build
-                mathematical tools for crossing that gap—without losing the
-                structure that makes the answer meaningful.
-              </p>
+              <blockquote className="about-quote">
+                <p>“Seek simplicity, and distrust it.”</p>
+                <cite>Alfred North Whitehead</cite>
+              </blockquote>
               <div className="about-links">
                 <a
                   href="https://www.math.emory.edu/~mchun45/"
