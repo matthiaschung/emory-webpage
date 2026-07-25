@@ -281,7 +281,7 @@ h1 em {
 
 .portrait-wrap {
   position: relative;
-  width: 195px;
+  width: 230px;
   max-width: 100%;
   justify-self: end;
 }
@@ -523,17 +523,35 @@ h1 em {
   border-top: 5px solid var(--emory-gold);
 }
 
-.card-number {
+.card-topline {
   margin-bottom: auto;
-  align-self: flex-start;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.card-number,
+.card-page-status {
   padding: 3px 7px;
   border: 1px solid rgba(0, 40, 120, 0.12);
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.78);
+}
+
+.card-number {
   color: var(--emory-blue);
   font-family: var(--serif);
   font-size: 14px;
   font-weight: 600;
+}
+
+.card-page-status {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
 }
 
 .research-card h3 {
@@ -808,13 +826,13 @@ footer a:hover {
 
   .hero-grid {
     min-height: 340px;
-    grid-template-columns: minmax(0, 1fr) 160px;
+    grid-template-columns: minmax(0, 1fr) 210px;
     gap: 28px;
     padding-block: 20px 24px;
   }
 
   .portrait-wrap {
-    width: 160px;
+    width: 210px;
     justify-self: end;
   }
 
@@ -898,9 +916,13 @@ footer a:hover {
 
   .hero-grid {
     min-height: 330px;
-    grid-template-columns: minmax(0, 1fr) 120px;
+    grid-template-columns: minmax(0, 1fr) 150px;
     gap: 18px;
     padding-block: 18px 22px;
+  }
+
+  .portrait-wrap {
+    width: 150px;
   }
 
   h1 {

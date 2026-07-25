@@ -167,7 +167,12 @@ export default function Home() {
 
             <div className="research-grid">
               <article className="research-card research-card-sciml featured">
-                <span className="card-number">01</span>
+                <div className="card-topline">
+                  <span className="card-number">01</span>
+                  <span className="card-page-status">
+                    Research page (coming soon)
+                  </span>
+                </div>
                 <h3>Scientific machine learning</h3>
                 <p>
                   Model-aware learning methods that respect physical
@@ -177,11 +182,15 @@ export default function Home() {
                 <div className="mini-tags">
                   <span>Latent Twins</span>
                   <span>Autoencoders</span>
-                  <span>Surrogate models</span>
                 </div>
               </article>
               <article className="research-card research-card-inverse">
-                <span className="card-number">02</span>
+                <div className="card-topline">
+                  <span className="card-number">02</span>
+                  <span className="card-page-status">
+                    Research page (coming soon)
+                  </span>
+                </div>
                 <h3>Inverse problems</h3>
                 <p>
                   Fast and robust inference from indirect, incomplete, or noisy
@@ -195,7 +204,12 @@ export default function Home() {
                 </div>
               </article>
               <article className="research-card research-card-linear">
-                <span className="card-number">03</span>
+                <div className="card-topline">
+                  <span className="card-number">03</span>
+                  <span className="card-page-status">
+                    Research page (coming soon)
+                  </span>
+                </div>
                 <h3>Numerical linear algebra</h3>
                 <p>
                   Randomized and structure-exploiting algorithms for
