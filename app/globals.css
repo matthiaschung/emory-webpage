@@ -288,6 +288,9 @@ h1 em {
 
 .portrait-frame {
   position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
   background: var(--emory-blue);
   padding: 9px;
   border-radius: 50%;
@@ -305,7 +308,8 @@ h1 em {
 
 .portrait-frame img {
   width: 100%;
-  aspect-ratio: 1;
+  height: 100%;
+  max-width: none;
   object-fit: cover;
   object-position: center 23%;
   border-radius: 50%;
@@ -803,15 +807,15 @@ footer a:hover {
   }
 
   .hero-grid {
-    min-height: auto;
-    grid-template-columns: 1fr;
-    gap: 36px;
-    padding-block: 48px 52px;
+    min-height: 340px;
+    grid-template-columns: minmax(0, 1fr) 160px;
+    gap: 28px;
+    padding-block: 20px 24px;
   }
 
   .portrait-wrap {
-    width: min(205px, calc(100% - 30px));
-    justify-self: center;
+    width: 160px;
+    justify-self: end;
   }
 
   .latent-grid,
@@ -893,7 +897,10 @@ footer a:hover {
   }
 
   .hero-grid {
-    padding-block: 42px 50px;
+    min-height: 330px;
+    grid-template-columns: minmax(0, 1fr) 120px;
+    gap: 18px;
+    padding-block: 18px 22px;
   }
 
   h1 {
@@ -914,6 +921,7 @@ footer a:hover {
   }
 
   .portrait-note {
+    display: none;
     margin-left: 0;
   }
 

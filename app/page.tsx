@@ -108,8 +108,8 @@ export default function Home() {
                 <img
                   src="/tiaHeadshot.jpeg"
                   alt="Portrait of Matthias Chung"
-                  width="560"
-                  height="680"
+                  width="750"
+                  height="750"
                 />
               </div>
               <div className="portrait-note">
