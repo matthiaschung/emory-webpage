@@ -181,12 +181,12 @@ nav .latent-link {
 .hero-grid {
   position: relative;
   z-index: 1;
-  min-height: 410px;
+  min-height: 360px;
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) 240px;
+  grid-template-columns: minmax(0, 1.35fr) 205px;
   align-items: center;
-  gap: clamp(36px, 5vw, 62px);
-  padding-block: 26px 30px;
+  gap: clamp(32px, 4vw, 52px);
+  padding-block: 18px 22px;
 }
 
 .kicker {
@@ -218,7 +218,7 @@ h3 {
 h1 {
   margin-bottom: 18px;
   font-family: var(--serif);
-  font-size: clamp(48px, 5.4vw, 70px);
+  font-size: clamp(44px, 5vw, 62px);
   line-height: 0.98;
   letter-spacing: -0.045em;
   font-weight: 600;
@@ -231,11 +231,11 @@ h1 em {
 
 .intro {
   max-width: 650px;
-  margin-bottom: 24px;
+  margin-bottom: 20px;
   color: #414b5c;
   font-family: var(--serif);
-  font-size: clamp(18px, 1.7vw, 21px);
-  line-height: 1.48;
+  font-size: clamp(17px, 1.55vw, 20px);
+  line-height: 1.42;
 }
 
 .actions {
@@ -281,7 +281,7 @@ h1 em {
 
 .portrait-wrap {
   position: relative;
-  width: 230px;
+  width: 195px;
   max-width: 100%;
   justify-self: end;
 }
@@ -316,7 +316,7 @@ h1 em {
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  margin: 18px 0 0;
+  margin: 14px 0 0;
   color: var(--muted);
   font-size: 12px;
   line-height: 1.55;
@@ -810,7 +810,7 @@ footer a:hover {
   }
 
   .portrait-wrap {
-    width: min(230px, calc(100% - 30px));
+    width: min(205px, calc(100% - 30px));
     justify-self: center;
   }
 
