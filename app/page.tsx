@@ -115,6 +115,7 @@ export default function Home() {
               <div className="portrait-note">
                 <span className="note-rule" />
                 <p>
+                  <strong>Matthias “Tia” Chung</strong>
                   Associate Professor
                   <br />
                   Department of Mathematics

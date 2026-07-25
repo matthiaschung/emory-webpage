@@ -18,7 +18,10 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: "Matthias Chung | Mathematics at Emory University",
     description,
-    icons: { icon: "/favicon.svg" },
+    icons: {
+      icon: [{ url: "/favicon-tia.svg", type: "image/svg+xml" }],
+      shortcut: "/favicon-tia.svg"
+    },
     openGraph: {
       title: "Matthias Chung | Mathematics at Emory University",
       description,
