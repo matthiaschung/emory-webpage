@@ -166,12 +166,17 @@ export default function OffTopicPage() {
           <div className="shell sourdough-hero-grid">
             <div className="sourdough-copy">
               <p className="kicker">Off-Topic · Low-mess baking</p>
-              <h1 className="equation-title">
-                <span className="roman">sourdough bread</span>
-                <sup>⋆</sup> = argmin
-                <sub className="roman">sourdough bread</sub>{" "}
-                effort(<span className="roman">sourdough bread</span>)
-              </h1>
+              <div
+                className="equation-title"
+                aria-label="s hat equals arg min over s of e of s, where s is sourdough bread and e is effort"
+              >
+                <span className="equation-line">
+                  ŝ = arg min<sub>s</sub> e(s)
+                </span>
+                <span className="equation-where">
+                  where s = sourdough bread and e = effort
+                </span>
+              </div>
               <div className="formula-card" aria-label="Minimize sourdough effort">
                 <span className="formula-box">
                   min<sub>sourdough</sub> <span aria-hidden="true">;</span>{" "}
@@ -330,7 +335,7 @@ export default function OffTopicPage() {
             <a className="wordmark footer-wordmark" href="/">
               <span>Matthias</span> Chung
             </a>
-            <p>Associate Professor of Mathematics</p>
+            <p>Professor of Mathematics</p>
           </div>
           <div>
             <h2>Contact</h2>

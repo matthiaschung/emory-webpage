@@ -13,7 +13,7 @@ export async function generateMetadata(): Promise<Metadata> {
     (host.startsWith("localhost") ? "http" : "https");
   const imageUrl = `${protocol}://${host}/og.png`;
   const description =
-    "Matthias Chung is an Associate Professor of Mathematics at Emory University working in scientific machine learning, inverse problems, and numerical linear algebra.";
+    "Matthias Chung is a Professor of Mathematics at Emory University working in scientific machine learning, inverse problems, and numerical linear algebra.";
 
   return {
     title: "Matthias Chung | Mathematics at Emory University",

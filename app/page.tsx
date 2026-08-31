@@ -97,7 +97,7 @@ export default function Home() {
                 <em>data and models.</em>
               </h1>
               <p className="intro">
-                I am an Associate Professor of Mathematics at Emory University.
+                I am a Professor of Mathematics at Emory University.
                 My research connects scientific machine learning, inverse
                 problems, and numerical linear algebra to make complex systems
                 more understandable and computable.
@@ -122,7 +122,7 @@ export default function Home() {
                 <span className="note-rule" />
                 <p>
                   <strong>Matthias “Tia” Chung</strong>
-                  Associate Professor
+                  Professor
                   <br />
                   Department of Mathematics
                 </p>
@@ -349,7 +349,7 @@ export default function Home() {
             <a className="wordmark footer-wordmark" href="#top">
               <span>Matthias</span> Chung
             </a>
-            <p>Associate Professor of Mathematics</p>
+            <p>Professor of Mathematics</p>
           </div>
           <div>
             <h2>Contact</h2>

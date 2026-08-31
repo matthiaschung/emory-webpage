@@ -861,25 +861,26 @@ h1 em {
 }
 
 .equation-title {
+  display: grid;
+  gap: 8px;
   font-size: clamp(35px, 4.5vw, 58px);
   line-height: 1.04;
 }
 
-.equation-title .roman {
-  font-style: normal;
+.equation-line {
+  font-family: var(--serif);
+  font-weight: 600;
 }
 
-.equation-title sub {
-  display: inline-block;
-  max-width: 100%;
-  font-size: 0.32em;
-  line-height: 1.1;
-  white-space: nowrap;
+.equation-line sub {
+  font-size: 0.42em;
 }
 
-.equation-title sup {
+.equation-where {
   color: var(--bread);
-  font-size: 0.52em;
+  font-family: var(--serif);
+  font-size: clamp(20px, 2.2vw, 29px);
+  line-height: 1.25;
 }
 
 .formula-card {
