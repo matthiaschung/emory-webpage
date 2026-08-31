@@ -310,7 +310,7 @@
         color: var(--emory-blue-deep);
       }
 
-      .sourdough-hero {
+      .-hero {
         position: relative;
         overflow: hidden;
         background:
@@ -318,7 +318,7 @@
           linear-gradient(135deg, #fffefa 0%, #f5f2e9 100%);
       }
 
-      .sourdough-hero::after {
+      .-hero::after {
         content: "";
         position: absolute;
         inset: auto -140px 0 auto;
@@ -329,7 +329,7 @@
         pointer-events: none;
       }
 
-      .sourdough-hero-grid {
+      .-hero-grid {
         position: relative;
         z-index: 1;
         min-height: 520px;
@@ -379,7 +379,7 @@
         padding: 8px 13px 10px;
       }
 
-      .sourdough-illustration {
+      .-illustration {
         margin: 0;
         border: 1px solid rgba(0, 40, 120, 0.16);
         background: white;
@@ -387,7 +387,7 @@
         box-shadow: 16px 16px 0 var(--emory-gold);
       }
 
-      .sourdough-illustration img {
+      .-illustration img {
         width: 100%;
         aspect-ratio: 3 / 2;
         object-fit: cover;
@@ -399,7 +399,7 @@
         gap: 12px;
       }
 
-      .sourdough-summary {
+      .-summary {
         background: white;
       }
 
@@ -677,7 +677,7 @@
           flex: 0 0 auto;
         }
 
-        .sourdough-hero-grid,
+        .-hero-grid,
         .philosophy-grid {
           grid-template-columns: 1fr;
           min-height: auto;
@@ -829,7 +829,7 @@
             <div class="formula-card" aria-label="Minimize sourdough effort">
               <span class="formula-box">
                 min<sub>sourdough</sub>
-                <span aria-hidden="true">;</span> effort(sourdough)
+                <span aria-hidden="true"> </span> effort(sourdough)
               </span>
             </div>
             <div class="actions">
