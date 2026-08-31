@@ -140,6 +140,11 @@ nav > a:hover {
   border-color: var(--emory-gold);
 }
 
+nav > a.active-nav {
+  color: var(--emory-blue);
+  border-color: var(--emory-gold);
+}
+
 nav .latent-link {
   display: flex;
   align-items: center;
@@ -277,6 +282,16 @@ h1 em {
 
 .button-light:hover {
   background: white;
+}
+
+.button-gold {
+  border-color: var(--emory-gold);
+  background: var(--emory-gold);
+  color: var(--emory-blue-deep);
+}
+
+.button-gold:hover {
+  background: var(--emory-gold-soft);
 }
 
 .portrait-wrap {
@@ -758,6 +773,324 @@ h1 em {
   border-bottom: 1px solid var(--emory-gold);
 }
 
+.sourdough-page {
+  --bread: #b35c1e;
+  --bread-deep: #71360f;
+  --herb: #2f6a4f;
+  background: var(--paper);
+}
+
+.sourdough-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 18% 85%, rgba(255, 184, 28, 0.2), transparent 28%),
+    linear-gradient(135deg, #fffefa 0%, #f5f2e9 100%);
+}
+
+.sourdough-hero::after {
+  content: "";
+  position: absolute;
+  inset: auto -140px 0 auto;
+  width: 46vw;
+  height: 100%;
+  background: linear-gradient(145deg, rgba(0, 40, 120, 0.08), transparent 64%);
+  clip-path: polygon(24% 0, 100% 0, 100% 100%, 0 100%);
+  pointer-events: none;
+}
+
+.sourdough-hero-grid {
+  position: relative;
+  z-index: 1;
+  min-height: 520px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(320px, 1.1fr);
+  align-items: center;
+  gap: clamp(34px, 5vw, 72px);
+  padding-block: 58px 64px;
+}
+
+.sourdough-copy h1 {
+  max-width: 620px;
+}
+
+.formula-card {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 7px;
+  margin: 0 0 20px;
+  padding: 14px 18px;
+  border: 1px solid rgba(0, 40, 120, 0.18);
+  background: rgba(255, 255, 255, 0.82);
+  color: var(--emory-blue-deep);
+  font-family: var(--serif);
+  font-size: clamp(22px, 2.3vw, 31px);
+  line-height: 1.1;
+  box-shadow: 8px 8px 0 rgba(255, 184, 28, 0.34);
+}
+
+.formula-box {
+  border: 2px solid var(--emory-blue);
+  padding: 8px 13px 10px;
+}
+
+.formula-card sub {
+  font-size: 0.48em;
+}
+
+.sourdough-illustration {
+  margin: 0;
+  border: 1px solid rgba(0, 40, 120, 0.16);
+  background: white;
+  padding: 9px;
+  box-shadow: 16px 16px 0 var(--emory-gold);
+}
+
+.sourdough-illustration img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.sourdough-summary {
+  background: white;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.85fr;
+  gap: 16px;
+}
+
+.summary-grid article {
+  padding: 30px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.summary-grid h2 {
+  margin-bottom: 18px;
+  font-family: var(--serif);
+  font-size: 28px;
+  line-height: 1.1;
+}
+
+.summary-grid h3 {
+  margin: 22px 0 10px;
+  color: var(--emory-blue);
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.summary-grid ul {
+  margin: 0;
+  padding-left: 19px;
+}
+
+.summary-grid li {
+  margin-bottom: 9px;
+  color: #414b5c;
+}
+
+.summary-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 20px;
+  border-radius: 50%;
+  background: var(--emory-blue);
+  color: white;
+  font-family: var(--serif);
+  font-weight: 600;
+}
+
+.inline-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 !important;
+  list-style: none;
+}
+
+.inline-list li {
+  margin: 0;
+  border: 1px solid rgba(47, 106, 79, 0.28);
+  border-radius: 999px;
+  padding: 5px 10px;
+  background: rgba(47, 106, 79, 0.08);
+  color: var(--herb);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.quick-method {
+  border-top: 5px solid var(--emory-gold) !important;
+}
+
+.quick-method p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.45;
+}
+
+.recipe-section {
+  background: var(--cream);
+}
+
+.step-list {
+  display: grid;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step-card {
+  display: grid;
+  grid-template-columns: minmax(160px, 0.28fr) minmax(0, 1fr);
+  gap: 24px;
+  padding: 26px;
+  border: 1px solid var(--line);
+  background: white;
+}
+
+.step-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.step-heading span {
+  flex: 0 0 auto;
+  color: var(--bread);
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.step-heading h3 {
+  margin: 2px 0 0;
+  font-family: var(--serif);
+  font-size: clamp(24px, 2.2vw, 33px);
+  line-height: 1.05;
+}
+
+.instruction-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.instruction-panel {
+  padding: 19px 20px;
+  border-left: 5px solid;
+}
+
+.instruction-panel strong {
+  display: block;
+  margin-bottom: 11px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.instruction-panel p {
+  margin-bottom: 11px;
+  color: #354052;
+  font-size: 15px;
+}
+
+.instruction-panel p:last-child {
+  margin-bottom: 0;
+}
+
+.bake-list ul {
+  margin: -2px 0 0;
+  padding-left: 20px;
+}
+
+.bake-list li {
+  margin-bottom: 6px;
+  color: #354052;
+  font-size: 15px;
+}
+
+.do-panel {
+  border-color: var(--emory-blue);
+  background: rgba(0, 40, 120, 0.06);
+}
+
+.do-panel strong {
+  color: var(--emory-blue);
+}
+
+.tip-panel {
+  border-color: var(--emory-gold);
+  background: rgba(255, 184, 28, 0.15);
+}
+
+.tip-panel strong {
+  color: var(--bread-deep);
+}
+
+.philosophy {
+  color: white;
+  background:
+    linear-gradient(90deg, rgba(0, 40, 120, 0.97), rgba(6, 28, 70, 0.99)),
+    var(--emory-blue);
+}
+
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: clamp(42px, 7vw, 100px);
+}
+
+.philosophy h2 {
+  margin: 0;
+  color: white;
+  font-family: var(--serif);
+  font-size: clamp(38px, 4.5vw, 58px);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+
+.philosophy-copy {
+  color: #dbe5fb;
+  font-family: var(--serif);
+  font-size: 19px;
+}
+
+.philosophy-mantra {
+  color: white;
+  font-size: clamp(23px, 2.6vw, 34px);
+  line-height: 1.24;
+}
+
+.formula-card-dark {
+  display: flex;
+  margin: 28px 0;
+  border-color: rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  box-shadow: 8px 8px 0 rgba(255, 184, 28, 0.55);
+}
+
+.subject-line {
+  color: var(--emory-gold-soft);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
 footer {
   padding-top: 76px;
   background: #071329;
@@ -838,9 +1171,28 @@ footer a:hover {
   }
 
   .latent-grid,
-  .about-grid {
+  .about-grid,
+  .philosophy-grid {
     grid-template-columns: 1fr;
     gap: 36px;
+  }
+
+  .sourdough-hero-grid {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding-block: 42px 54px;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .quick-method {
+    grid-column: 1 / -1;
+  }
+
+  .step-card {
+    grid-template-columns: 1fr;
   }
 
   .section-heading {
@@ -958,6 +1310,29 @@ footer a:hover {
 
   .research-grid {
     grid-template-columns: 1fr;
+  }
+
+  .sourdough-hero::after {
+    display: none;
+  }
+
+  .sourdough-illustration {
+    box-shadow: 10px 10px 0 var(--emory-gold);
+  }
+
+  .summary-grid,
+  .instruction-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-grid article,
+  .step-card {
+    padding: 22px;
+  }
+
+  .formula-card {
+    width: 100%;
+    font-size: 22px;
   }
 
   .research-card.featured {

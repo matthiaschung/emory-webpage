@@ -75,6 +75,7 @@ export default function Home() {
             </a>
             <a href="#research">Research</a>
             <a href="#publications">Publications</a>
+            <a href="/off-topic">Off-Topic</a>
             <a href="#about">About</a>
           </nav>
         </div>
