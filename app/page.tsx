@@ -75,8 +75,13 @@ export default function Home() {
             </a>
             <a href="#research">Research</a>
             <a href="#publications">Publications</a>
-            <a href="/off-topic">Off-Topic</a>
-            <a href="#about">About</a>
+            <div className="nav-menu">
+              <a href="#about">About</a>
+              <div className="nav-submenu" aria-label="About submenu">
+                <a href="#about">About Matthias</a>
+                <a href="/off-topic">Off-Topic</a>
+              </div>
+            </div>
           </nav>
         </div>
       </header>

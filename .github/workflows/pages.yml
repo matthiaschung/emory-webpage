@@ -34,6 +34,7 @@ jobs:
           mkdir _site
           cp index.html _site/index.html
           cp -R public _site/public
+          cp -R off-topic _site/off-topic
           touch _site/.nojekyll
 
       - name: Upload website

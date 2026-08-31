@@ -129,20 +129,66 @@ nav {
   font-weight: 500;
 }
 
-nav > a {
+nav > a,
+.nav-menu > a {
   padding: 9px 0;
   border-bottom: 2px solid transparent;
   transition: color 160ms ease, border-color 160ms ease;
 }
 
-nav > a:hover {
+nav > a:hover,
+.nav-menu:hover > a,
+.nav-menu:focus-within > a {
   color: var(--emory-blue);
   border-color: var(--emory-gold);
 }
 
-nav > a.active-nav {
+nav > a.active-nav,
+.nav-menu > a.active-nav {
   color: var(--emory-blue);
   border-color: var(--emory-gold);
+}
+
+.nav-menu {
+  position: relative;
+  padding-block: 9px;
+}
+
+.nav-submenu {
+  position: absolute;
+  top: calc(100% - 2px);
+  right: 0;
+  min-width: 178px;
+  display: grid;
+  gap: 2px;
+  padding: 8px;
+  border: 1px solid rgba(0, 40, 120, 0.15);
+  background: rgba(255, 254, 250, 0.98);
+  box-shadow: 0 18px 44px rgba(6, 28, 70, 0.12);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(6px);
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+
+.nav-menu:hover .nav-submenu,
+.nav-menu:focus-within .nav-submenu {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.nav-submenu a {
+  padding: 8px 10px;
+  color: var(--ink);
+  font-size: 13px;
+}
+
+.nav-submenu a:hover,
+.nav-submenu a:focus-visible,
+.nav-submenu a.active-nav {
+  background: rgba(255, 184, 28, 0.16);
+  color: var(--emory-blue);
 }
 
 nav .latent-link {
@@ -814,6 +860,28 @@ h1 em {
   max-width: 620px;
 }
 
+.equation-title {
+  font-size: clamp(35px, 4.5vw, 58px);
+  line-height: 1.04;
+}
+
+.equation-title .roman {
+  font-style: normal;
+}
+
+.equation-title sub {
+  display: inline-block;
+  max-width: 100%;
+  font-size: 0.32em;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.equation-title sup {
+  color: var(--bread);
+  font-size: 0.52em;
+}
+
 .formula-card {
   display: inline-flex;
   flex-direction: column;
@@ -1158,6 +1226,10 @@ footer a:hover {
     padding-bottom: 4px;
   }
 
+  .nav-menu {
+    flex: 0 0 auto;
+  }
+
   .hero-grid {
     min-height: 340px;
     grid-template-columns: minmax(0, 1fr) 210px;
@@ -1333,6 +1405,10 @@ footer a:hover {
   .formula-card {
     width: 100%;
     font-size: 22px;
+  }
+
+  .equation-title {
+    font-size: 36px;
   }
 
   .research-card.featured {

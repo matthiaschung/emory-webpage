@@ -1,0 +1,1176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Off-Topic | Low-Effort Sourdough Bread</title>
+    <meta
+      name="description"
+      content="Easy, Low-Mess Sourdough Bread: a simple method for delicious bread with minimal mess and minimal effort."
+    />
+    <link rel="icon" href="../public/favicon-tia.svg" type="image/svg+xml" />
+    <script>
+      window.MathJax = {
+        tex: { inlineMath: [["$", "$"], ["\\(", "\\)"]] },
+        svg: { fontCache: "global" }
+      };
+    </script>
+    <script
+      async
+      src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"
+    ></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;1,500&family=Work+Sans:wght@400;500;600;700&display=swap");
+
+      :root {
+        --emory-blue: #002878;
+        --emory-blue-deep: #061c46;
+        --emory-blue-bright: #0c4da2;
+        --emory-gold: #ffb81c;
+        --emory-gold-soft: #ffd678;
+        --cream: #f7f5ef;
+        --paper: #fffefa;
+        --ink: #111b2d;
+        --muted: #5f6877;
+        --line: #d9d9d3;
+        --bread: #b35c1e;
+        --bread-deep: #71360f;
+        --herb: #2f6a4f;
+        --serif: "Spectral", Georgia, "Times New Roman", serif;
+        --sans: "Work Sans", Avenir, "Segoe UI", Arial, sans-serif;
+        --shell: 1180px;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 120px;
+      }
+
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--sans);
+        font-size: 16px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      a:focus-visible {
+        outline: 3px solid var(--emory-gold);
+        outline-offset: 4px;
+      }
+
+      img {
+        display: block;
+        max-width: 100%;
+      }
+
+      .shell {
+        width: min(var(--shell), calc(100% - 48px));
+        margin-inline: auto;
+      }
+
+      .skip-link {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        z-index: 100;
+        transform: translateY(-160%);
+        background: white;
+        color: var(--emory-blue);
+        padding: 10px 16px;
+        font-weight: 600;
+      }
+
+      .skip-link:focus {
+        transform: translateY(0);
+      }
+
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 50;
+        background: rgba(255, 254, 250, 0.96);
+        border-bottom: 1px solid rgba(0, 40, 120, 0.15);
+        backdrop-filter: blur(14px);
+      }
+
+      .emory-bar {
+        background: var(--emory-blue-deep);
+        color: white;
+        font-size: 12px;
+        letter-spacing: 0.04em;
+      }
+
+      .emory-bar .shell {
+        min-height: 32px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+
+      .emory-bar a {
+        color: var(--emory-gold-soft);
+        font-weight: 600;
+      }
+
+      .nav-shell {
+        min-height: 82px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 32px;
+      }
+
+      .wordmark {
+        font-family: var(--serif);
+        font-size: 24px;
+        font-weight: 600;
+        letter-spacing: -0.02em;
+        white-space: nowrap;
+      }
+
+      .wordmark span {
+        color: var(--emory-blue);
+      }
+
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        font-size: 14px;
+        font-weight: 500;
+      }
+
+      nav > a,
+      .nav-menu > a {
+        padding: 9px 0;
+        border-bottom: 2px solid transparent;
+        transition: color 160ms ease, border-color 160ms ease;
+      }
+
+      nav > a:hover,
+      .nav-menu:hover > a,
+      .nav-menu:focus-within > a {
+        color: var(--emory-blue);
+        border-color: var(--emory-gold);
+      }
+
+      .nav-menu {
+        position: relative;
+        padding-block: 9px;
+      }
+
+      .nav-submenu {
+        position: absolute;
+        top: calc(100% - 2px);
+        right: 0;
+        min-width: 178px;
+        display: grid;
+        gap: 2px;
+        padding: 8px;
+        border: 1px solid rgba(0, 40, 120, 0.15);
+        background: rgba(255, 254, 250, 0.98);
+        box-shadow: 0 18px 44px rgba(6, 28, 70, 0.12);
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(6px);
+        transition: opacity 160ms ease, transform 160ms ease;
+      }
+
+      .nav-menu:hover .nav-submenu,
+      .nav-menu:focus-within .nav-submenu {
+        opacity: 1;
+        pointer-events: auto;
+        transform: translateY(0);
+      }
+
+      .nav-submenu a {
+        padding: 8px 10px;
+        color: var(--ink);
+        font-size: 13px;
+      }
+
+      .nav-submenu a:hover,
+      .nav-submenu a:focus-visible,
+      .nav-submenu a.active-nav {
+        background: rgba(255, 184, 28, 0.16);
+        color: var(--emory-blue);
+      }
+
+      nav .latent-link {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        color: var(--emory-blue);
+        font-weight: 600;
+      }
+
+      .latent-link span {
+        border-radius: 999px;
+        background: var(--emory-gold);
+        color: var(--emory-blue-deep);
+        padding: 3px 8px;
+        font-size: 9px;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+      }
+
+      .kicker {
+        margin: 0 0 18px;
+        color: var(--emory-blue-bright);
+        font-size: 12px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.16em;
+      }
+
+      .kicker.light {
+        color: var(--emory-gold-soft);
+      }
+
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+
+      h1,
+      h2,
+      h3 {
+        text-wrap: balance;
+      }
+
+      .section {
+        padding: 106px 0;
+      }
+
+      .section-heading {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(280px, 0.65fr);
+        gap: 70px;
+        align-items: end;
+        margin-bottom: 54px;
+      }
+
+      .section-heading h2 {
+        margin: 0;
+        font-family: var(--serif);
+        font-size: clamp(38px, 4.5vw, 58px);
+        line-height: 1.08;
+        letter-spacing: -0.035em;
+      }
+
+      .section-heading > p {
+        margin: 0 0 4px;
+        color: var(--muted);
+        font-size: 17px;
+      }
+
+      .button {
+        min-height: 50px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        padding: 12px 19px;
+        border: 1px solid var(--emory-blue);
+        font-size: 13px;
+        font-weight: 600;
+        transition: transform 160ms ease, background 160ms ease, color 160ms ease;
+      }
+
+      .button:hover {
+        transform: translateY(-2px);
+      }
+
+      .button-primary {
+        background: var(--emory-blue);
+        color: white;
+      }
+
+      .button-primary:hover {
+        background: var(--emory-blue-deep);
+      }
+
+      .button-light {
+        background: transparent;
+        color: var(--emory-blue);
+      }
+
+      .button-light:hover {
+        background: white;
+      }
+
+      .button-gold {
+        border-color: var(--emory-gold);
+        background: var(--emory-gold);
+        color: var(--emory-blue-deep);
+      }
+
+      .sourdough-hero {
+        position: relative;
+        overflow: hidden;
+        background:
+          radial-gradient(circle at 18% 85%, rgba(255, 184, 28, 0.2), transparent 28%),
+          linear-gradient(135deg, #fffefa 0%, #f5f2e9 100%);
+      }
+
+      .sourdough-hero::after {
+        content: "";
+        position: absolute;
+        inset: auto -140px 0 auto;
+        width: 46vw;
+        height: 100%;
+        background: linear-gradient(145deg, rgba(0, 40, 120, 0.08), transparent 64%);
+        clip-path: polygon(24% 0, 100% 0, 100% 100%, 0 100%);
+        pointer-events: none;
+      }
+
+      .sourdough-hero-grid {
+        position: relative;
+        z-index: 1;
+        min-height: 520px;
+        display: grid;
+        grid-template-columns: minmax(0, 0.9fr) minmax(320px, 1.1fr);
+        align-items: center;
+        gap: clamp(34px, 5vw, 72px);
+        padding-block: 58px 64px;
+      }
+
+      .equation-title {
+        max-width: 650px;
+        margin-bottom: 18px;
+        font-family: var(--serif);
+        font-size: clamp(35px, 4.5vw, 58px);
+        line-height: 1.04;
+        letter-spacing: -0.035em;
+        font-weight: 600;
+      }
+
+      .intro {
+        max-width: 650px;
+        margin-bottom: 20px;
+        color: #414b5c;
+        font-family: var(--serif);
+        font-size: clamp(20px, 2vw, 26px);
+        line-height: 1.35;
+      }
+
+      .formula-card {
+        display: inline-flex;
+        flex-direction: column;
+        gap: 7px;
+        margin: 0 0 20px;
+        padding: 14px 18px;
+        border: 1px solid rgba(0, 40, 120, 0.18);
+        background: rgba(255, 255, 255, 0.82);
+        color: var(--emory-blue-deep);
+        font-family: var(--serif);
+        font-size: clamp(22px, 2.3vw, 31px);
+        line-height: 1.1;
+        box-shadow: 8px 8px 0 rgba(255, 184, 28, 0.34);
+      }
+
+      .formula-box {
+        border: 2px solid var(--emory-blue);
+        padding: 8px 13px 10px;
+      }
+
+      .sourdough-illustration {
+        margin: 0;
+        border: 1px solid rgba(0, 40, 120, 0.16);
+        background: white;
+        padding: 9px;
+        box-shadow: 16px 16px 0 var(--emory-gold);
+      }
+
+      .sourdough-illustration img {
+        width: 100%;
+        aspect-ratio: 3 / 2;
+        object-fit: cover;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .sourdough-summary {
+        background: white;
+      }
+
+      .summary-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr 0.85fr;
+        gap: 16px;
+      }
+
+      .summary-grid article {
+        padding: 30px;
+        border: 1px solid var(--line);
+        background: var(--paper);
+      }
+
+      .summary-grid h2 {
+        margin-bottom: 18px;
+        font-family: var(--serif);
+        font-size: 28px;
+        line-height: 1.1;
+      }
+
+      .summary-grid ul {
+        margin: 0;
+        padding-left: 19px;
+      }
+
+      .summary-grid li {
+        margin-bottom: 9px;
+        color: #414b5c;
+      }
+
+      .summary-icon {
+        display: inline-grid;
+        place-items: center;
+        width: 34px;
+        height: 34px;
+        margin-bottom: 20px;
+        border-radius: 50%;
+        background: var(--emory-blue);
+        color: white;
+        font-family: var(--serif);
+        font-weight: 600;
+      }
+
+      .quick-method {
+        border-top: 5px solid var(--emory-gold) !important;
+      }
+
+      .quick-method p {
+        margin-bottom: 0;
+        color: var(--muted);
+        font-family: var(--serif);
+        font-size: 19px;
+        line-height: 1.45;
+      }
+
+      .recipe-section {
+        background: var(--cream);
+      }
+
+      .step-list {
+        display: grid;
+        gap: 18px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .step-card {
+        display: grid;
+        grid-template-columns: minmax(160px, 0.28fr) minmax(0, 1fr);
+        gap: 24px;
+        padding: 26px;
+        border: 1px solid var(--line);
+        background: white;
+      }
+
+      .step-heading {
+        display: flex;
+        align-items: flex-start;
+        gap: 15px;
+      }
+
+      .step-heading span {
+        flex: 0 0 auto;
+        color: var(--bread);
+        font-family: var(--serif);
+        font-size: 20px;
+        font-weight: 600;
+      }
+
+      .step-heading h3 {
+        margin: 2px 0 0;
+        font-family: var(--serif);
+        font-size: clamp(24px, 2.2vw, 33px);
+        line-height: 1.05;
+      }
+
+      .instruction-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px;
+      }
+
+      .instruction-panel {
+        padding: 19px 20px;
+        border-left: 5px solid;
+      }
+
+      .instruction-panel strong {
+        display: block;
+        margin-bottom: 11px;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      .instruction-panel p,
+      .instruction-panel li {
+        margin-bottom: 11px;
+        color: #354052;
+        font-size: 15px;
+      }
+
+      .instruction-panel p:last-child,
+      .instruction-panel li:last-child {
+        margin-bottom: 0;
+      }
+
+      .instruction-panel ul {
+        margin: -2px 0 0;
+        padding-left: 20px;
+      }
+
+      .do-panel {
+        border-color: var(--emory-blue);
+        background: rgba(0, 40, 120, 0.06);
+      }
+
+      .do-panel strong {
+        color: var(--emory-blue);
+      }
+
+      .tip-panel {
+        border-color: var(--emory-gold);
+        background: rgba(255, 184, 28, 0.15);
+      }
+
+      .tip-panel strong {
+        color: var(--bread-deep);
+      }
+
+      .philosophy {
+        color: white;
+        background:
+          linear-gradient(90deg, rgba(0, 40, 120, 0.97), rgba(6, 28, 70, 0.99)),
+          var(--emory-blue);
+      }
+
+      .philosophy-grid {
+        display: grid;
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: clamp(42px, 7vw, 100px);
+      }
+
+      .philosophy h2 {
+        margin: 0;
+        color: white;
+        font-family: var(--serif);
+        font-size: clamp(38px, 4.5vw, 58px);
+        line-height: 1.08;
+        letter-spacing: -0.035em;
+      }
+
+      .philosophy-copy {
+        color: #dbe5fb;
+        font-family: var(--serif);
+        font-size: 19px;
+      }
+
+      .philosophy-mantra {
+        color: white;
+        font-size: clamp(23px, 2.6vw, 34px);
+        line-height: 1.24;
+      }
+
+      .formula-card-dark {
+        display: flex;
+        margin: 28px 0;
+        border-color: rgba(255, 255, 255, 0.24);
+        background: rgba(255, 255, 255, 0.08);
+        color: white;
+        box-shadow: 8px 8px 0 rgba(255, 184, 28, 0.55);
+      }
+
+      .subject-line {
+        color: var(--emory-gold-soft);
+        font-family: var(--sans);
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      footer {
+        padding-top: 76px;
+        background: #071329;
+        color: #c4cede;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 0.7fr;
+        gap: 70px;
+        padding-bottom: 70px;
+      }
+
+      .footer-wordmark {
+        display: inline-block;
+        color: white;
+        font-size: 28px;
+      }
+
+      .footer-wordmark span {
+        color: var(--emory-gold);
+      }
+
+      footer h2 {
+        margin-bottom: 16px;
+        color: white;
+        font-family: var(--serif);
+        font-size: 17px;
+      }
+
+      footer p,
+      footer a {
+        display: block;
+        margin-bottom: 10px;
+        font-size: 13px;
+      }
+
+      footer a:hover {
+        color: var(--emory-gold-soft);
+      }
+
+      .footer-bottom {
+        min-height: 64px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        color: #8692a8;
+        font-size: 11px;
+      }
+
+      @media (max-width: 900px) {
+        .nav-shell {
+          align-items: flex-start;
+          flex-direction: column;
+          gap: 12px;
+          padding-block: 14px;
+        }
+
+        nav {
+          width: 100%;
+          overflow-x: auto;
+          gap: 22px;
+          padding-bottom: 4px;
+        }
+
+        .nav-menu {
+          flex: 0 0 auto;
+        }
+
+        .sourdough-hero-grid,
+        .philosophy-grid {
+          grid-template-columns: 1fr;
+          min-height: auto;
+        }
+
+        .summary-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .quick-method {
+          grid-column: 1 / -1;
+        }
+
+        .step-card {
+          grid-template-columns: 1fr;
+        }
+
+        .section-heading {
+          grid-template-columns: 1fr;
+          gap: 20px;
+        }
+
+        .footer-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      @media (max-width: 620px) {
+        .shell {
+          width: min(100% - 32px, var(--shell));
+        }
+
+        .emory-bar span {
+          display: none;
+        }
+
+        nav {
+          font-size: 12px;
+        }
+
+        nav .latent-link {
+          order: -1;
+        }
+
+        .latent-link span {
+          display: none;
+        }
+
+        .section {
+          padding: 78px 0;
+        }
+
+        .sourdough-hero::after {
+          display: none;
+        }
+
+        .sourdough-hero-grid {
+          padding-block: 42px 54px;
+        }
+
+        .sourdough-illustration {
+          box-shadow: 10px 10px 0 var(--emory-gold);
+        }
+
+        .summary-grid,
+        .instruction-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .summary-grid article,
+        .step-card {
+          padding: 22px;
+        }
+
+        .formula-card {
+          width: 100%;
+          font-size: 22px;
+        }
+
+        .equation-title {
+          font-size: 34px;
+        }
+
+        .actions {
+          align-items: stretch;
+          flex-direction: column;
+        }
+
+        .button {
+          justify-content: space-between;
+        }
+
+        .footer-grid {
+          grid-template-columns: 1fr;
+          gap: 42px;
+        }
+
+        .footer-bottom {
+          align-items: flex-start;
+          flex-direction: column;
+          justify-content: center;
+          padding-block: 18px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <header class="site-header">
+      <div class="emory-bar">
+        <div class="shell">
+          <a href="https://www.emory.edu/" target="_blank" rel="noreferrer">
+            Emory University <span aria-hidden="true">↗</span>
+          </a>
+          <span>Department of Mathematics</span>
+        </div>
+      </div>
+      <div class="nav-shell shell">
+        <a class="wordmark" href="../" aria-label="Matthias Chung, home">
+          <span>Matthias</span> Chung
+        </a>
+        <nav aria-label="Main navigation">
+          <a class="latent-link" href="../#latent-twins">
+            Latent Twins <span>Coming soon</span>
+          </a>
+          <a href="../#research">Research</a>
+          <a href="../#publications">Publications</a>
+          <div class="nav-menu">
+            <a href="../#about">About</a>
+            <div class="nav-submenu" aria-label="About submenu">
+              <a href="../#about">About Matthias</a>
+              <a class="active-nav" href="./" aria-current="page">Off-Topic</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="sourdough-page">
+      <section class="sourdough-hero">
+        <div class="shell sourdough-hero-grid">
+          <div>
+            <p class="kicker">Off-Topic · Low-mess baking</p>
+            <h1 class="equation-title">
+              ${\rm sourdough\ bread}^\star = \argmin_{\rm sourdough\ bread}
+              \quad {\rm effort}({\rm sourdough\ bread})$
+            </h1>
+            <div class="formula-card" aria-label="Minimize sourdough effort">
+              <span class="formula-box">
+                $\min_{\text{sourdough}}\; \mathrm{effort}(\text{sourdough})$
+              </span>
+            </div>
+            <p class="intro">Easy, Low-Mess Sourdough Bread.</p>
+            <div class="actions">
+              <a class="button button-primary" href="#recipe">
+                Start the recipe <span aria-hidden="true">↓</span>
+              </a>
+              <a class="button button-light" href="../">Back to homepage</a>
+            </div>
+          </div>
+          <figure class="sourdough-illustration">
+            <img
+              src="../public/sourdough-hero.png"
+              alt="Cartoon sourdough loaf on a kitchen counter with rosemary, olives, a banneton, and a blue Dutch oven."
+              width="1536"
+              height="1024"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="sourdough-summary section" aria-label="Recipe overview">
+        <div class="shell summary-grid">
+          <article>
+            <span class="summary-icon" aria-hidden="true">1</span>
+            <h2>Ingredients</h2>
+            <ul>
+              <li>3 cups bread flour</li>
+              <li>2–3 teaspoons salt</li>
+              <li>about ½ cup active sourdough starter</li>
+              <li>1¼ cups warm water, about 105°F</li>
+              <li>Rice flour, for dusting the bread</li>
+            </ul>
+          </article>
+          <article>
+            <span class="summary-icon" aria-hidden="true">2</span>
+            <h2>Tools</h2>
+            <ul>
+              <li>Large mixing bowl</li>
+              <li>Bowl scraper</li>
+              <li>Proofing basket / banneton</li>
+              <li>Scoring tool or bread lame</li>
+              <li>Dutch oven with lid</li>
+              <li>Reusable round baking sheet</li>
+              <li>Cutting board</li>
+              <li>Cooling rack</li>
+            </ul>
+          </article>
+          <article class="quick-method">
+            <span class="summary-icon" aria-hidden="true">3</span>
+            <h2>Method at a Glance</h2>
+            <p>
+              One bowl, wet hands, a few in-bowl folds, an overnight rest, an
+              easy flip, and a covered bake in a hot Dutch oven.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="recipe-section section" id="recipe">
+        <div class="shell">
+          <div class="section-heading">
+            <div>
+              <p class="kicker">Recipe</p>
+              <h2>Nine low-effort steps</h2>
+            </div>
+            <p>
+              A simple sourdough method for delicious bread with minimal mess
+              and minimal effort.
+            </p>
+          </div>
+          <ol class="step-list">
+            <li class="step-card">
+              <div class="step-heading"><span>01</span><h3>Mix the dough</h3></div>
+              <div class="instruction-grid">
+                <div class="instruction-panel do-panel">
+                  <strong>Do</strong>
+                  <p>Combine the flour and salt in a large mixing bowl.</p>
+                  <p>
+                    In a separate container, mix the warm water and sourdough
+                    starter. Pour the wet mixture into the dry ingredients and
+                    combine everything with a bowl scraper.
+                  </p>
+                </div>
+                <div class="instruction-panel tip-panel">
+                  <strong>Tip</strong>
+                  <p>
+                    No kneading is necessary. Just mix until there is no
+                    significant dry flour left. The dough can still look rough
+                    and shaggy.
+                  </p>
+                  <p>
+                    For instance, for an olive or rosemary bread, simply add the
+                    olives or rosemary to the wet ingredients before combining
+                    wet and dry.
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="step-card">
+              <div class="step-heading"><span>02</span><h3>Stretch and fold</h3></div>
+              <div class="instruction-grid">
+                <div class="instruction-panel do-panel">
+                  <strong>Do</strong>
+                  <p>
+                    Leave the dough in the mixing bowl. Wet your hands with
+                    water, stretch one side of the dough upward, and fold it over
+                    the center. Rotate the bowl and repeat from all sides.
+                  </p>
+                  <p>Repeat every 15–30 minutes for several rounds.</p>
+                </div>
+                <div class="instruction-panel tip-panel">
+                  <strong>Tip</strong>
+                  <p>
+                    Wet hands are the secret to keeping this low-mess. The dough
+                    sticks much less to wet fingers, and there is no need to
+                    flour the counter or even take the dough out of the bowl.
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="step-card">
+              <div class="step-heading"><span>03</span><h3>Let the dough rise</h3></div>
+              <div class="instruction-grid">
+                <div class="instruction-panel do-panel">
+                  <strong>Do</strong>
+                  <p>
+                    Leave the dough in the bowl and allow it to rise until it has
+                    noticeably increased in volume and looks lighter and airier.
+                  </p>
+                </div>
+                <div class="instruction-panel tip-panel">
+                  <strong>Tip</strong>
+                  <p>
+                    Watch the dough, not just the clock. Fermentation depends on
+                    room temperature and humidity and can be quite different in
+                    summer and winter. In a warm kitchen, the dough may be ready
+                    considerably faster.
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="step-card">
+              <div class="step-heading"><span>04</span><h3>Shape the bread</h3></div>
+              <div class="instruction-grid">
+                <div class="instruction-panel do-panel">
+                  <strong>Do</strong>
+                  <p>
+                    Gently shape the dough into a round loaf, creating some
+                    tension across the outside without squeezing out all the air.
+                  </p>
+                  <p>
+                    Dust the outside of the bread with rice flour, then place it
+                    into the proofing basket.
+                  </p>
+                </div>
+                <div class="instruction-panel tip-panel">
+                  <strong>Tip</strong>
+                  <p>
+                    The rice flour helps prevent sticking. There is no need to
+                    make the loaf perfectly shaped—the goal is good bread with
+                    minimal effort.
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="step-card">
+              <div class="step-heading"><span>05</span><h3>Refrigerate overnight</h3></div>
+              <div class="instruction-grid">
+                <div class="instruction-panel do-panel">
+                  <strong>Do</strong>
+                  <p>
+                    Cover the proofing basket and place it in the refrigerator
+                    for approximately 12–16 hours.
+                  </p>
+                </div>
+                <div class="instruction-panel tip-panel">
+                  <strong>Tip</strong>
+                  <p>
+                    The overnight fermentation develops flavor and makes the cold
+                    dough easier to handle and score the next day.
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="step-card">
+              <div class="step-heading"><span>06</span><h3>Preheat</h3></div>
+              <div class="instruction-grid">
+                <div class="instruction-panel do-panel">
+                  <strong>Do</strong>
+                  <p>Place the Dutch oven with its lid in the oven and preheat to 500°F.</p>
+                </div>
+                <div class="instruction-panel tip-panel">
+                  <strong>Tip</strong>
+                  <p>Give the Dutch oven enough time to become thoroughly hot before baking.</p>
+                </div>
+              </div>
+            </li>
+            <li class="step-card">
+              <div class="step-heading"><span>07</span><h3>Flip and score</h3></div>
+              <div class="instruction-grid">
+                <div class="instruction-panel do-panel">
+                  <strong>Do</strong>
+                  <p>
+                    Place a reusable round baking sheet on top of the proofing
+                    basket and put a cutting board on top of the baking sheet.
+                  </p>
+                  <p>Hold everything together and flip it over. Remove the proofing basket.</p>
+                  <p>Score the top of the bread with a scoring tool or bread lame.</p>
+                </div>
+                <div class="instruction-panel tip-panel">
+                  <strong>Tip</strong>
+                  <p>
+                    The cutting-board trick makes flipping the bread very easy.
+                    The loaf ends up sitting directly on the baking sheet, so
+                    you don't have to drop or maneuver the dough into a very hot
+                    Dutch oven.
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="step-card">
+              <div class="step-heading"><span>08</span><h3>Bake</h3></div>
+              <div class="instruction-grid">
+                <div class="instruction-panel do-panel">
+                  <strong>Do</strong>
+                  <p>Transfer the bread, together with the baking sheet, into the hot Dutch oven.</p>
+                  <p>Bake:</p>
+                  <ul>
+                    <li>30 minutes at 500°F, covered</li>
+                    <li>Remove the lid and reduce the oven to 450°F</li>
+                    <li>Bake for approximately 15 more minutes, uncovered</li>
+                  </ul>
+                </div>
+                <div class="instruction-panel tip-panel">
+                  <strong>Tip</strong>
+                  <p>
+                    The bread is ready when the crust is deeply golden and
+                    crisp. The uncovered portion of the bake develops the color
+                    and crust.
+                  </p>
+                </div>
+              </div>
+            </li>
+            <li class="step-card">
+              <div class="step-heading"><span>09</span><h3>Cool</h3></div>
+              <div class="instruction-grid">
+                <div class="instruction-panel do-panel">
+                  <strong>Do</strong>
+                  <p>
+                    Remove the bread from the Dutch oven and place it on a wire
+                    cooling rack or grid. Let it cool before cutting.
+                  </p>
+                </div>
+                <div class="instruction-panel tip-panel">
+                  <strong>Tip</strong>
+                  <p>
+                    The grid allows air to circulate underneath the loaf so the
+                    bottom cools properly instead of trapping steam.
+                  </p>
+                  <p>
+                    And resist cutting it immediately! Cutting sourdough while it
+                    is still very hot can make the inside seem gummy.
+                  </p>
+                </div>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="philosophy section">
+        <div class="shell philosophy-grid">
+          <div>
+            <p class="kicker light">Low-Effort Philosophy</p>
+            <h2>Let the dough tell you when it is ready.</h2>
+          </div>
+          <div class="philosophy-copy">
+            <p class="philosophy-mantra">
+              One bowl. No kneading. Wet hands. Stretch and fold in the bowl.
+              Overnight in the refrigerator. Easy flip. Bake.
+            </p>
+            <div class="formula-card formula-card-dark">
+              <span>
+                $\min_{\text{sourdough}}\; \mathrm{effort}(\text{sourdough})$
+              </span>
+              <span class="subject-line">subject to delicious bread.</span>
+            </div>
+            <p>
+              Room temperature and humidity will always introduce a little
+              uncertainty—especially between summer and winter—so let the dough
+              tell you when it is ready rather than relying entirely on fixed
+              times.
+            </p>
+            <a class="button button-gold" href="../">Back to homepage</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="shell footer-grid">
+        <div>
+          <a class="wordmark footer-wordmark" href="../#top"><span>Matthias</span> Chung</a>
+          <p>Associate Professor of Mathematics</p>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <a href="mailto:matthias.chung@emory.edu">matthias.chung@emory.edu</a>
+          <p>Emory University<br />400 Dowman Drive<br />Atlanta, Georgia 30322</p>
+        </div>
+        <div>
+          <h2>Connect</h2>
+          <a
+            href="https://scholar.google.com/citations?user=tuWfj-UAAAAJ"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Google Scholar <span aria-hidden="true">↗</span>
+          </a>
+          <a
+            href="https://www.linkedin.com/in/matthias-chung-19b494146/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            LinkedIn <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+      <div class="shell footer-bottom">
+        <span>© 2026 Matthias Chung</span>
+        <span>Department of Mathematics · Emory University</span>
+      </div>
+    </footer>
+  </body>
+</html>

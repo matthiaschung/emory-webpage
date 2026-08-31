@@ -3,9 +3,9 @@ import type { Metadata } from "next";
 const Arrow = () => <span aria-hidden="true">↗</span>;
 
 export const metadata: Metadata = {
-  title: "Off-Topic | Easy, Low-Mess Sourdough Bread",
+  title: "Off-Topic | Low-Effort Sourdough Bread",
   description:
-    "A simple sourdough method for delicious bread with minimal mess and minimal effort."
+    "Easy, Low-Mess Sourdough Bread: a simple method for delicious bread with minimal mess and minimal effort."
 };
 
 const ingredients = [
@@ -16,11 +16,9 @@ const ingredients = [
   "Rice flour, for dusting the bread"
 ];
 
-const optionalIngredients = ["Olives", "Rosemary"];
-
 const tools = [
   "Large mixing bowl",
-  "Danish dough whisk",
+  "Bowl scraper",
   "Proofing basket / banneton",
   "Scoring tool or bread lame",
   "Dutch oven with lid",
@@ -34,11 +32,11 @@ const steps = [
     title: "Mix the dough",
     do: [
       "Combine the flour and salt in a large mixing bowl.",
-      "In a separate container, mix the warm water and sourdough starter. Pour the wet mixture into the dry ingredients and combine everything with a Danish dough whisk."
+      "In a separate container, mix the warm water and sourdough starter. Pour the wet mixture into the dry ingredients and combine everything with a bowl scraper."
     ],
     tip: [
       "No kneading is necessary. Just mix until there is no significant dry flour left. The dough can still look rough and shaggy.",
-      "For an olive or rosemary bread, simply add the olives or rosemary to the wet ingredients before combining wet and dry."
+      "For instance, for an olive or rosemary bread, simply add the olives or rosemary to the wet ingredients before combining wet and dry."
     ]
   },
   {
@@ -150,10 +148,15 @@ export default function OffTopicPage() {
             </a>
             <a href="/#research">Research</a>
             <a href="/#publications">Publications</a>
-            <a className="active-nav" href="/off-topic" aria-current="page">
-              Off-Topic
-            </a>
-            <a href="/#about">About</a>
+            <div className="nav-menu">
+              <a href="/#about">About</a>
+              <div className="nav-submenu" aria-label="About submenu">
+                <a href="/#about">About Matthias</a>
+                <a className="active-nav" href="/off-topic" aria-current="page">
+                  Off-Topic
+                </a>
+              </div>
+            </div>
           </nav>
         </div>
       </header>
@@ -163,7 +166,12 @@ export default function OffTopicPage() {
           <div className="shell sourdough-hero-grid">
             <div className="sourdough-copy">
               <p className="kicker">Off-Topic · Low-mess baking</p>
-              <h1>Easy, Low-Mess Sourdough Bread</h1>
+              <h1 className="equation-title">
+                <span className="roman">sourdough bread</span>
+                <sup>⋆</sup> = argmin
+                <sub className="roman">sourdough bread</sub>{" "}
+                effort(<span className="roman">sourdough bread</span>)
+              </h1>
               <div className="formula-card" aria-label="Minimize sourdough effort">
                 <span className="formula-box">
                   min<sub>sourdough</sub> <span aria-hidden="true">;</span>{" "}
@@ -171,8 +179,7 @@ export default function OffTopicPage() {
                 </span>
               </div>
               <p className="intro">
-                A simple sourdough method for delicious bread with minimal mess
-                and minimal effort.
+                Easy, Low-Mess Sourdough Bread.
               </p>
               <div className="actions">
                 <a className="button button-primary" href="#recipe">
@@ -204,12 +211,6 @@ export default function OffTopicPage() {
               <h2>Ingredients</h2>
               <ul>
                 {ingredients.map((item) => (
-                  <li key={item}>{item}</li>
-                ))}
-              </ul>
-              <h3>Optional</h3>
-              <ul className="inline-list">
-                {optionalIngredients.map((item) => (
                   <li key={item}>{item}</li>
                 ))}
               </ul>
@@ -248,9 +249,8 @@ export default function OffTopicPage() {
                 <h2>Nine low-effort steps</h2>
               </div>
               <p>
-                The colored panels separate action from judgment calls: blue
-                for what to do, gold for the small choices that keep the process
-                easy.
+                A simple sourdough method for delicious bread with minimal mess
+                and minimal effort.
               </p>
             </div>
 
