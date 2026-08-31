@@ -171,6 +171,12 @@ export default function OffTopicPage() {
                 A simple sourdough method for delicious bread with minimal mess
                 and minimal effort.
               </p>
+              <div className="formula-card" aria-label="Minimize sourdough effort">
+                <span className="formula-box">
+                  min<sub>sourdough</sub> <span aria-hidden="true">;</span>{" "}
+                  effort(sourdough)
+                </span>
+              </div>
               <div className="actions">
                 <a className="button button-primary" href="#recipe">
                   Start the recipe <span aria-hidden="true">↓</span>
@@ -293,13 +299,6 @@ export default function OffTopicPage() {
                 One bowl. No kneading. Wet hands. Stretch and fold in the bowl.
                 Overnight in the refrigerator. Easy flip. Bake.
               </p>
-              <div className="formula-card formula-card-dark">
-                <span>
-                  min<sub>sourdough</sub> <span aria-hidden="true">;</span>{" "}
-                  effort(sourdough)
-                </span>
-                <span className="subject-line">subject to delicious bread.</span>
-              </div>
               <p>
                 Room temperature and humidity will always introduce a little
                 uncertainty—especially between summer and winter—so let the
