@@ -166,25 +166,10 @@ export default function OffTopicPage() {
           <div className="shell sourdough-hero-grid">
             <div className="sourdough-copy">
               <p className="kicker">Off-Topic · Low-mess baking</p>
-              <div
-                className="equation-title"
-                aria-label="s hat equals arg min over s of e of s, where s is sourdough bread and e is effort"
-              >
-                <span className="equation-line">
-                  ŝ = arg min<sub>s</sub> e(s)
-                </span>
-                <span className="equation-where">
-                  where s = sourdough bread and e = effort
-                </span>
-              </div>
-              <div className="formula-card" aria-label="Minimize sourdough effort">
-                <span className="formula-box">
-                  min<sub>sourdough</sub> <span aria-hidden="true">;</span>{" "}
-                  effort(sourdough)
-                </span>
-              </div>
+              <h1>Easy, Low-Mess Sourdough Bread</h1>
               <p className="intro">
-                Easy, Low-Mess Sourdough Bread.
+                A simple sourdough method for delicious bread with minimal mess
+                and minimal effort.
               </p>
               <div className="actions">
                 <a className="button button-primary" href="#recipe">
@@ -308,13 +293,6 @@ export default function OffTopicPage() {
                 One bowl. No kneading. Wet hands. Stretch and fold in the bowl.
                 Overnight in the refrigerator. Easy flip. Bake.
               </p>
-              <div className="formula-card formula-card-dark">
-                <span>
-                  min<sub>sourdough</sub> <span aria-hidden="true">;</span>{" "}
-                  effort(sourdough)
-                </span>
-                <span className="subject-line">subject to delicious bread.</span>
-              </div>
               <p>
                 Room temperature and humidity will always introduce a little
                 uncertainty—especially between summer and winter—so let the

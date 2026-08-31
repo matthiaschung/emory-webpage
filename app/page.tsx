@@ -13,8 +13,8 @@ const publications = [
     authors: "J. M. Solomon, R. Leburu, M. Chung",
     title:
       "Variational Sparse Paired Autoencoders (vsPAIR) for Inverse Problems and Uncertainty Quantification",
-    venue: "Preprint",
-    href: "https://arxiv.org/abs/2602.02948"
+    venue: "Journal of Mathematical Imaging and Vision, 68",
+    href: "https://link.springer.com/article/10.1007/s10851-026-01345-2"
   },
   {
     year: "2026",
@@ -26,11 +26,11 @@ const publications = [
     href: "https://arxiv.org/abs/2503.15711"
   },
   {
-    year: "2025",
+    year: "2026",
     authors: "M. Chung, D. Verma, M. Collins, et al.",
     title: "Latent Twins",
-    venue: "Preprint",
-    href: "https://arxiv.org/abs/2509.20615"
+    venue: "Machine Learning: Science and Technology, 7(2)",
+    href: "https://iopscience.iop.org/article/10.1088/2632-2153/ae538e"
   },
   {
     year: "2025",
