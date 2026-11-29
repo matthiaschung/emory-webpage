@@ -1,0 +1,155 @@
+[
+  {
+    "id": "spanish-final",
+    "subject": "Spanish",
+    "title": "Spanish I · Fall Final Vocabulary",
+    "subtitle": "Preliminary Unit + Senderos Units 1–3",
+    "detail": "393 vocabulary entries, including greetings, classroom objects, verbs, numbers, family, descriptions, and ser. Two-way practice with typed answers.",
+    "date": "2026-11-29",
+    "length": "393 vocabulary entries",
+    "tags": [
+      "Spanish I",
+      "Vocabulary",
+      "Fall final"
+    ],
+    "filename": "spanish1_fall_final_vocabulary_quiz.html",
+    "icon": "book",
+    "time": "10–40 min"
+  },
+  {
+    "id": "bio-energy",
+    "subject": "Biology",
+    "title": "Photosynthesis & Cellular Respiration",
+    "subtitle": "Cells, energy, and how organisms make ATP",
+    "detail": "Photosynthesis, chloroplasts, glycolysis, Krebs cycle, electron transport chain, fermentation.",
+    "date": "2026-11-17",
+    "length": "84 questions",
+    "tags": [
+      "Photosynthesis",
+      "Respiration",
+      "ATP"
+    ],
+    "filename": "biology_photosynthesis_cellular_respiration_quiz.html",
+    "icon": "leaf",
+    "time": "15–40 min"
+  },
+  {
+    "id": "theo-unit3",
+    "subject": "Theology",
+    "title": "Catholic Theology · Unit 3",
+    "subtitle": "Holy Spirit, Church, and Catholic traditions",
+    "detail": "Holy Spirit, Church & Creed, Magisterium, gifts and fruits, liturgical year, eternal destiny.",
+    "date": "2026-11-08",
+    "length": "101 questions",
+    "tags": [
+      "Holy Spirit",
+      "Magisterium",
+      "Creed"
+    ],
+    "filename": "theology_unit3_interactive_quiz.html",
+    "icon": "sparkles",
+    "time": "15–50 min"
+  },
+  {
+    "id": "health-grief",
+    "subject": "Health & Wellness",
+    "title": "Coping with Loss and Grief",
+    "subtitle": "Understanding grief and helping others",
+    "detail": "Acknowledging loss, stages of grief, mourning, empathy, community support, traumatic events.",
+    "date": "2026-11-07",
+    "length": "48 questions",
+    "tags": [
+      "Grief",
+      "Empathy",
+      "Support"
+    ],
+    "filename": "health_wellness_coping_with_loss_and_grief_quiz.html",
+    "icon": "heart",
+    "time": "10–25 min"
+  },
+  {
+    "id": "health-stress",
+    "subject": "Health & Wellness",
+    "title": "Managing Stress",
+    "subtitle": "Practical stress-management skills",
+    "detail": "Stressors, chronic stress, relaxation, test anxiety, healthful habits, resiliency.",
+    "date": "2026-11-07",
+    "length": "48 questions",
+    "tags": [
+      "Stress",
+      "Wellness",
+      "Resiliency"
+    ],
+    "filename": "health_wellness_managing_stress_quiz.html",
+    "icon": "heart",
+    "time": "10–25 min"
+  },
+  {
+    "id": "english-vocab",
+    "subject": "English",
+    "title": "Vocabulary from Latin & Greek Roots",
+    "subtitle": "Units Three and Four · Grade 9",
+    "detail": "Typed fill-in-the-blank vocabulary practice with hints, spelling checks, and harder sentences.",
+    "date": "2026-11-07",
+    "length": "24 words · 48 sentences",
+    "tags": [
+      "Vocabulary",
+      "Latin roots",
+      "Fill in the blank"
+    ],
+    "filename": "english_grade9_vocabulary_fill_in_quiz.html",
+    "icon": "book",
+    "time": "10–30 min"
+  },
+  {
+    "id": "geo-triangles",
+    "subject": "Geometry",
+    "title": "Relationships in Triangles",
+    "subtitle": "Unit 5 study guide review",
+    "detail": "Midsegments, bisectors, circumcenter, incenter, centroid, orthocenter, triangle inequalities.",
+    "date": "2026-11-07",
+    "length": "44 questions",
+    "tags": [
+      "Triangles",
+      "Inequalities",
+      "Centers"
+    ],
+    "filename": "geometry_relationships_triangle_quiz.html",
+    "icon": "triangle",
+    "time": "15–35 min"
+  },
+  {
+    "id": "bio-enzymes",
+    "subject": "Biology",
+    "title": "Chemical Reactions & Enzymes",
+    "subtitle": "Chemical changes and enzyme activity",
+    "detail": "Reactants and products, activation energy, endothermic vs exothermic, enzymes, protein folding.",
+    "date": "2026-11-03",
+    "length": "30 questions",
+    "tags": [
+      "Enzymes",
+      "Reactions",
+      "Activation energy"
+    ],
+    "filename": "chemical_reactions_enzymes_quiz.html",
+    "icon": "leaf",
+    "time": "10–20 min"
+  },
+  {
+    "id": "geo-centers",
+    "subject": "Geometry",
+    "title": "Triangle Centers · Illustrated Practice",
+    "subtitle": "A visual mini-quiz about triangle centers",
+    "detail": "Diagram-based practice of medians, altitudes, angle bisectors, and perpendicular bisectors.",
+    "date": "2026-10-27",
+    "length": "10 questions",
+    "tags": [
+      "Diagrams",
+      "Triangle centers",
+      "Visual"
+    ],
+    "filename": "triangle_centers_illustrated_quiz_fixed.html",
+    "icon": "triangle",
+    "time": "5–10 min"
+  }
+]

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta name="robots" content="noindex, nofollow, noarchive"><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Triangle Centers · Illustrated Practice | Study Studio</title><style id="study-studio-theme">
+/* Shared Study Studio theme. Original quiz logic and local settings are preserved. */
+:root {
+ --ink:#23314a; --muted:#66748c; --bg:#f6f8fc; --paper:#ffffff; --white:#ffffff;
+ --line:#e1e7f1; --border:#e1e7f1; --edge:#e1e7f1;
+ --navy:#263957; --blue:var(--studio-accent); --teal:var(--studio-accent); --teal-dark:var(--studio-accent-dark);
+ --teal-deep:var(--studio-accent-dark); --accent:var(--studio-accent); --accent2:var(--studio-accent-dark);
+ --violet:var(--studio-accent); --violet2:var(--studio-accent); --lav:var(--studio-accent);
+ --pale:var(--studio-soft); --aqua:var(--studio-soft); --mint-light:var(--studio-soft);
+ --soft:var(--studio-soft); --light:var(--studio-soft);
+ --shadow:0 12px 36px rgba(33,52,88,.065);
+ --viz-text:#23314a;--viz-muted:#66748c;--viz-card:#fff;--viz-panel:#f5f7fb;--viz-border:#e1e7f1;
+}
+html { scroll-padding-top:88px; }
+body.studio-quiz {
+ --studio-accent:#5571b8; --studio-accent-dark:#415995;--studio-soft:#eaf0ff;
+ --teal:var(--studio-accent);--teal-dark:var(--studio-accent-dark);--teal-deep:var(--studio-accent-dark);
+ --blue:var(--studio-accent);--violet:var(--studio-accent);--violet2:var(--studio-accent);--lav:var(--studio-accent);
+ --accent:var(--studio-accent);--accent2:var(--studio-accent-dark);
+ --aqua:var(--studio-soft);--pale:var(--studio-soft);--mint-light:var(--studio-soft);--soft:var(--studio-soft);--light:var(--studio-soft);
+ margin:0!important; min-height:100vh; color:#23314a;
+ background:radial-gradient(circle at 90% -25%,rgba(134,151,217,.13),transparent 37%),
+ radial-gradient(circle at 0% 70%,rgba(116,180,173,.07),transparent 40%), #f6f8fc !important;
+ font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;
+}
+body.studio-quiz[data-subject="Biology"] {--studio-accent:#198678;--studio-accent-dark:#16685f;--studio-soft:#e7f5f1;}
+body.studio-quiz[data-subject="Geometry"] {--studio-accent:#5267cd;--studio-accent-dark:#3f51ac;--studio-soft:#edf0ff;}
+body.studio-quiz[data-subject="Theology"] {--studio-accent:#7b62ab;--studio-accent-dark:#664d96;--studio-soft:#f1ebfb;}
+body.studio-quiz[data-subject="English"] {--studio-accent:#ab7435;--studio-accent-dark:#865622;--studio-soft:#fff4e6;}
+body.studio-quiz[data-subject="Health & Wellness"] {--studio-accent:#bc627f;--studio-accent-dark:#914663;--studio-soft:#fceef3;}
+body.studio-quiz :is(h1,h2,h3) {font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}
+body.studio-quiz :is(.shell,.wrap,.container,.page) {max-width:1060px;}
+body.studio-quiz :is(.panel,.card,.qcard) {border-radius:20px;}
+body.studio-quiz :is(button,input,select,textarea):focus-visible,
+body.studio-quiz a:focus-visible {outline:3px solid #f1b25d; outline-offset:3px;}
+body.studio-quiz button {transition:filter .15s ease,transform .15s ease;}
+body.studio-quiz button:not(:disabled):hover {filter:brightness(.98);}
+body.studio-quiz .study-topnav {
+ box-sizing:border-box;position:sticky;top:0;z-index:3000;
+ background:rgba(255,255,255,.94); backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+ border-bottom:1px solid #e3e8f2;box-shadow:0 2px 16px rgba(20,35,70,.035);
+ font:500 14px/1.25 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+ color:#344460;
+}
+body.studio-quiz .study-nav-inner {
+ max-width:1060px; margin:0 auto; padding:11px 21px;
+ display:flex;align-items:center;justify-content:space-between;gap:14px;
+}
+body.studio-quiz .study-home-link {display:inline-flex;align-items:center;gap:11px;color:#24334c;text-decoration:none!important;font-weight:800;font-size:14px;white-space:nowrap;}
+body.studio-quiz .study-home-link:hover {color:#465db6;}
+body.studio-quiz .study-nav-logo {display:grid;place-items:center;color:white;background:#364b81;border-radius:11px;width:34px;height:34px;font-size:20px;font-weight:700;}
+body.studio-quiz .study-subject-chip {display:inline-flex;align-items:center;gap:8px;background:var(--studio-soft);color:var(--studio-accent-dark);border:1px solid color-mix(in srgb,var(--studio-accent) 15%,white);padding:7px 12px;border-radius:100px;font-size:12px;font-weight:800;white-space:nowrap;}
+body.studio-quiz .study-nav-dot {width:8px;height:8px;border-radius:50%;background:var(--studio-accent)}
+body.studio-quiz .study-quiz-footer {font:500 13px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#72809a;max-width:1060px;margin:auto;padding:0 21px 34px;text-align:center;}
+body.studio-quiz .study-quiz-footer a {color:var(--studio-accent-dark);text-decoration:underline;}
+body.studio-quiz .study-quiz-footer a:hover {text-decoration:none;}
+body.studio-quiz #geometry-quiz-fixed {margin-top:30px;margin-bottom:38px;max-width:925px;padding:10px 15px;}
+body.studio-quiz #geometry-quiz-fixed .bar {background:var(--studio-accent);}
+body.studio-quiz #geometry-quiz-fixed .hintbtn {color:var(--studio-accent)}
+body.studio-quiz #geometry-quiz-fixed .prompt{font-size:15px;}
+body.studio-quiz #geometry-quiz-fixed .option{font-size:14px;}
+body.studio-quiz #geometry-quiz-fixed .qcard{padding:18px;}
+body.studio-quiz #geometry-quiz-fixed .option input {accent-color:var(--studio-accent)}
+@media(max-width:600px){
+ body.studio-quiz .study-nav-inner{padding:9px 14px;}
+ body.studio-quiz .study-home-link{font-size:13px;gap:8px;}
+ body.studio-quiz .study-subject-chip{font-size:11px;padding:6px 8px;}
+ body.studio-quiz .study-nav-logo{width:30px;height:30px;border-radius:9px;}
+}
+@media(prefers-reduced-motion:reduce){body.studio-quiz button{transition:none;}}
+</style></head><body class="studio-quiz" data-subject="Geometry"><nav aria-label="Study Studio navigation" class="study-topnav"><div class="study-nav-inner"><a aria-label="Back to all quizzes" class="study-home-link" href="../index.html"><span aria-hidden="true" class="study-nav-logo">✦</span><span>Study Studio  /  All quizzes</span></a><span class="study-subject-chip"><span aria-hidden="true" class="study-nav-dot"></span><span>Geometry</span></span></div></nav>
+<div class="geometry-quiz" id="geometry-quiz-fixed">
+<style>
+#geometry-quiz-fixed{font-family:system-ui,-apple-system,sans-serif;color:var(--viz-text,#202b39);max-width:880px;margin:auto}
+#geometry-quiz-fixed *{box-sizing:border-box}
+#geometry-quiz-fixed .small{font-size:12px;color:var(--viz-muted,#65738a)}
+#geometry-quiz-fixed .meter{height:6px;border-radius:9px;background:var(--viz-panel,#e7edf5);overflow:hidden;margin:10px 0 14px}
+#geometry-quiz-fixed .bar{height:100%;width:0%;background:#2563eb;transition:width .2s}
+#geometry-quiz-fixed .qcard{padding:12px;border:1px solid var(--viz-border,#d9e0e9);border-radius:12px;background:var(--viz-card,#fff);margin-bottom:12px}
+#geometry-quiz-fixed .qhead{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:700;margin-bottom:9px}
+#geometry-quiz-fixed .qmain{display:grid;grid-template-columns:minmax(170px,235px) minmax(0,1fr);gap:14px;align-items:start}
+#geometry-quiz-fixed .diagram{background:var(--viz-panel,#f7f9fc);border:1px solid var(--viz-border,#e0e6ee);border-radius:9px;overflow:hidden}
+#geometry-quiz-fixed svg{width:100%;height:auto;display:block}
+#geometry-quiz-fixed .prompt{font-size:13px;font-weight:600;line-height:1.5;margin-bottom:10px}
+#geometry-quiz-fixed .option{display:flex;align-items:flex-start;gap:7px;font-size:12px;line-height:1.4;margin-bottom:7px;cursor:pointer}
+#geometry-quiz-fixed .option input{margin:2px 0 0;accent-color:#2563eb;flex-shrink:0}
+#geometry-quiz-fixed .hintbtn{border:0;padding:3px 0;background:none;color:#2563eb;font-size:12px;font-weight:650;cursor:pointer}
+#geometry-quiz-fixed .hint,#geometry-quiz-fixed .feedback{display:none;font-size:12px;line-height:1.55;margin-top:8px}
+#geometry-quiz-fixed .hint{color:var(--viz-muted,#65738a)}
+#geometry-quiz-fixed .feedback{border-top:1px solid var(--viz-border,#e2e8f0);padding-top:9px}
+#geometry-quiz-fixed .qcard.correct{border-color:#16a34a}#geometry-quiz-fixed .qcard.incorrect{border-color:#da7b40}
+#geometry-quiz-fixed .qcard.correct .result{color:#16a34a}#geometry-quiz-fixed .qcard.incorrect .result{color:#c66c35}
+#geometry-quiz-fixed .actions{display:flex;gap:8px;flex-wrap:wrap}
+#geometry-quiz-fixed .action{border:1px solid var(--viz-border,#d2dbe5);border-radius:9px;background:var(--viz-card,#fff);color:inherit;padding:10px 14px;font-size:13px;font-weight:650;cursor:pointer}
+#geometry-quiz-fixed .action.primary{background:#2563eb;color:#fff;border-color:#2563eb;flex:1}
+#geometry-quiz-fixed .score{display:none;padding:13px;border:1px solid var(--viz-border,#d2dbe5);border-radius:10px;margin-top:12px}
+#geometry-quiz-fixed .score strong{font-size:28px}
+@media(max-width:530px){#geometry-quiz-fixed .qmain{grid-template-columns:1fr}#geometry-quiz-fixed .diagram{max-width:300px;width:100%;margin:auto}}
+</style>
+<div style="display:flex;justify-content:space-between;gap:10px;align-items:center"><div><strong>Triangle Centers · Illustrated Quiz</strong><div class="small">10 questions · Geometric markings and calculations</div></div><div class="small" id="gq-progress-text">3 / 10 answered</div></div>
+<div class="meter"><div class="bar" id="gq-bar"></div></div>
+<p class="small">□ means 90°. Matching ticks mean equal lengths. Matching arcs mean equal angles. Figures are not necessarily to scale.</p>
+<div id="gq-cards"></div>
+<div class="actions"><button class="action primary" id="gq-grade" type="button">Check My Answers</button><button class="action" id="gq-reset" type="button">Start Over</button></div>
+<div aria-live="polite" class="score" id="gq-score"></div>
+<script>
+(()=>{
+const root=document.getElementById('geometry-quiz-fixed');if(!root||root.dataset.ready)return;root.dataset.ready='1';
+const $=id=>root.querySelector('#'+id);
+const qs=[
+{type:'perp',prompt:'Three lines pass through the midpoints of triangle sides and meet those sides at 90°. What is their intersection called?',choices:['Orthocenter','Circumcenter','Centroid','Incenter'],answers:[1],selected:[0],hint:'Look for both midpoint markings and right-angle squares.',why:'These are perpendicular bisectors, so their common intersection is the circumcenter.'},
+{type:'incenter',prompt:'P is connected to sides AB, BC, and CA by equal perpendicular segments PD, PE, and PF. Which center is P?',choices:['Circumcenter','Centroid','Orthocenter','Incenter'],answers:[3],selected:[3],hint:'Compare distances to sides with distances to vertices.',why:'The three equal perpendicular distances are distances to the sides. Their common point is the incenter.'},
+{type:'medianA',prompt:'D, E, and F are midpoints of AB, BC, and CA. Which segment is the median drawn from vertex A?',choices:['AE','AD','AF','EF'],answers:[0],selected:[2],hint:'Which midpoint lies on the side opposite vertex A?',why:'E is the midpoint of BC, the side opposite A. Therefore AE is the median.'},
+{type:'ratio',prompt:'AM is a median of triangle ABC, G is the centroid, and AM = 24 cm. Find AG.',choices:['8 cm','12 cm','16 cm','18 cm'],answers:[2],hint:'The vertex-to-centroid distance takes two of the three equal parts of the median.',why:'AG = (2/3) × 24 = 16 cm. GM = (1/3) × 24 = 8 cm.'},
+{type:'midpoints',prompt:'D, E, and F are midpoints of AB, BC, and CA. Which congruence is always guaranteed?',choices:['AD ≅ AE','AB ≅ BC','AE ≅ CF','AD ≅ DB'],answers:[3],hint:'Focus on two halves of the same side.',why:'D is the midpoint of AB, so AD and DB are congruent.'},
+{type:'altitudeTypes',prompt:'Select ALL statements that can describe an altitude of a triangle.',choices:['From a vertex, perpendicular to the opposite side','From a vertex, perpendicular to an extension of the opposite side','A segment joining midpoints of two sides','A perpendicular bisector that does not pass through a vertex'],answers:[0,1],hint:'Try an obtuse triangle: sometimes the foot lies beyond a side.',why:'An altitude passes through a vertex and is perpendicular to the opposite side’s line, including an extension. The other two describe different constructions.'},
+{type:'right',prompt:'True or false: In a right triangle, the orthocenter is the vertex with the 90° angle.',choices:['True','False'],answers:[0],hint:'Consider whether the two legs of the triangle can serve as altitudes.',why:'True. Both legs of a right triangle are altitudes, meeting at the right-angle vertex.'},
+{type:'obtuse',prompt:'True or false: In an obtuse triangle, the circumcenter is always inside the triangle.',choices:['True','False'],answers:[1],hint:'Think about the perpendicular bisectors of an obtuse triangle.',why:'False. In an obtuse triangle, the circumcenter lies outside the triangle.'},
+{type:'angle',prompt:'BP bisects angle ABC, which measures 76°. What is the measure of angle ABP?',choices:['38°','76°','19°','104°'],answers:[0],hint:'Two equal angles must add up to the whole angle.',why:'An angle bisector makes two equal angles: 76° / 2 = 38°.'},
+{type:'altitudes',prompt:'CD ⟂ AB, AE ⟂ BC, and BF ⟂ CA. Which three segments are the altitudes?',choices:['AD, BE, CF','AF, BD, CE','AE, BF, CD','DE, EF, FD'],answers:[2],hint:'Every altitude starts at a vertex and meets the opposite side at 90°.',why:'CD, AE, and BF each run from a vertex perpendicular to its opposite side.'}
+];
+const v=(x,y)=>({x,y}),sub=(a,b)=>v(a.x-b.x,a.y-b.y),add=(a,b)=>v(a.x+b.x,a.y+b.y),mul=(a,t)=>v(a.x*t,a.y*t),dot=(a,b)=>a.x*b.x+a.y*b.y,mag=a=>Math.hypot(a.x,a.y),unit=a=>mul(a,1/(mag(a)||1)),mid=(a,b)=>mul(add(a,b),.5);
+const L=(a,b,c='#4787b5',w=2,d='')=>`<line x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}" stroke="${c}" stroke-width="${w}" ${d?'stroke-dasharray="'+d+'"':''} stroke-linecap="round"/>`;
+const T=(p,t,dx=5,dy=-8,c='currentColor')=>`<text x="${p.x+dx}" y="${p.y+dy}" font-size="11" font-weight="650" fill="${c}" stroke="var(--viz-panel,#f7f9fc)" stroke-width="2.5" paint-order="stroke">${t}</text>`;
+const D=(p,c='#9561bc',r=3)=>`<circle cx="${p.x}" cy="${p.y}" r="${r}" fill="${c}"/>`;
+function foot(p,a,b){let d=sub(b,a);return add(a,mul(d,dot(sub(p,a),d)/dot(d,d)))}
+function ticks(a,b,count=1){const d=sub(b,a),u=unit(d),n=v(-u.y,u.x);let out='';for(let at of [.25,.75])for(let j=0;j<count;j++){let p=add(add(a,mul(d,at)),mul(u,(j-(count-1)/2)*5));out+=L(add(p,mul(n,-4)),add(p,mul(n,4)),'#536172',1.6)}return out}
+function rightMark(at,onSide,toVertex,c='#d0783b'){const u=unit(onSide),n=unit(toVertex),r=8;const p=add(at,mul(u,r)),q=add(p,mul(n,r)),s=add(at,mul(n,r));return `<polyline points="${p.x},${p.y} ${q.x},${q.y} ${s.x},${s.y}" stroke="${c}" stroke-width="1.6" fill="none"/>`}
+function centerIn(T){let[a,b,c]=T,A=mag(sub(b,c)),B=mag(sub(a,c)),C=mag(sub(a,b)),s=A+B+C;return v((A*a.x+B*b.x+C*c.x)/s,(A*a.y+B*b.y+C*c.y)/s)}
+function centerCirc(T){let[a,b,c]=T,x=2*(a.x*(b.y-c.y)+b.x*(c.y-a.y)+c.x*(a.y-b.y));let aa=dot(a,a),bb=dot(b,b),cc=dot(c,c);return v((aa*(b.y-c.y)+bb*(c.y-a.y)+cc*(a.y-b.y))/x,(aa*(c.x-b.x)+bb*(a.x-c.x)+cc*(b.x-a.x))/x)}
+function drawing(type){
+let A=v(133,24),B=v(28,174),C=v(239,170);if(type==='right'){A=v(52,24);B=v(52,170);C=v(235,170)}if(type==='obtuse'){A=v(121,86);B=v(28,164);C=v(241,164)}if(type==='angle'){B=v(133,24);A=v(41,142);C=v(225,142)}
+const tri=[A,B,C],sides=[[B,C],[C,A],[A,B]],G=mul(add(add(A,B),C),1/3),I=centerIn(tri),O=centerCirc(tri),H=sub(add(add(A,B),C),mul(O,2));let lines='',marks='',names='',polygon=`<polygon points="${tri.map(p=>p.x+','+p.y).join(' ')}" fill="#518fbc" fill-opacity=".06" stroke="currentColor" stroke-width="2"/>`;
+if(type==='perp'||type==='obtuse'){
+for(let i=0;i<3;i++){let[a,b]=sides[i],m=mid(a,b),d=unit(sub(b,a)),n=v(-d.y,d.x);lines+=L(add(m,mul(n,-220)),add(m,mul(n,220)),'#d0783b',1.65,'5 4');marks+=ticks(a,b,i+1)+rightMark(m,sub(b,a),sub(O,m));}marks+=D(O)+T(O,'P',9,-7,'#9561bc');
+}else if(type==='incenter'){
+let pts=[foot(I,A,B),foot(I,B,C),foot(I,C,A)];pts.forEach((p,i)=>{let[a,b]=[[A,B],[B,C],[C,A]][i];lines+=L(I,p,'#119788',2.5);marks+=rightMark(p,sub(b,a),sub(I,p),'#119788')+L(add(I,mul(sub(p,I),.38)),add(I,mul(sub(p,I),.51)),'#119788',3)});marks+=D(I)+T(I,'P',8,-8);['D','E','F'].forEach((n,i)=>names+=T(pts[i],n,6,-6));
+}else if(type==='medianA'||type==='midpoints'){
+let ds=[mid(A,B),mid(B,C),mid(C,A)];if(type==='medianA')lines+=L(A,ds[1],'#4787b5',3);ds.forEach((p,i)=>{let[a,b]=[[A,B],[B,C],[C,A]][i];marks+=ticks(a,b,i+1)+D(p,'#4787b5',2.5);names+=T(p,['D','E','F'][i],6,-7)});
+}else if(type==='ratio'){
+let M=mid(B,C);lines+=L(A,G,'#d0783b',4.5)+L(G,M,'#0c9d91',4.5);marks+=D(G)+D(M,'#0c9d91')+T(G,'G',9,-7)+T(M,'M',6,13)+`<text x="166" y="74" fill="currentColor" font-size="11" font-weight="650">AM = 24 cm</text>`;
+}else if(type==='right'){
+let F=foot(B,A,C);lines+=L(B,F,'#4787b5',2.7);marks+=rightMark(B,sub(C,B),sub(A,B))+rightMark(F,sub(C,A),sub(B,F));
+}else if(type==='angle'){
+const P=mid(A,C);lines+=L(B,P,'#9561bc',3);let arc=(r,angle1,angle2)=>{let p=v(B.x+r*Math.cos(angle1*Math.PI/180),B.y+r*Math.sin(angle1*Math.PI/180)),q=v(B.x+r*Math.cos(angle2*Math.PI/180),B.y+r*Math.sin(angle2*Math.PI/180));return `<path d="M ${p.x} ${p.y} A ${r} ${r} 0 0 1 ${q.x} ${q.y}" fill="none" stroke="#9561bc" stroke-width="1.8"/>`};marks+=arc(24,52,90)+arc(24,90,128)+T(P,'P',7,5)+`<text x="147" y="73" fill="#9561bc" font-size="11" font-weight="700">76°</text>`;
+}else if(type==='altitudes'){
+let fs=[foot(C,A,B),foot(A,B,C),foot(B,C,A)];let from=[C,A,B],pairs=[[A,B],[B,C],[C,A]];fs.forEach((p,i)=>{lines+=L(from[i],p,'#4787b5',2.5);marks+=rightMark(p,sub(pairs[i][1],pairs[i][0]),sub(from[i],p));names+=T(p,['D','E','F'][i],6,-5)});
+}else if(type==='altitudeTypes'){
+const S1=[v(58,26),v(12,153),v(114,153)],S2=[v(162,77),v(184,153),v(249,153)];polygon='';for(let TT of [S1,S2])polygon+=`<polygon points="${TT.map(p=>p.x+','+p.y).join(' ')}" fill="#518fbc" fill-opacity=".05" stroke="currentColor" stroke-width="2"/>`;
+let p1=foot(S1[0],S1[1],S1[2]),p2=foot(S2[0],S2[1],S2[2]);lines+=L(S1[0],p1,'#d0783b',3)+L(S2[0],p2,'#d0783b',3)+L(p2,S2[1],'#667085',1.6,'4 4');marks+=rightMark(p1,sub(S1[2],S1[1]),sub(S1[0],p1))+rightMark(p2,sub(S2[2],S2[1]),sub(S2[0],p2));names+=T(v(52,185),'Acute',-6,0)+T(v(203,185),'Obtuse',-14,0);
+}
+if(type!=='altitudeTypes'){names+=T(A,'A',-9,-9)+T(B,'B',-13,12)+T(C,'C',5,11)}
+return `<svg viewBox="0 0 270 216" role="img" aria-label="Triangle construction with geometric markings"><g>${lines}</g>${polygon}<g>${marks}</g><g>${names}</g></svg>`;
+}
+function render(){let parent=$('gq-cards');parent.replaceChildren();qs.forEach((q,i)=>{let card=document.createElement('section');card.className='qcard';let type=q.answers.length>1?'checkbox':'radio';let opts=q.choices.map((s,j)=>`<label class="option"><input type="${type}" name="gq-${i}" value="${j}" ${q.selected?.includes(j)?'checked':''}><span>${type==='radio'&&q.choices.length===2?'':String.fromCharCode(65+j)+'. '}${s}</span></label>`).join('');card.innerHTML=`<div class="qhead"><span>Question ${i+1}</span><span class="result"></span></div><div class="qmain"><div class="diagram">${drawing(q.type)}</div><div><div class="prompt">${q.prompt}</div><div class="options">${opts}</div><button class="hintbtn" type="button">Show hint</button><div class="hint">${q.hint}</div></div></div><div class="feedback"></div>`;parent.appendChild(card);card.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{card.classList.remove('correct','incorrect');card.querySelector('.result').textContent='';card.querySelector('.feedback').style.display='none';$('gq-score').style.display='none';progress()}));card.querySelector('.hintbtn').addEventListener('click',()=>{const h=card.querySelector('.hint'),shown=h.style.display==='block';h.style.display=shown?'none':'block';card.querySelector('.hintbtn').textContent=shown?'Show hint':'Hide hint'})});progress();$('gq-score').style.display='none'}
+function picks(card){return [...card.querySelectorAll('input:checked')].map(i=>Number(i.value)).sort((a,b)=>a-b)}
+function progress(){let n=[...$('gq-cards').children].filter(c=>picks(c).length).length;$('gq-progress-text').textContent=n+' / 10 answered';$('gq-bar').style.width=(n*10)+'%'}
+$('gq-grade').addEventListener('click',()=>{let score=0;[...$('gq-cards').children].forEach((card,i)=>{let q=qs[i],selected=picks(card),correct=q.answers.length===selected.length&&q.answers.every(a=>selected.includes(a));score+=Number(correct);card.classList.toggle('correct',correct);card.classList.toggle('incorrect',!correct);card.querySelector('.result').textContent=correct?'✓ Correct':selected.length?'✕ Review':'Skipped';let feedback=card.querySelector('.feedback');feedback.textContent=(correct?'':'Answer: '+q.answers.map(j=>q.choices[j]).join(' and ')+'. ')+q.why;feedback.style.display='block'});let box=$('gq-score');box.style.display='block';box.replaceChildren();let s=document.createElement('strong');s.textContent=score+' / 10';let p=document.createElement('p');p.textContent=score===10?'Excellent work!':score>=8?'Great progress! Review any missed diagrams.':'Check the explanations beneath the diagrams, then try again.';box.append(s,p)});
+$('gq-reset').addEventListener('click',()=>{qs.forEach(q=>{q.selected=[]});render()});
+render();
+})();
+</script>
+</div><div class="study-quiz-footer"><span>Practice privately on your device · </span><a href="../index.html">Back to the quiz library</a></div></body></html>

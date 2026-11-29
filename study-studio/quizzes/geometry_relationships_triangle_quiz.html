@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head><meta name="robots" content="noindex, nofollow, noarchive">
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<meta content="light" name="color-scheme"/>
+<title>Relationships in Triangles | Study Studio</title>
+<style>
+:root{--ink:#182b42;--muted:#607189;--blue:#345bce;--lav:#6c49c7;--line:#dae4f0;--paper:#fff;--bg:#f5f7fc;--pale:#e9efff;--good:#176a49;--goodbg:#e7f6ef;--bad:#a43a46;--badbg:#fff0f1;--shadow:0 10px 35px rgba(28,43,83,.07)}
+*{box-sizing:border-box}html{font-family:ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 10% -20%,#e1e8ff,transparent 48%),radial-gradient(ellipse at 90% -15%,#f0e7ff,transparent 37%),var(--bg);line-height:1.48}
+button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.6}
+.container{max-width:970px;margin:auto;padding:26px 22px 64px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:7px 0 30px}.brand{display:flex;align-items:center;gap:12px;font-size:15px;font-weight:800;letter-spacing:.01em}.logo{width:41px;height:41px;display:grid;place-items:center;background:#e7e6fc;border-radius:13px;color:#4d3fba;font-size:23px;box-shadow:0 3px 10px #d4dafa}.stamp{font-size:12px;color:#56667b;background:#fff;border:1px solid var(--line);padding:8px 11px;border-radius:20px;white-space:nowrap}
+.hero{margin:14px 0 25px}.eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:.16em;font-weight:800;color:var(--lav)}h1{font-size:clamp(35px,5vw,53px);letter-spacing:-.048em;line-height:1.08;margin:8px 0 13px;font-weight:800}h1 span{color:var(--blue)}.intro{color:var(--muted);font-size:16px;max-width:715px;margin:0}
+.card{border:1px solid var(--line);border-radius:22px;background:var(--paper);box-shadow:var(--shadow)}.setup{padding:29px}.heading{font-size:20px;letter-spacing:-.02em;font-weight:800;margin:0 0 6px}.sub{color:var(--muted);margin:0 0 23px}.section-label{display:block;font-size:12px;color:#64738b;letter-spacing:.095em;font-weight:800;text-transform:uppercase;margin:23px 0 10px}
+.modebar{display:grid;grid-template-columns:repeat(3,1fr);gap:11px}.mode{appearance:none;text-align:left;border:1.5px solid var(--line);border-radius:13px;padding:15px;display:flex;flex-direction:column;gap:3px;background:#fff;color:var(--ink);min-height:86px}.mode strong{font-size:19px}.mode small{color:var(--muted);font-size:12px}.mode[aria-pressed="true"]{border-color:var(--blue);background:#eff3ff;box-shadow:inset 0 0 0 .5px var(--blue)}
+.topics{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.topic-check{border:1px solid var(--line);border-radius:12px;display:flex;align-items:center;gap:10px;padding:12px 13px;cursor:pointer;background:#fff;font-size:14px}.topic-check input{accent-color:var(--blue);width:18px;height:18px}.topic-check small{font-size:12px;color:var(--muted);margin-left:auto}.settingsfoot{display:flex;justify-content:space-between;align-items:center;margin-top:21px;flex-wrap:wrap;gap:12px}.toggle{font-size:13px;color:var(--muted);display:flex;gap:8px;align-items:center}.toggle input{accent-color:var(--blue)}
+.btn{border:0;border-radius:12px;padding:13px 19px;background:var(--blue);color:#fff;font-weight:800;display:inline-flex;justify-content:center;align-items:center;gap:9px;min-height:45px}.btn:hover:not(:disabled){filter:brightness(.95)}.btn.secondary{background:#eff3ff;color:#2949a2}.btn.ghost{background:#fff;border:1px solid var(--line);color:var(--ink)}.btn.redo{background:#f1edff;color:#5537ac}.btn.wide{min-width:185px}.fine{font-size:12px;color:#78869b;margin:15px 0 0}
+.quizwrap{display:none}.quizheader{display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:2px 0 15px}.meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.pill{display:inline-block;padding:6px 11px;border-radius:20px;background:#f0eeff;color:#5b42b0;font-weight:800;font-size:12px}.counter{font-weight:800;color:#32445d;font-size:14px}.scorelive{font-size:13px;font-weight:700;color:var(--muted)}
+.progress{height:8px;background:#e1e8f4;border-radius:8px;overflow:hidden;margin-bottom:17px}.progress span{display:block;height:100%;background:linear-gradient(90deg,#5576de,#9062da);width:0;transition:width .25s}
+.question{padding:clamp(20px,4vw,33px)}.qtype{font-size:12px;text-transform:uppercase;letter-spacing:.09em;color:#667791;font-weight:800;margin-bottom:8px}.qtitle{font-size:clamp(20px,3vw,26px);font-weight:800;line-height:1.37;letter-spacing:-.018em;margin:0 0 22px;white-space:pre-line}.qdiagram{max-width:500px;margin:0 auto 25px;background:#fafcff;border:1px solid #e5ecf6;padding:8px;border-radius:15px}.qdiagram svg{display:block;width:100%;height:auto;max-height:295px}.qdiagram .edge{stroke:#344b79;stroke-width:2.3;fill:none;stroke-linecap:round;stroke-linejoin:round}.qdiagram .lightline{stroke:#8f9fbd;stroke-width:1.9;fill:none;stroke-dasharray:6 5}.qdiagram .highlight{stroke:#7255cf;stroke-width:3.2;fill:none;stroke-linecap:round}.qdiagram .point{fill:#344b79}.qdiagram .lbl{font-size:15px;font-weight:700;fill:#253d5e}.qdiagram .mathlabel{font-size:15px;font-weight:750;fill:#6749b7}.qdiagram .tiny{font-size:12px;fill:#5e7191}.qdiagram .tick{stroke:#6e59c7;stroke-width:2}
+.choices{display:grid;gap:10px}.option{display:flex;align-items:flex-start;gap:12px;padding:14px 16px;border:1.5px solid var(--line);border-radius:13px;cursor:pointer;background:#fff;transition:background .12s,border-color .12s;font-size:15px}.option:hover:not(.locked){border-color:#9db0f4;background:#fafbff}.option:has(input:checked){background:#f0f3ff;border-color:#7e9af0}.option input{accent-color:var(--blue);margin-top:4px;width:17px;height:17px;flex:none}.option.correct{border-color:#7fc7a3!important;background:var(--goodbg)!important}.option.wrong{border-color:#e9a0aa!important;background:var(--badbg)!important}.option .letter{font-weight:800;color:#5f6c85;width:18px;flex:none}
+.numberbox{padding:19px 20px;border:1px solid var(--line);border-radius:14px;background:#fafcff}.numberbox label{font-size:14px;font-weight:750;display:block;margin-bottom:10px}.numberbox input{border:1.5px solid #b9c8e1;padding:12px 14px;width:min(100%,340px);border-radius:11px;font-size:19px;outline:none}.numberbox input:focus{border-color:var(--blue);box-shadow:0 0 0 3px #dce5ff}.numberbox .tip{font-size:12px;color:var(--muted);display:block;margin-top:8px}
+.matchrows{display:grid;gap:11px}.matchrow{display:grid;grid-template-columns:minmax(110px,1fr) minmax(185px,1.4fr);gap:12px;align-items:center;background:#fafcff;border:1px solid var(--line);border-radius:12px;padding:12px}.matchrow strong{font-size:14px}.matchrow select{width:100%;min-width:0;border-radius:9px;border:1px solid #bccbe2;background:white;padding:10px 8px;color:var(--ink)}
+.hint{margin-top:21px;border-radius:12px;background:#f7f5ff;border:1px solid #e6dfff;padding:12px 14px;font-size:13px;color:#51427d}.hint button{background:transparent;border:0;padding:0;font-weight:800;color:#684abe;text-align:left}.hintText{margin-top:7px;display:none;line-height:1.6}.feedback{margin-top:20px;padding:16px 18px;border-radius:13px;display:none;border:1px solid}.feedback.good{background:var(--goodbg);border-color:#a5dabc;color:#22543e}.feedback.bad{background:var(--badbg);border-color:#efb6bd;color:#7c2d37}.feedback h3{font-size:16px;margin:0 0 5px}.feedback p{margin:8px 0 0}.feedback .answerline{font-weight:750}
+.actions{display:flex;align-items:center;justify-content:space-between;gap:11px;flex-wrap:wrap;margin-top:22px}.actRight{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.status{min-height:20px;margin:10px 0 0;color:#a13945;font-weight:700;font-size:13px}
+.result{display:none;padding:clamp(23px,4vw,35px)}.resultHero{text-align:center}.resultCircle{height:122px;width:122px;display:grid;place-items:center;border-radius:50%;margin:0 auto 13px;background:#eaf0ff;border:9px solid #c4d2ff;font-size:30px;font-weight:850;color:var(--blue)}.result h2{font-size:28px;letter-spacing:-.03em;margin:6px 0}.result .subtitle{font-size:15px;color:var(--muted);margin:6px 0 17px}.resultActions{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:15px 0 27px}.topicRows{display:grid;gap:9px;margin:20px 0 26px}.topicRow{display:grid;grid-template-columns:140px 1fr 75px;gap:12px;align-items:center;font-size:13px}.miniTrack{height:10px;background:#e7ecf4;border-radius:7px;overflow:hidden}.miniTrack span{display:block;height:100%;background:#5876d2;border-radius:7px}.topicRow b{text-align:right}.review h3{margin:16px 0 12px}.reviewItem{border:1px solid var(--line);border-radius:12px;margin:10px 0;background:white;overflow:hidden}.reviewItem summary{cursor:pointer;padding:14px;display:flex;align-items:start;gap:10px;font-size:14px}.reviewItem summary strong{flex:1}.reviewItem .reviewbody{border-top:1px solid var(--line);padding:14px 17px;font-size:14px;color:#41526c}.reviewItem .reviewbody p{margin:5px 0 12px}.dot{font-size:13px;font-weight:900}.dot.good{color:var(--good)}.dot.bad{color:var(--bad)}.footer{margin:23px auto 0;text-align:center;color:#7d899b;font-size:12px;max-width:640px}
+@media(max-width:600px){.container{padding:16px 12px 35px}.top{margin:4px 0 24px}.stamp{display:none}.setup{padding:20px 16px}.modebar{gap:7px}.mode{padding:12px 9px;min-height:89px}.mode strong{font-size:16px}.mode small{font-size:11px}.topics{grid-template-columns:1fr}.topicRow{grid-template-columns:112px 1fr 55px;gap:8px}.qtitle{font-size:21px}.question{padding:18px}.matchrow{grid-template-columns:1fr}.actions{gap:8px}.actRight{width:100%}.actRight .btn{flex:1}.resultActions .btn{width:100%}.logo{width:36px;height:36px}}
+@media print{body{background:white}.top,.setup,.quizwrap,.resultActions,.footer{display:none!important}.result{display:block!important;border:0;box-shadow:none}.reviewItem .reviewbody{display:block}}
+</style>
+<style id="study-studio-theme">
+/* Shared Study Studio theme. Original quiz logic and local settings are preserved. */
+:root {
+ --ink:#23314a; --muted:#66748c; --bg:#f6f8fc; --paper:#ffffff; --white:#ffffff;
+ --line:#e1e7f1; --border:#e1e7f1; --edge:#e1e7f1;
+ --navy:#263957; --blue:var(--studio-accent); --teal:var(--studio-accent); --teal-dark:var(--studio-accent-dark);
+ --teal-deep:var(--studio-accent-dark); --accent:var(--studio-accent); --accent2:var(--studio-accent-dark);
+ --violet:var(--studio-accent); --violet2:var(--studio-accent); --lav:var(--studio-accent);
+ --pale:var(--studio-soft); --aqua:var(--studio-soft); --mint-light:var(--studio-soft);
+ --soft:var(--studio-soft); --light:var(--studio-soft);
+ --shadow:0 12px 36px rgba(33,52,88,.065);
+ --viz-text:#23314a;--viz-muted:#66748c;--viz-card:#fff;--viz-panel:#f5f7fb;--viz-border:#e1e7f1;
+}
+html { scroll-padding-top:88px; }
+body.studio-quiz {
+ --studio-accent:#5571b8; --studio-accent-dark:#415995;--studio-soft:#eaf0ff;
+ --teal:var(--studio-accent);--teal-dark:var(--studio-accent-dark);--teal-deep:var(--studio-accent-dark);
+ --blue:var(--studio-accent);--violet:var(--studio-accent);--violet2:var(--studio-accent);--lav:var(--studio-accent);
+ --accent:var(--studio-accent);--accent2:var(--studio-accent-dark);
+ --aqua:var(--studio-soft);--pale:var(--studio-soft);--mint-light:var(--studio-soft);--soft:var(--studio-soft);--light:var(--studio-soft);
+ margin:0!important; min-height:100vh; color:#23314a;
+ background:radial-gradient(circle at 90% -25%,rgba(134,151,217,.13),transparent 37%),
+ radial-gradient(circle at 0% 70%,rgba(116,180,173,.07),transparent 40%), #f6f8fc !important;
+ font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif!important;
+}
+body.studio-quiz[data-subject="Biology"] {--studio-accent:#198678;--studio-accent-dark:#16685f;--studio-soft:#e7f5f1;}
+body.studio-quiz[data-subject="Geometry"] {--studio-accent:#5267cd;--studio-accent-dark:#3f51ac;--studio-soft:#edf0ff;}
+body.studio-quiz[data-subject="Theology"] {--studio-accent:#7b62ab;--studio-accent-dark:#664d96;--studio-soft:#f1ebfb;}
+body.studio-quiz[data-subject="English"] {--studio-accent:#ab7435;--studio-accent-dark:#865622;--studio-soft:#fff4e6;}
+body.studio-quiz[data-subject="Health & Wellness"] {--studio-accent:#bc627f;--studio-accent-dark:#914663;--studio-soft:#fceef3;}
+body.studio-quiz :is(h1,h2,h3) {font-family:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}
+body.studio-quiz :is(.shell,.wrap,.container,.page) {max-width:1060px;}
+body.studio-quiz :is(.panel,.card,.qcard) {border-radius:20px;}
+body.studio-quiz :is(button,input,select,textarea):focus-visible,
+body.studio-quiz a:focus-visible {outline:3px solid #f1b25d; outline-offset:3px;}
+body.studio-quiz button {transition:filter .15s ease,transform .15s ease;}
+body.studio-quiz button:not(:disabled):hover {filter:brightness(.98);}
+body.studio-quiz .study-topnav {
+ box-sizing:border-box;position:sticky;top:0;z-index:3000;
+ background:rgba(255,255,255,.94); backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+ border-bottom:1px solid #e3e8f2;box-shadow:0 2px 16px rgba(20,35,70,.035);
+ font:500 14px/1.25 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+ color:#344460;
+}
+body.studio-quiz .study-nav-inner {
+ max-width:1060px; margin:0 auto; padding:11px 21px;
+ display:flex;align-items:center;justify-content:space-between;gap:14px;
+}
+body.studio-quiz .study-home-link {display:inline-flex;align-items:center;gap:11px;color:#24334c;text-decoration:none!important;font-weight:800;font-size:14px;white-space:nowrap;}
+body.studio-quiz .study-home-link:hover {color:#465db6;}
+body.studio-quiz .study-nav-logo {display:grid;place-items:center;color:white;background:#364b81;border-radius:11px;width:34px;height:34px;font-size:20px;font-weight:700;}
+body.studio-quiz .study-subject-chip {display:inline-flex;align-items:center;gap:8px;background:var(--studio-soft);color:var(--studio-accent-dark);border:1px solid color-mix(in srgb,var(--studio-accent) 15%,white);padding:7px 12px;border-radius:100px;font-size:12px;font-weight:800;white-space:nowrap;}
+body.studio-quiz .study-nav-dot {width:8px;height:8px;border-radius:50%;background:var(--studio-accent)}
+body.studio-quiz .study-quiz-footer {font:500 13px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#72809a;max-width:1060px;margin:auto;padding:0 21px 34px;text-align:center;}
+body.studio-quiz .study-quiz-footer a {color:var(--studio-accent-dark);text-decoration:underline;}
+body.studio-quiz .study-quiz-footer a:hover {text-decoration:none;}
+body.studio-quiz #geometry-quiz-fixed {margin-top:30px;margin-bottom:38px;max-width:925px;padding:10px 15px;}
+body.studio-quiz #geometry-quiz-fixed .bar {background:var(--studio-accent);}
+body.studio-quiz #geometry-quiz-fixed .hintbtn {color:var(--studio-accent)}
+body.studio-quiz #geometry-quiz-fixed .prompt{font-size:15px;}
+body.studio-quiz #geometry-quiz-fixed .option{font-size:14px;}
+body.studio-quiz #geometry-quiz-fixed .qcard{padding:18px;}
+body.studio-quiz #geometry-quiz-fixed .option input {accent-color:var(--studio-accent)}
+@media(max-width:600px){
+ body.studio-quiz .study-nav-inner{padding:9px 14px;}
+ body.studio-quiz .study-home-link{font-size:13px;gap:8px;}
+ body.studio-quiz .study-subject-chip{font-size:11px;padding:6px 8px;}
+ body.studio-quiz .study-nav-logo{width:30px;height:30px;border-radius:9px;}
+}
+@media(prefers-reduced-motion:reduce){body.studio-quiz button{transition:none;}}
+</style></head>
+<body class="studio-quiz" data-subject="Geometry"><nav aria-label="Study Studio navigation" class="study-topnav"><div class="study-nav-inner"><a aria-label="Back to all quizzes" class="study-home-link" href="../index.html"><span aria-hidden="true" class="study-nav-logo">✦</span><span>Study Studio  /  All quizzes</span></a><span class="study-subject-chip"><span aria-hidden="true" class="study-nav-dot"></span><span>Geometry</span></span></div></nav>
+<main class="container">
+<header class="top"><div class="brand"><div aria-hidden="true" class="logo">△</div><div>Geometry Lab <span style="font-weight:500;color:#8794a6">/ Practice</span></div></div><div class="stamp">Unit 5 • Relationships in Triangles</div></header>
+<section class="hero"><div class="eyebrow">Interactive study guide</div><h1>Master <span>triangle geometry.</span></h1><p class="intro">Practice the exact skills shown in your Unit 5 worksheet—midsegments, bisectors, triangle centers, and triangle inequalities—with new diagrams, guided hints, and worked solutions.</p></section>
+<section aria-label="Quiz settings" class="card setup" id="setup">
+<h2 class="heading">Set up your quiz</h2><p class="sub">Choose how much to practice. You can come back and take a different set anytime.</p>
+<div class="section-label">Quiz length</div><div class="modebar" id="modebar">
+<button aria-pressed="true" class="mode" data-count="10"><strong>10 questions</strong><small>Quick review</small></button>
+<button aria-pressed="false" class="mode" data-count="20"><strong>20 questions</strong><small>Practice test</small></button>
+<button aria-pressed="false" class="mode" data-count="all"><strong>All questions</strong><small>Complete question bank</small></button>
+</div>
+<div class="section-label">Topics to include</div><div class="topics" id="topics"></div>
+<div class="settingsfoot"><label class="toggle"><input checked="" id="shuffle" type="checkbox"/> Mix the question order</label><button class="btn wide" id="start">Start quiz <span aria-hidden="true">→</span></button></div>
+<p class="fine">Works offline. Answers stay hidden until you submit each question. Your score is not uploaded anywhere.</p>
+</section>
+<section aria-label="Active quiz" class="quizwrap" id="quizwrap">
+<div class="quizheader"><div class="meta"><span class="pill" id="topicpill">Topic</span><span class="counter" id="countLabel">Question 1 of 10</span></div><span class="scorelive" id="scoreLive">0 correct</span></div>
+<div aria-valuemax="100" aria-valuemin="0" aria-valuenow="0" class="progress" id="progress" role="progressbar"><span id="progressFill"></span></div>
+<div class="card question">
+<div class="qtype" id="qtype">Choose one answer</div><h2 class="qtitle" id="qtitle"></h2>
+<div id="diagramSlot"></div><div id="answerSlot"></div>
+<div class="hint"><button aria-expanded="false" id="hintToggle">◇ Need a hint?</button><div class="hintText" id="hintText"></div></div>
+<div aria-live="polite" class="feedback" id="feedback" role="status"></div>
+<div class="actions"><button class="btn ghost" id="quitBtn">Change settings</button><div class="actRight"><button class="btn ghost" id="skipBtn">Skip</button><button class="btn" id="checkBtn">Check answer</button><button class="btn" id="nextBtn" style="display:none">Next question →</button></div></div>
+<p aria-live="polite" class="status" id="status"></p>
+</div>
+</section>
+<section aria-label="Quiz results" class="card result" id="result"></section>
+<footer class="footer">Original practice questions adapted from the topics and examples in your photographed Unit 5 study guide. Diagrams are schematic and not necessarily drawn to scale.</footer>
+</main>
+<script>
+'use strict';
+const BANK=[
+ {
+  "id": "m1",
+  "topic": "Midsegments",
+  "type": "number",
+  "prompt": "In △ABC, D and E are the midpoints of AB and AC. If BC = 26, what is DE?",
+  "answer": 13,
+  "explanation": "A midsegment is half as long as the third side: DE = 26 ÷ 2 = 13.",
+  "hint": "Recall the relationship between a midsegment and the side it does not touch.",
+  "diagram": "mid26",
+  "source": "1",
+  "unit": null
+ },
+ {
+  "id": "m2",
+  "topic": "Midsegments",
+  "type": "choice",
+  "prompt": "In △ABC, D and E are midpoints of AB and AC. DE = 3x + 2 and BC = 10x − 4. Find x.",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "6"
+  ],
+  "answer": 0,
+  "explanation": "BC = 2DE, so 10x − 4 = 2(3x + 2) = 6x + 4. Thus 4x = 8 and x = 2.",
+  "hint": "Write an equation comparing the lengths of BC and DE.",
+  "diagram": "midAlg",
+  "source": "2"
+ },
+ {
+  "id": "m3",
+  "topic": "Midsegments",
+  "type": "number",
+  "prompt": "A triangle has sides 21, 27, and 31. Find the perimeter of the smaller triangle formed by joining all three side midpoints.",
+  "answer": 39.5,
+  "explanation": "The medial triangle has half the original perimeter: (21 + 27 + 31) ÷ 2 = 79 ÷ 2 = 39.5.",
+  "hint": "Each side of the medial triangle is a midsegment of the original triangle.",
+  "diagram": null,
+  "source": null,
+  "unit": null
+ },
+ {
+  "id": "m4",
+  "topic": "Midsegments",
+  "type": "choice",
+  "prompt": "D and E are midpoints of AB and AC, and DE = 14. How long is BC?",
+  "options": [
+   "7",
+   "14",
+   "28",
+   "42"
+  ],
+  "answer": 2,
+  "explanation": "A midsegment is half the length of the parallel side, so BC = 2 × 14 = 28.",
+  "hint": "Is the midsegment the shorter or the longer of these two segments?",
+  "diagram": "mid14",
+  "source": null
+ },
+ {
+  "id": "m5",
+  "topic": "Midsegments",
+  "type": "tf",
+  "prompt": "A segment that joins the midpoints of two sides of a triangle is parallel to the third side.",
+  "answer": true,
+  "explanation": "This is the Triangle Midsegment Theorem: the segment is parallel to the third side and half its length.",
+  "hint": "Think of the two claims that make up the midsegment theorem.",
+  "diagram": null
+ },
+ {
+  "id": "m6",
+  "topic": "Midsegments",
+  "type": "choice",
+  "prompt": "In △ABC, D is the midpoint of AB. A line through D parallel to BC meets AC at E. Which statement must be true?",
+  "options": [
+   "AE = EC",
+   "DE = BC",
+   "AD = AC",
+   "BE ⟂ AC"
+  ],
+  "answer": 0,
+  "explanation": "By the converse/midpoint form of the midsegment theorem, E bisects AC, so AE = EC.",
+  "hint": "A parallel line through one side’s midpoint produces another midpoint on the opposite side.",
+  "diagram": null,
+  "source": null
+ },
+ {
+  "id": "m7",
+  "topic": "Midsegments",
+  "type": "number",
+  "prompt": "A midsegment is x + 9 units long, and the parallel side is 4x + 6 units long. Find x.",
+  "answer": 6,
+  "explanation": "Set twice the midsegment equal to the parallel side: 2(x + 9) = 4x + 6. Then 2x + 18 = 4x + 6, giving x = 6.",
+  "hint": "The whole side is twice the matching midsegment.",
+  "diagram": null,
+  "source": null,
+  "unit": null
+ },
+ {
+  "id": "m8",
+  "topic": "Midsegments",
+  "type": "multi",
+  "prompt": "Select EVERY statement that is always true when D and E are midpoints of AB and AC in △ABC.",
+  "options": [
+   "DE is parallel to BC.",
+   "DE is half the length of BC.",
+   "DE is perpendicular to BC.",
+   "Triangles ADE and ABC are similar."
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "The midsegment theorem gives DE ∥ BC and DE = BC/2. Their corresponding angles agree, so △ADE ∼ △ABC with scale factor 1:2. Perpendicularity is not guaranteed.",
+  "hint": "Think about both side lengths and angles when a segment is parallel to a triangle side.",
+  "diagram": "midPlain",
+  "source": null
+ },
+ {
+  "id": "b1",
+  "topic": "Bisectors",
+  "type": "number",
+  "prompt": "P lies on the perpendicular bisector of AB. If PA = 3x + 7 and PB = 5x − 1, find x.",
+  "answer": 4,
+  "explanation": "PA = PB for a point on a perpendicular bisector. Thus 3x + 7 = 5x − 1, so 8 = 2x and x = 4.",
+  "hint": "Which two vertex-to-point distances must be the same?",
+  "diagram": "perpBis",
+  "source": "8–9",
+  "unit": null
+ },
+ {
+  "id": "b2",
+  "topic": "Bisectors",
+  "type": "choice",
+  "prompt": "What is the locus (set) of points in a plane that are equally distant from two distinct points X and Y?",
+  "options": [
+   "The angle bisector of ∠X",
+   "The perpendicular bisector of XY",
+   "A line parallel to XY through X",
+   "The segment XY itself"
+  ],
+  "answer": 1,
+  "explanation": "The perpendicular bisector of XY is exactly the set of points for which PX = PY.",
+  "hint": "Imagine finding points that have the same distance to both endpoints of a segment.",
+  "diagram": null,
+  "source": null
+ },
+ {
+  "id": "b3",
+  "topic": "Bisectors",
+  "type": "tf",
+  "prompt": "If P lies on the perpendicular bisector of XY, then PX = PY.",
+  "answer": true,
+  "explanation": "Every point on the perpendicular bisector of XY is equidistant from X and Y.",
+  "hint": "Think about reflecting X across the perpendicular bisector to Y.",
+  "diagram": null
+ },
+ {
+  "id": "b4",
+  "topic": "Bisectors",
+  "type": "number",
+  "prompt": "BD bisects ∠ABC. If m∠ABC = 84°, what is m∠ABD in degrees?",
+  "answer": 42,
+  "explanation": "An angle bisector makes two equal angles: 84° ÷ 2 = 42°.",
+  "hint": "Use the fact that the two smaller angles have the same measure.",
+  "diagram": "angleBis",
+  "source": null,
+  "unit": null
+ },
+ {
+  "id": "b5",
+  "topic": "Bisectors",
+  "type": "choice",
+  "prompt": "A point P lies strictly inside an angle and has equal perpendicular distances to both sides. Where must P lie?",
+  "options": [
+   "On the angle bisector",
+   "On a perpendicular bisector of a triangle side",
+   "On a median of any triangle",
+   "On a line perpendicular to both rays"
+  ],
+  "answer": 0,
+  "explanation": "The Angle Bisector Theorem for distances says that an interior point equidistant from the sides of an angle lies on its angle bisector.",
+  "hint": "The condition compares distances to rays, not distances to their endpoints.",
+  "diagram": null,
+  "source": null
+ },
+ {
+  "id": "b6",
+  "topic": "Bisectors",
+  "type": "number",
+  "prompt": "P is on the bisector of ∠ABC. The perpendicular distances from P to the two sides are 2x + 5 and 4x − 7. Find x.",
+  "answer": 6,
+  "explanation": "The two perpendicular distances are equal: 2x + 5 = 4x − 7. Hence 12 = 2x and x = 6.",
+  "hint": "Compare the shortest distances from P to each side of the angle.",
+  "diagram": null,
+  "source": null,
+  "unit": null
+ },
+ {
+  "id": "b7",
+  "topic": "Bisectors",
+  "type": "multi",
+  "prompt": "Select EVERY correct statement.",
+  "options": [
+   "A point on the perpendicular bisector of AB is equidistant from A and B.",
+   "An interior point on an angle bisector is equally distant from the angle’s sides.",
+   "A perpendicular bisector must pass through a vertex of a triangle.",
+   "An angle bisector splits an angle into two equal angles."
+  ],
+  "answer": [
+   0,
+   1,
+   3
+  ],
+  "explanation": "Perpendicular bisectors compare distances to endpoints; angle bisectors compare distances to sides and divide angle measures equally. A perpendicular bisector need not contain any triangle vertex.",
+  "hint": "Keep the two types of distances straight: point-to-point versus point-to-line.",
+  "diagram": null,
+  "source": null
+ },
+ {
+  "id": "b8",
+  "topic": "Bisectors",
+  "type": "number",
+  "prompt": "An angle of measure 5x + 10 degrees is bisected. Each smaller angle measures 2x + 15 degrees. Find x.",
+  "answer": 20,
+  "explanation": "Two equal halves sum to the original: 2(2x + 15) = 5x + 10. Thus 4x + 30 = 5x + 10 and x = 20.",
+  "hint": "The measure of the whole angle is twice one of its halves.",
+  "diagram": null,
+  "source": null,
+  "unit": null
+ },
+ {
+  "id": "c1",
+  "topic": "Triangle centers",
+  "type": "choice",
+  "prompt": "The perpendicular bisectors of the three sides of a triangle meet at which center?",
+  "options": [
+   "Incenter",
+   "Centroid",
+   "Circumcenter",
+   "Orthocenter"
+  ],
+  "answer": 2,
+  "explanation": "The circumcenter is the intersection of the perpendicular bisectors and is equidistant from the three vertices.",
+  "hint": "Think of the center of the circle passing through all three vertices.",
+  "diagram": null,
+  "source": null
+ },
+ {
+  "id": "c2",
+  "topic": "Triangle centers",
+  "type": "choice",
+  "prompt": "The three interior angle bisectors of a triangle intersect at the…",
+  "options": [
+   "Orthocenter",
+   "Incenter",
+   "Centroid",
+   "Circumcenter"
+  ],
+  "answer": 1,
+  "explanation": "The incenter is where the interior angle bisectors meet; it is equally distant from the three sides.",
+  "hint": "This center would be used when drawing a circle that touches all three sides.",
+  "diagram": null,
+  "source": null
+ },
+ {
+  "id": "c3",
+  "topic": "Triangle centers",
+  "type": "choice",
+  "prompt": "Which three segments meet at the centroid of a triangle?",
+  "options": [
+   "Medians",
+   "Altitudes",
+   "Perpendicular bisectors",
+   "Angle bisectors"
+  ],
+  "answer": 0,
+  "explanation": "A median joins a vertex to the midpoint of its opposite side. All three medians meet at the centroid.",
+  "hint": "Think of drawing a segment from each vertex to a midpoint.",
+  "diagram": null,
+  "source": null
+ },
+ {
+  "id": "c4",
+  "topic": "Triangle centers",
+  "type": "choice",
+  "prompt": "Which three segments or lines meet at the orthocenter?",
+  "options": [
+   "Medians",
+   "Altitudes",
+   "Angle bisectors",
+   "Perpendicular bisectors"
+  ],
+  "answer": 1,
+  "explanation": "An altitude is a line through a vertex perpendicular to the opposite side (or its extension). The altitudes meet at the orthocenter.",
+  "hint": "Which triangle construction requires a right angle?",
+  "diagram": "altitude",
+  "source": null
+ },
+ {
+  "id": "c5",
+  "topic": "Triangle centers",
+  "type": "number",
+  "prompt": "In △ABC, AM is a median of length 24 and G is the centroid on AM. What is AG?",
+  "answer": 16,
+  "explanation": "The centroid divides a median 2:1 from the vertex: AG = (2/3) × 24 = 16.",
+  "hint": "The vertex-to-centroid part is the longer part of the median.",
+  "diagram": "centroid24",
+  "source": null,
+  "unit": null
+ },
+ {
+  "id": "c6",
+  "topic": "Triangle centers",
+  "type": "number",
+  "prompt": "G is the centroid on median AM. If AG = 3x + 4 and GM = x + 6, find x.",
+  "answer": 8,
+  "explanation": "Centroid ratio: AG = 2GM. Thus 3x + 4 = 2(x + 6), so 3x + 4 = 2x + 12 and x = 8.",
+  "hint": "Compare the longer and shorter segments of the median.",
+  "diagram": "centroidAlg",
+  "source": null,
+  "unit": null
+ },
+ {
+  "id": "c7",
+  "topic": "Triangle centers",
+  "type": "choice",
+  "prompt": "O is the circumcenter of △ABC, and OA = 17. What is OB?",
+  "options": [
+   "8.5",
+   "17",
+   "34",
+   "Cannot be determined"
+  ],
+  "answer": 1,
+  "explanation": "All three vertices are the same distance from the circumcenter: OA = OB = OC = 17.",
+  "hint": "The circumcenter is the center of a circle containing all three vertices.",
+  "diagram": null,
+  "source": null
+ },
+ {
+  "id": "c8",
+  "topic": "Triangle centers",
+  "type": "multi",
+  "prompt": "Select EVERY triangle center that is guaranteed to be inside any nondegenerate triangle.",
+  "options": [
+   "Incenter",
+   "Centroid",
+   "Circumcenter",
+   "Orthocenter"
+  ],
+  "answer": [
+   0,
+   1
+  ],
+  "explanation": "The incenter and centroid are always inside. Circumcenters and orthocenters can be outside an obtuse triangle (or on a boundary in a right triangle).",
+  "hint": "Consider whether the property still holds for an obtuse triangle.",
+  "diagram": null,
+  "source": null
+ },
+ {
+  "id": "c9",
+  "topic": "Triangle centers",
+  "type": "tf",
+  "prompt": "In an obtuse triangle, the orthocenter is outside the triangle.",
+  "answer": true,
+  "explanation": "The altitudes of an obtuse triangle intersect outside its interior.",
+  "hint": "Imagine extending sides of an obtuse triangle to draw the perpendicular altitudes.",
+  "diagram": null
+ },
+ {
+  "id": "c10",
+  "topic": "Triangle centers",
+  "type": "choice",
+  "prompt": "Which triangle center is the center of a circle tangent to all three sides?",
+  "options": [
+   "Circumcenter",
+   "Orthocenter",
+   "Incenter",
+   "Centroid"
+  ],
+  "answer": 2,
+  "explanation": "The incenter has equal perpendicular distances to all three sides, so it centers the inscribed circle.",
+  "hint": "The key property is equal distance to the sides, not to the vertices.",
+  "diagram": null,
+  "source": null
+ },
+ {
+  "id": "c11",
+  "topic": "Triangle centers",
+  "type": "tf",
+  "prompt": "For a right triangle, the orthocenter is the vertex with the right angle.",
+  "answer": true,
+  "explanation": "The two legs are already altitudes, so their intersection is the right-angle vertex.",
+  "hint": "What happens when two sides are already perpendicular?",
+  "diagram": null
+ },
+ {
+  "id": "c12",
+  "topic": "Triangle centers",
+  "type": "match",
+  "prompt": "Match each triangle center with the lines or segments that meet there.",
+  "rows": [
+   "Circumcenter",
+   "Incenter",
+   "Centroid",
+   "Orthocenter"
+  ],
+  "options": [
+   "Altitudes",
+   "Medians",
+   "Interior angle bisectors",
+   "Perpendicular bisectors"
+  ],
+  "answer": [
+   3,
+   2,
+   1,
+   0
+  ],
+  "explanation": "Circumcenter ↔ perpendicular bisectors; incenter ↔ angle bisectors; centroid ↔ medians; orthocenter ↔ altitudes.",
+  "hint": "Recall the four standard concurrency constructions shown in the worksheet."
+ },
+ {
+  "id": "i1",
+  "topic": "Triangle inequalities",
+  "type": "tf",
+  "prompt": "Side lengths 7, 8, and 16 can form a nondegenerate triangle.",
+  "answer": false,
+  "explanation": "The two smaller lengths add to 15, which is less than 16; a triangle requires a strict inequality.",
+  "hint": "Compare the sum of the two shorter sides with the longest side.",
+  "diagram": null
+ },
+ {
+  "id": "i2",
+  "topic": "Triangle inequalities",
+  "type": "choice",
+  "prompt": "Which set of side lengths CAN form a triangle?",
+  "options": [
+   "5, 7, 12",
+   "9, 10, 18",
+   "4, 8, 13",
+   "7, 11, 19"
+  ],
+  "answer": 1,
+  "explanation": "9 + 10 = 19 > 18, and all the other triangle inequalities also hold. In the other sets, the two shorter sides do not sum to more than the longest.",
+  "hint": "For each set, test only the sum of the two shorter lengths against the largest length.",
+  "diagram": null,
+  "source": null
+ },
+ {
+  "id": "i3",
+  "topic": "Triangle inequalities",
+  "type": "choice",
+  "prompt": "Two sides of a triangle are 11 and 17. Which interval contains ALL possible lengths x of the third side?",
+  "options": [
+   "6 < x < 28",
+   "6 ≤ x ≤ 28",
+   "11 < x < 17",
+   "0 < x < 28"
+  ],
+  "answer": 0,
+  "explanation": "Triangle inequality gives |17 − 11| < x < 17 + 11, so 6 < x < 28.",
+  "hint": "The third side must be longer than the difference and shorter than the sum.",
+  "diagram": null,
+  "source": null
+ },
+ {
+  "id": "i4",
+  "topic": "Triangle inequalities",
+  "type": "number",
+  "prompt": "Two sides are 7 and 13. What is the LARGEST integer length possible for the third side?",
+  "answer": 19,
+  "explanation": "The third side x must satisfy 13 − 7 < x < 13 + 7, so 6 < x < 20. The largest integer is 19.",
+  "hint": "Remember the upper bound is strict, so the sum itself is not allowed.",
+  "diagram": null,
+  "source": null,
+  "unit": null
+ },
+ {
+  "id": "i5",
+  "topic": "Triangle inequalities",
+  "type": "choice",
+  "prompt": "In △ABC, m∠A = 47°, m∠B = 62°, and m∠C = 71°. Order the sides from SHORTEST to LONGEST.",
+  "options": [
+   "BC < AC < AB",
+   "AB < AC < BC",
+   "AC < BC < AB",
+   "BC < AB < AC"
+  ],
+  "answer": 0,
+  "explanation": "Opposite 47° is BC (shortest), opposite 62° is AC, and opposite 71° is AB (longest).",
+  "hint": "Match each side to the angle across from it.",
+  "diagram": "anglesABC",
+  "source": null
+ },
+ {
+  "id": "i6",
+  "topic": "Triangle inequalities",
+  "type": "choice",
+  "prompt": "In △KLM, m∠L = 57° and m∠M = 64°. Order the sides from SHORTEST to LONGEST.",
+  "options": [
+   "LM < KM < KL",
+   "KM < LM < KL",
+   "KL < KM < LM",
+   "KM < KL < LM"
+  ],
+  "answer": 1,
+  "explanation": "m∠K = 180° − 57° − 64° = 59°. Opposite 57° is KM, opposite 59° is LM, and opposite 64° is KL.",
+  "hint": "First find the third angle, then order the opposite sides.",
+  "diagram": "anglesKLM",
+  "source": "30"
+ },
+ {
+  "id": "i7",
+  "topic": "Triangle inequalities",
+  "type": "choice",
+  "prompt": "In △ABC, AB = 10, BC = 15, and AC = 12. Order the angles from SMALLEST to LARGEST.",
+  "options": [
+   "∠A < ∠B < ∠C",
+   "∠B < ∠C < ∠A",
+   "∠C < ∠B < ∠A",
+   "∠C < ∠A < ∠B"
+  ],
+  "answer": 2,
+  "explanation": "Angle C is opposite AB = 10, angle B is opposite AC = 12, and angle A is opposite BC = 15.",
+  "hint": "The largest side faces the largest angle, and the smallest side faces the smallest angle.",
+  "diagram": null,
+  "source": null
+ },
+ {
+  "id": "i8",
+  "topic": "Triangle inequalities",
+  "type": "choice",
+  "prompt": "Two triangles each have a pair of corresponding sides of lengths 9 and 12. The included angle is 75° in the first and 72° in the second. Compare the sides opposite those angles.",
+  "options": [
+   "First opposite side is longer",
+   "Second opposite side is longer",
+   "Opposite sides are equal",
+   "No comparison is possible"
+  ],
+  "answer": 0,
+  "explanation": "By the Hinge Theorem (SAS Inequality), the triangle with the larger included angle has the longer third side.",
+  "hint": "Keep the two given side lengths fixed and imagine the hinge opening wider.",
+  "diagram": "hinge",
+  "source": "32"
+ },
+ {
+  "id": "i9",
+  "topic": "Triangle inequalities",
+  "type": "choice",
+  "prompt": "A triangle has sides QR = 10x − 6, RS = 6x − 15, and QS = x + 24. Which range of x makes a valid triangle?",
+  "options": [
+   "x > 3",
+   "3 < x < 5",
+   "2.5 < x < 5",
+   "x < 5"
+  ],
+  "answer": 1,
+  "explanation": "QR + RS > QS gives x > 3. RS + QS > QR gives x < 5. The last inequality is weaker. Combined: 3 < x < 5.",
+  "hint": "Write all three strict triangle inequalities and intersect their solutions.",
+  "diagram": null,
+  "source": "33"
+ },
+ {
+  "id": "i10",
+  "topic": "Triangle inequalities",
+  "type": "choice",
+  "prompt": "In △FGH, m∠F = (15x − 7)°, m∠G = (6x − 15)°, and m∠H = (4x + 2)°. Order sides from SHORTEST to LONGEST.",
+  "options": [
+   "FH < FG < GH",
+   "FG < FH < GH",
+   "GH < FG < FH",
+   "FH < GH < FG"
+  ],
+  "answer": 0,
+  "explanation": "The angles total 180°: 25x − 20 = 180, so x = 8. Angles F = 113°, G = 33°, H = 34°. Their opposite sides order FH < FG < GH.",
+  "hint": "Find x from the 180° angle sum, then compare the opposite sides.",
+  "diagram": null,
+  "source": "34"
+ },
+ {
+  "id": "i11",
+  "topic": "Triangle inequalities",
+  "type": "choice",
+  "prompt": "In △AMK, AM = x + 13, MK = 4x − 3, AK = 9x − 22, and the perimeter is 58. Order the ANGLES from SMALLEST to LARGEST.",
+  "options": [
+   "∠A < ∠K < ∠M",
+   "∠K < ∠A < ∠M",
+   "∠M < ∠K < ∠A",
+   "∠A < ∠M < ∠K"
+  ],
+  "answer": 0,
+  "explanation": "Perimeter: 14x − 12 = 58 ⇒ x = 5. Then AM = 18, MK = 17, AK = 23. Their opposite angles are A, K, M, respectively.",
+  "hint": "Solve for x using the perimeter, then match sides to opposite angles.",
+  "diagram": null,
+  "source": "35"
+ },
+ {
+  "id": "i12",
+  "topic": "Triangle inequalities",
+  "type": "multi",
+  "prompt": "A triangle has sides 19 and 34. Select EVERY possible integer length for its third side.",
+  "options": [
+   "13",
+   "21",
+   "38",
+   "52"
+  ],
+  "answer": [
+   1,
+   2,
+   3
+  ],
+  "explanation": "The third side x must satisfy |34 − 19| < x < 34 + 19, or 15 < x < 53. Thus 21, 38, and 52 work; 13 does not.",
+  "hint": "The allowable lengths lie strictly between a difference and a sum.",
+  "diagram": null,
+  "source": "28"
+ },
+ {
+  "id": "i13",
+  "topic": "Triangle inequalities",
+  "type": "tf",
+  "prompt": "In a triangle, the largest angle is always opposite the longest side.",
+  "answer": true,
+  "explanation": "Side lengths and their opposite angles have the same increasing order in every triangle.",
+  "hint": "Connect the longest side with its opposite vertex angle.",
+  "diagram": null
+ },
+ {
+  "id": "i14",
+  "topic": "Triangle inequalities",
+  "type": "choice",
+  "prompt": "Can a triangle have sides of lengths 6, 10, and 16?",
+  "options": [
+   "Yes, it is scalene",
+   "Yes, it is obtuse",
+   "No, because the smallest two add to exactly 16",
+   "No, because 16 must be the shortest side"
+  ],
+  "answer": 2,
+  "explanation": "Since 6 + 10 = 16, the points would lie on a straight line rather than form a nondegenerate triangle.",
+  "hint": "Equality does not satisfy the strict triangle inequality.",
+  "diagram": null,
+  "source": null
+ },
+ {
+  "id": "i15",
+  "topic": "Triangle inequalities",
+  "type": "choice",
+  "prompt": "In two triangles, AB = DE = 8 and AC = DF = 11. If BC > EF, what must be true about the included angles ∠A and ∠D?",
+  "options": [
+   "∠A < ∠D",
+   "∠A > ∠D",
+   "∠A = ∠D",
+   "Both included angles are right"
+  ],
+  "answer": 1,
+  "explanation": "By the Converse Hinge Theorem, with two corresponding side pairs fixed, the longer third side faces the larger included angle.",
+  "hint": "Reverse the reasoning of the Hinge Theorem: a longer opposite side means a wider included angle.",
+  "diagram": null,
+  "source": null
+ },
+ {
+  "id": "i16",
+  "topic": "Triangle inequalities",
+  "type": "number",
+  "prompt": "In △PQR, m∠P = 35° and m∠Q = 65°. What is m∠R in degrees?",
+  "answer": 80,
+  "explanation": "Triangle angles sum to 180°, so ∠R = 180° − 35° − 65° = 80°.",
+  "hint": "The three interior angles of any triangle make a straight angle altogether.",
+  "diagram": null,
+  "source": null,
+  "unit": null
+ }
+];
+const TOPICS=['Midsegments','Bisectors','Triangle centers','Triangle inequalities'];
+const TOPIC_LABELS={'Midsegments':'Midsegments','Bisectors':'Perpendicular & angle bisectors','Triangle centers':'Triangle centers','Triangle inequalities':'Triangle inequalities & algebra'};
+const TYPE_LABELS={choice:'Choose the best answer',tf:'True or false',multi:'Select all correct answers',number:'Type your answer',match:'Match each item'};
+const $=id=>document.getElementById(id);
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function svg(content,desc='Geometry diagram') {return `<svg viewBox="0 0 345 235" role="img" aria-label="${esc(desc)}" xmlns="http://www.w3.org/2000/svg">${content}</svg>`;}
+const dot=(x,y)=>`<circle class="point" cx="${x}" cy="${y}" r="3"/>`;
+const txt=(x,y,s,cl='lbl',anchor='middle')=>`<text class="${cl}" x="${x}" y="${y}" text-anchor="${anchor}">${esc(s)}</text>`;
+const line=(x1,y1,x2,y2,cl='edge')=>`<line class="${cl}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"/>`;
+function midSvg(mid,base){let t=line(170,22,40,194)+line(170,22,300,194)+line(40,194,300,194)+line(105,108,235,108,'highlight');
+ t+=line(99,102,110,112,'tick')+line(230,102,241,112,'tick');
+ t+=dot(170,22)+dot(40,194)+dot(300,194)+dot(105,108)+dot(235,108);
+ t+=txt(170,14,'A')+txt(25,203,'B')+txt(317,203,'C')+txt(95,99,'D')+txt(247,99,'E');
+ if(mid)t+=txt(170,92,mid,'mathlabel'); if(base)t+=txt(170,218,base,'mathlabel');
+ return svg(t,'Triangle ABC with D and E the midpoints of AB and AC, showing segment DE parallel to side BC');}
+function perpSvg(){let t=line(53,188,297,188)+line(173,24,53,188)+line(173,24,297,188)+line(173,24,173,188,'lightline');
+ t+=`<path d="M173 175 L185 175 L185 188" class="edge"/>`;
+ t+=line(110,183,115,193,'tick')+line(232,183,237,193,'tick');
+ t+=dot(53,188)+dot(297,188)+dot(173,24)+dot(173,188);
+ t+=txt(46,207,'A')+txt(304,207,'B')+txt(171,16,'P')+txt(170,208,'M');
+ t+=txt(78,95,'3x + 7','mathlabel')+txt(265,95,'5x − 1','mathlabel');
+ return svg(t,'P is above the midpoint M of AB; PM is perpendicular to AB, with lines PA and PB');}
+function angleSvg(){let t=line(41,118,299,30)+line(41,118,299,207)+line(41,118,299,118,'highlight');
+ t+=`<path d="M90 101 Q104 120 90 136" class="lightline"/>`;
+ t+=dot(41,118)+dot(299,30)+dot(299,207)+dot(299,118);
+ t+=txt(27,125,'B')+txt(312,27,'A')+txt(312,212,'C')+txt(307,118,'D');
+ t+=txt(155,107,'BD bisects ∠ABC','tiny');
+ return svg(t,'Ray BD divides angle ABC into two equal angles');}
+function centroidSvg(mode){let t=line(173,19,43,211)+line(173,19,303,211)+line(43,211,303,211)+line(173,19,173,211,'highlight');
+ t+=line(108,118,303,211,'lightline')+line(238,118,43,211,'lightline');
+ t+=dot(173,19)+dot(43,211)+dot(303,211)+dot(173,211)+dot(173,147);
+ t+=txt(173,12,'A')+txt(28,221,'B')+txt(316,221,'C')+txt(181,221,'M')+txt(190,149,'G');
+ t+=txt(116,197,'BM = MC','tiny');
+ if(mode==='centroid24')t+=txt(203,95,'AM = 24','mathlabel','start');
+ else {t+=txt(204,79,'AG = 3x + 4','mathlabel','start');t+=txt(204,182,'GM = x + 6','mathlabel','start');}
+ return svg(t,'Triangle ABC with AM as median and centroid G between A and midpoint M of BC');}
+function altitudeSvg(){let t=line(160,22,42,202)+line(160,22,305,202)+line(42,202,305,202)+line(160,22,160,202,'highlight');t+=`<path class="edge" d="M160 188h13v14"/>`;
+ t+=dot(160,22)+dot(42,202)+dot(305,202)+dot(160,202)+txt(160,16,'A')+txt(29,210,'B')+txt(317,210,'C')+txt(159,222,'D');return svg(t,'Altitude AD from A to BC, meeting BC at a right angle');}
+function anglesABC(){let t=line(170,23,42,205)+line(170,23,300,205)+line(42,205,300,205);t+=dot(170,23)+dot(42,205)+dot(300,205);
+ t+=txt(168,16,'A')+txt(28,219,'B')+txt(316,219,'C')+txt(170,62,'47°','mathlabel')+txt(92,187,'62°','mathlabel')+txt(248,187,'71°','mathlabel');return svg(t,'Triangle ABC with angles A=47 degrees, B=62 degrees, C=71 degrees');}
+function anglesKLM(){let t=line(42,205,173,23)+line(173,23,300,205)+line(42,205,300,205);t+=dot(42,205)+dot(173,23)+dot(300,205);
+ t+=txt(27,219,'K')+txt(173,14,'L')+txt(315,219,'M')+txt(175,68,'57°','mathlabel')+txt(257,188,'64°','mathlabel');return svg(t,'Triangle KLM with angle L=57 degrees and angle M=64 degrees');}
+function hingeSvg(){let t='';
+ // Both diagrams have equal side pairs 9 and 12; first included angle larger.
+ t+=line(27,198,44,56)+line(27,198,158,186)+line(44,56,158,186);
+ t+=line(192,198,209,56)+line(192,198,325,178)+line(209,56,325,178);
+ t+=txt(17,213,'A')+txt(40,45,'B')+txt(161,203,'C')+txt(187,213,'D')+txt(210,45,'E')+txt(330,191,'F');
+ t+=txt(23,119,'9','mathlabel')+txt(99,209,'12','mathlabel')+txt(189,119,'9','mathlabel')+txt(275,210,'12','mathlabel');
+ t+=txt(63,177,'75°','mathlabel')+txt(224,175,'72°','mathlabel');
+ t+=txt(85,23,'Triangle 1','tiny')+txt(258,23,'Triangle 2','tiny');
+ return svg(t,'Two triangles with matching sides 9 and 12 and included angles 75 degrees and 72 degrees');}
+function diagram(id){switch(id){case 'mid26':return midSvg('DE = ?','BC = 26');case 'midAlg':return midSvg('DE = 3x + 2','BC = 10x − 4');case 'mid14':return midSvg('DE = 14','BC = ?');case 'midPlain':return midSvg('','');case 'perpBis':return perpSvg();case 'angleBis':return angleSvg();case 'centroid24':case 'centroidAlg':return centroidSvg(id);case 'altitude':return altitudeSvg();case 'anglesABC':return anglesABC();case 'anglesKLM':return anglesKLM();case 'hinge':return hingeSvg();default:return '';}}
+let selectedCount='10';let session=null;
+function setupTopics(){const totals=Object.fromEntries(TOPICS.map(t=>[t,BANK.filter(q=>q.topic===t).length]));
+ $('topics').innerHTML=TOPICS.map(t=>`<label class="topic-check"><input type="checkbox" value="${esc(t)}" checked><span>${esc(TOPIC_LABELS[t])}</span><small>${totals[t]} questions</small></label>`).join('');}
+function setMode(n){selectedCount=n;document.querySelectorAll('.mode').forEach(el=>el.setAttribute('aria-pressed',el.dataset.count===n?'true':'false'));}
+function shuffle(arr){arr=[...arr];for(let i=arr.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[arr[i],arr[j]]=[arr[j],arr[i]];}return arr;}
+function balancedSample(pool,n,mix){if(n>=pool.length)return mix?shuffle(pool):[...pool];const cats=TOPICS.filter(t=>pool.some(q=>q.topic===t));const g=Object.fromEntries(cats.map(t=>[t,mix?shuffle(pool.filter(q=>q.topic===t)):pool.filter(q=>q.topic===t)]));const a=[];let turn=0;while(a.length<n){const t=cats[turn++%cats.length];if(g[t].length)a.push(g[t].shift());}return mix?shuffle(a):a;}
+function showScreen(which){$('setup').style.display=which==='setup'?'block':'none';$('quizwrap').style.display=which==='quiz'?'block':'none';$('result').style.display=which==='result'?'block':'none';window.scrollTo({top:0,behavior:'smooth'});}
+function start(items=null){let chosen,random=$('shuffle').checked;if(items){chosen=[...items];if(random)chosen=shuffle(chosen);}else{const topics=[...document.querySelectorAll('#topics input:checked')].map(e=>e.value);if(!topics.length){alert('Select at least one topic.');return;}const pool=BANK.filter(q=>topics.includes(q.topic));const len=selectedCount==='all'?pool.length:Math.min(Number(selectedCount),pool.length);chosen=balancedSample(pool,len,random);}
+ session={questions:chosen,pos:0,correct:0,records:[]};showScreen('quiz');renderQuestion();}
+function correctLabel(q){if(q.type==='number')return `${q.answer}${q.unit?` ${q.unit}`:''}`;if(q.type==='tf')return q.answer?'True':'False';if(q.type==='choice')return q.options[q.answer];if(q.type==='multi')return q.answer.map(i=>q.options[i]).join(' • ');if(q.type==='match')return q.rows.map((r,i)=>`${r}: ${q.options[q.answer[i]]}`).join(' | ');return '';}
+function renderQuestion(){const q=session.questions[session.pos];$('qtitle').textContent=q.prompt;$('qtype').textContent=TYPE_LABELS[q.type]+(q.source?` • Worksheet-style #${q.source}`:'');$('topicpill').textContent=TOPIC_LABELS[q.topic];$('countLabel').textContent=`Question ${session.pos+1} of ${session.questions.length}`;$('scoreLive').textContent=`${session.correct} correct so far`;
+ const pc=100*session.pos/session.questions.length;$('progressFill').style.width=`${pc}%`;$('progress').setAttribute('aria-valuenow',Math.round(pc));
+ $('diagramSlot').innerHTML=q.diagram?`<div class="qdiagram">${diagram(q.diagram)}</div>`:'';
+ if(q.type==='choice'||q.type==='tf'||q.type==='multi'){
+ const options=q.type==='tf'?['True','False']:q.options;
+ $('answerSlot').innerHTML=`<div class="choices" role="group" aria-label="Answer choices">${options.map((o,i)=>`<label class="option" data-index="${i}"><input type="${q.type==='multi'?'checkbox':'radio'}" name="answer" value="${i}"><span class="letter">${q.type==='tf'?'':String.fromCharCode(65+i)}</span><span>${esc(o)}</span></label>`).join('')}</div>`;
+ }else if(q.type==='number'){
+ $('answerSlot').innerHTML=`<div class="numberbox"><label for="numberAnswer">Your answer${q.unit?` (${esc(q.unit)})`:''}</label><input id="numberAnswer" type="text" inputmode="decimal" autocomplete="off" placeholder="Enter a number" aria-describedby="numberTip"><small id="numberTip" class="tip">You may enter an integer, decimal, or fraction (for example, 3/2).</small></div>`;
+ }else if(q.type==='match'){
+ $('answerSlot').innerHTML=`<div class="matchrows">${q.rows.map((r,i)=>`<label class="matchrow"><strong>${esc(r)}</strong><select data-row="${i}" aria-label="Match ${esc(r)}"><option value="">Choose a match…</option>${q.options.map((o,j)=>`<option value="${j}">${esc(o)}</option>`).join('')}</select></label>`).join('')}</div>`;
+ }
+ $('feedback').className='feedback';$('feedback').style.display='none';$('feedback').innerHTML='';$('status').textContent='';$('checkBtn').style.display='inline-flex';$('checkBtn').disabled=false;$('nextBtn').style.display='none';$('skipBtn').disabled=false;
+ $('hintText').textContent=q.hint;$('hintText').style.display='none';$('hintToggle').setAttribute('aria-expanded','false');$('hintToggle').textContent='◇ Need a hint?';
+ if(q.type==='number'){$('numberAnswer').focus({preventScroll:true});}
+}
+function parseVal(raw){if(raw==null)return NaN;raw=String(raw).trim().replace(/\u2212/g,'-');const m=raw.match(/^([+-]?(?:\d+(?:\.\d*)?|\.\d+))(?:\s*\/\s*([+-]?(?:\d+(?:\.\d*)?|\.\d+)))?$/);if(!m)return NaN;const d=m[2]==null?1:Number(m[2]);return d===0?NaN:Number(m[1])/d;}
+function responseFor(q){if(q.type==='choice'||q.type==='tf'){const el=document.querySelector('input[name="answer"]:checked');return el?Number(el.value):null;}
+ if(q.type==='multi')return [...document.querySelectorAll('input[name="answer"]:checked')].map(el=>Number(el.value));
+ if(q.type==='number')return $('numberAnswer').value.trim();
+ if(q.type==='match'){return [...document.querySelectorAll('select[data-row]')].map(el=>el.value===''?null:Number(el.value));}}
+function validate(q,a){if(a===null||(q.type==='number'&&!a)||(q.type==='multi'&&!a.length)||(q.type==='match'&&a.some(x=>x===null)))return 'Please enter or select an answer.';
+ if(q.type==='number'&&!Number.isFinite(parseVal(a)))return 'Enter a valid number, decimal, or fraction.';return '';}
+function isCorrect(q,a){if(q.type==='choice')return q.answer===a;if(q.type==='tf')return (a===0)===q.answer;if(q.type==='number')return Math.abs(parseVal(a)-q.answer)<1e-7;if(q.type==='multi')return q.answer.length===a.length&&q.answer.every(x=>a.includes(x));if(q.type==='match')return q.answer.every((x,i)=>x===a[i]);return false;}
+function userLabel(q,a){if(a==null)return 'Skipped';if(q.type==='choice')return q.options[a]??'Skipped';if(q.type==='tf')return a===0?'True':'False';if(q.type==='number')return a;if(q.type==='multi')return a.length?a.map(i=>q.options[i]).join(' • '):'No selections';if(q.type==='match')return q.rows.map((r,i)=>`${r}: ${q.options[a[i]]||'—'}`).join(' | ');return '';}
+function markOptions(q,a){if(q.type==='choice'||q.type==='tf'||q.type==='multi'){document.querySelectorAll('.option').forEach((label,i)=>{let good=q.type==='tf'?(i===(q.answer?0:1)):(q.type==='choice'?i===q.answer:q.answer.includes(i));let picked=q.type==='multi'?(Array.isArray(a)&&a.includes(i)):a===i;if(good)label.classList.add('correct');if(picked&&!good)label.classList.add('wrong');label.classList.add('locked');label.querySelector('input').disabled=true;});}
+ else if(q.type==='number')$('numberAnswer').disabled=true;else if(q.type==='match')document.querySelectorAll('.matchrow select').forEach(sel=>sel.disabled=true);}
+function grade(skipped=false){let q=session.questions[session.pos];let a=skipped?null:responseFor(q);let warning=skipped?'':validate(q,a);if(warning){$('status').textContent=warning;return;}$('status').textContent='';const pass=!skipped&&isCorrect(q,a);session.records.push({q,answer:a,correct:pass});if(pass)session.correct++;markOptions(q,a);$('feedback').className=`feedback ${pass?'good':'bad'}`;$('feedback').style.display='block';$('feedback').innerHTML=`<h3>${pass?'✓ Great job!':skipped?'Question skipped':'Not quite — here’s how to solve it'}</h3><p class="answerline">Answer: ${esc(correctLabel(q))}</p><p>${esc(q.explanation)}</p>`;
+ $('checkBtn').style.display='none';$('skipBtn').disabled=true;$('nextBtn').style.display='inline-flex';$('nextBtn').textContent=session.pos===session.questions.length-1?'See my results →':'Next question →';$('scoreLive').textContent=`${session.correct} correct so far`;}
+function next(){if(!session||session.records.length<=session.pos)return;session.pos++;if(session.pos>=session.questions.length)finish();else{renderQuestion();window.scrollTo({top:0,behavior:'smooth'});}}
+function finish(){showScreen('result');let total=session.questions.length,score=session.correct,percent=Math.round(100*score/total),miss=session.records.filter(r=>!r.correct).length;
+ const by=TOPICS.map(t=>({t,records:session.records.filter(r=>r.q.topic===t)})).filter(o=>o.records.length);
+ const review=session.records.map((r,i)=>`<details class="reviewItem"><summary><span class="dot ${r.correct?'good':'bad'}">${r.correct?'✓':'✕'}</span><strong>${i+1}. ${esc(r.q.prompt)}</strong></summary><div class="reviewbody"><p><b>Your answer:</b> ${esc(userLabel(r.q,r.answer))}</p><p><b>Answer:</b> ${esc(correctLabel(r.q))}</p><p><b>Why:</b> ${esc(r.q.explanation)}</p></div></details>`).join('');
+ $('result').innerHTML=`<div class="resultHero"><div class="resultCircle">${percent}%</div><div class="eyebrow">Quiz completed</div><h2>${percent>=90?'Excellent work!':percent>=70?'Great progress!':'Keep practicing—you’re learning!'}</h2><p class="subtitle">You got <b>${score} of ${total}</b> questions right.${miss?' Review the explanations and retry your missed questions.':' You answered every question correctly!'}</p></div>
+ <div class="resultActions"><button class="btn redo" id="retryBtn" ${miss?'':'disabled'}>↻ Retry ${miss} missed</button><button class="btn secondary" id="againBtn">New quiz</button><button class="btn ghost" id="printBtn">Print results</button></div>
+ <h3 class="heading" style="font-size:18px">Performance by topic</h3><div class="topicRows">${by.map(o=>{let s=o.records.filter(r=>r.correct).length;return `<div class="topicRow"><span>${esc(TOPIC_LABELS[o.t])}</span><span class="miniTrack"><span style="width:${100*s/o.records.length}%"></span></span><b>${s}/${o.records.length}</b></div>`;}).join('')}</div>
+ <section class="review"><h3 class="heading" style="font-size:18px">Review every question</h3><p class="sub" style="margin-bottom:10px">Open a question to see your answer and the worked explanation.</p>${review}</section>`;
+ $('retryBtn').addEventListener('click',()=>start(session.records.filter(r=>!r.correct).map(r=>r.q)));
+ $('againBtn').addEventListener('click',()=>showScreen('setup'));
+ $('printBtn').addEventListener('click',()=>window.print());
+}
+setupTopics();setMode('10');
+document.querySelectorAll('.mode').forEach(el=>el.addEventListener('click',()=>setMode(el.dataset.count)));
+$('start').addEventListener('click',()=>start());
+$('checkBtn').addEventListener('click',()=>grade(false));
+$('skipBtn').addEventListener('click',()=>grade(true));
+$('nextBtn').addEventListener('click',next);
+$('hintToggle').addEventListener('click',()=>{let visible=$('hintText').style.display!=='none';$('hintText').style.display=visible?'none':'block';$('hintToggle').textContent=visible?'◇ Need a hint?':'◇ Hide hint';$('hintToggle').setAttribute('aria-expanded',visible?'false':'true');});
+$('quitBtn').addEventListener('click',()=>{if(session&&session.records.length>0&&session.records.length<session.questions.length&&!confirm('Leave this quiz? Your current progress will be lost.'))return;showScreen('setup');});
+document.addEventListener('keydown',e=>{if($('quizwrap').style.display==='none')return;if(e.key==='Enter'&&e.target.id==='numberAnswer'){e.preventDefault();if($('nextBtn').style.display!=='none')next();else grade(false);}});
+</script>
+<div class="study-quiz-footer"><span>Practice privately on your device · </span><a href="../index.html">Back to the quiz library</a></div></body>
+</html>
