@@ -2,20 +2,20 @@
   {
     "id": "theo-unit4",
     "subject": "Theology",
-    "title": "Introduction to the Sacraments · Unit 4",
-    "subtitle": "Seven sacraments, grace, and Christian life",
-    "detail": "Matter, form, minister; liturgy and grace; initiation and OCIA; gifts and deadly sins; Eucharist, healing, Holy Orders, Matrimony, sacramentals.",
+    "title": "Theology Unit 4 · Initiation through Eucharist",
+    "subtitle": "Sacraments of Initiation, gifts, sins & Eucharist",
+    "detail": "Baptism, Confirmation, OCIA, seven gifts of the Holy Spirit, seven deadly sins, and Eucharist. Ends before Sacraments of Healing.",
     "date": "2026-11-29",
-    "length": "102 questions",
+    "length": "38 questions",
     "tags": [
-      "Sacraments",
-      "Eucharist",
-      "Grace",
-      "Holy Orders"
+      "Sacraments of Initiation",
+      "Confirmation",
+      "Holy Spirit",
+      "Eucharist"
     ],
     "filename": "theology_unit4_sacraments_quiz.html",
     "icon": "sparkles",
-    "time": "10–45 min"
+    "time": "10–30 min"
   },
   {
     "id": "spanish-final",
