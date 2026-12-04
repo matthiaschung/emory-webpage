@@ -1,5 +1,23 @@
 [
   {
+    "id": "theo-service",
+    "subject": "Theology",
+    "title": "Holy Orders, Matrimony & Sacramentals",
+    "subtitle": "Unit 4 · Sacraments of Service of Communion",
+    "detail": "Deacons, priests, bishops, celibacy, marriage as a covenant, free/total/faithful/fruitful love, annulment, and sacramentals.",
+    "date": "2026-12-03",
+    "length": "47 questions",
+    "tags": [
+      "Holy Orders",
+      "Matrimony",
+      "Sacraments",
+      "Sacramentals"
+    ],
+    "filename": "theology_unit4_service_communion_matrimony_quiz.html",
+    "icon": "sparkles",
+    "time": "10–35 min"
+  },
+  {
     "id": "english-units5-6",
     "subject": "English",
     "title": "Latin & Greek Roots · Units Five & Six",
