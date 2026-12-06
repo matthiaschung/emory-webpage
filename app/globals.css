@@ -130,15 +130,40 @@ nav {
 }
 
 nav > a,
-.nav-menu > a {
+.nav-menu > a,
+.research-menu > summary {
   padding: 9px 0;
   border-bottom: 2px solid transparent;
   transition: color 160ms ease, border-color 160ms ease;
 }
 
+.research-menu > summary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 0 2px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.research-menu > summary::-webkit-details-marker {
+  display: none;
+}
+
+.research-menu > summary::after {
+  width: 5px;
+  height: 5px;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  content: "";
+  transform: rotate(45deg);
+}
+
 nav > a:hover,
 .nav-menu:hover > a,
-.nav-menu:focus-within > a {
+.nav-menu:focus-within > a,
+.research-menu > summary:hover,
+.research-menu[open] > summary {
   color: var(--emory-blue);
   border-color: var(--emory-gold);
 }
@@ -172,10 +197,16 @@ nav > a.active-nav,
 }
 
 .nav-menu:hover .nav-submenu,
-.nav-menu:focus-within .nav-submenu {
+.nav-menu:focus-within .nav-submenu,
+.research-menu[open] .nav-submenu {
   opacity: 1;
   pointer-events: auto;
   transform: translateY(0);
+}
+
+.research-menu .nav-submenu {
+  left: 0;
+  right: auto;
 }
 
 .nav-submenu a {
@@ -189,24 +220,6 @@ nav > a.active-nav,
 .nav-submenu a.active-nav {
   background: rgba(255, 184, 28, 0.16);
   color: var(--emory-blue);
-}
-
-nav .latent-link {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  color: var(--emory-blue);
-  font-weight: 600;
-}
-
-.latent-link span {
-  border-radius: 999px;
-  background: var(--emory-gold);
-  color: var(--emory-blue-deep);
-  padding: 3px 8px;
-  font-size: 9px;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
 }
 
 .hero {
@@ -446,16 +459,6 @@ h1 em {
   color: white;
   font-weight: 600;
   border-bottom: 1px solid var(--emory-gold);
-}
-
-.soon-pill {
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  border-radius: 999px;
-  padding: 5px 10px;
-  color: var(--emory-gold-soft);
-  font-size: 10px;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
 }
 
 .section {
@@ -1222,7 +1225,7 @@ footer a:hover {
 
   nav {
     width: 100%;
-    overflow-x: auto;
+    flex-wrap: wrap;
     gap: 22px;
     padding-bottom: 4px;
   }
@@ -1330,14 +1333,6 @@ footer a:hover {
 
   nav {
     font-size: 12px;
-  }
-
-  nav .latent-link {
-    order: -1;
-  }
-
-  .latent-link span {
-    display: none;
   }
 
   .hero-grid {

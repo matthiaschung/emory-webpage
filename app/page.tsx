@@ -2,18 +2,39 @@ const Arrow = () => <span aria-hidden="true">↗</span>;
 
 const publications = [
   {
-    year: "2026",
+    year: "2027",
     authors: "M. Chung, Y. Bu, D. Verma",
     title: "Physics-conforming Latent Twins",
-    venue: "Preprint",
-    href: "https://arxiv.org/abs/2606.15053"
+    venue: "Computer Methods in Applied Mechanics and Engineering, 463, Part A, 119351",
+    href: "https://doi.org/10.1016/j.cma.2026.119351"
+  },
+  {
+    year: "2026",
+    authors: "M. Chung, J. M. Solomon, D. Verma",
+    title: "Stochastic Latent Twins: Learning Stochastic Solution Operators",
+    venue: "arXiv preprint 2610.21084",
+    href: "https://arxiv.org/abs/2610.21084"
+  },
+  {
+    year: "2026",
+    authors: "J. E. Darges, B. Maboudi Afkham, M. Chung",
+    title: "Neural Optimal Design of Experiment for Inverse Problems",
+    venue: "Journal of Mathematical Imaging and Vision, 68, 75",
+    href: "https://doi.org/10.1007/s10851-026-01354-1"
+  },
+  {
+    year: "2026",
+    authors: "D. Verma, R. Chen, M. Chung",
+    title: "Latent Twin Operator",
+    venue: "arXiv preprint 2609.35531",
+    href: "https://arxiv.org/abs/2609.35531"
   },
   {
     year: "2026",
     authors: "J. M. Solomon, R. Leburu, M. Chung",
     title:
       "Variational Sparse Paired Autoencoders (vsPAIR) for Inverse Problems and Uncertainty Quantification",
-    venue: "Journal of Mathematical Imaging and Vision, 68",
+    venue: "Journal of Mathematical Imaging and Vision, 68, 60",
     href: "https://link.springer.com/article/10.1007/s10851-026-01345-2"
   },
   {
@@ -22,23 +43,23 @@ const publications = [
       "Y. Yang, M. Naeem, M. van Assen, J. Yerly, D. Piccini, M. Stuber, J. Oshinski, M. Chung",
     title:
       "Accelerated reconstruction of 5D free-running MRI with variable projection-augmented Lagrangian (VPAL)",
-    venue: "Magnetic Resonance Imaging, 129",
-    href: "https://arxiv.org/abs/2503.15711"
+    venue: "Magnetic Resonance Imaging, 129, 110643",
+    href: "https://doi.org/10.1016/j.mri.2026.110643"
   },
   {
     year: "2026",
     authors: "M. Chung, D. Verma, M. Collins, et al.",
     title: "Latent Twins",
-    venue: "Machine Learning: Science and Technology, 7(2)",
+    venue: "Machine Learning: Science and Technology, 7(2), 025039",
     href: "https://iopscience.iop.org/article/10.1088/2632-2153/ae538e"
   },
   {
-    year: "2025",
+    year: "2026",
     authors: "E. Hart, J. Chung, M. Chung",
     title:
       "A Paired Autoencoder Framework for Inverse Problems via Bayes Risk Minimization",
-    venue: "SIAM Journal on Scientific Computing",
-    href: "https://arxiv.org/abs/2501.14636"
+    venue: "SIAM Journal on Scientific Computing, 48(2), C385–C414",
+    href: "https://doi.org/10.1137/25M1726935"
   },
   {
     year: "2025",
@@ -70,10 +91,13 @@ export default function Home() {
             <span>Matthias</span> Chung
           </a>
           <nav aria-label="Main navigation">
-            <a className="latent-link" href="#latent-twins">
-              Latent Twins <span>Coming soon</span>
-            </a>
-            <a href="#research">Research</a>
+            <details className="nav-menu research-menu">
+              <summary>Research</summary>
+              <div className="nav-submenu" aria-label="Research submenu">
+                <a href="#research">Research overview</a>
+                <a href="/latent-twins">Latent Twins</a>
+              </div>
+            </details>
             <a href="#publications">Publications</a>
             <div className="nav-menu">
               <a href="#about">About</a>
@@ -145,13 +169,13 @@ export default function Home() {
                 science.
               </p>
               <div className="latent-actions">
-                <span className="soon-pill">Dedicated page coming soon</span>
+                <a href="/latent-twins">Explore Latent Twins</a>
                 <a
-                  href="https://arxiv.org/abs/2606.15053"
+                  href="https://doi.org/10.1088/2632-2153/ae538e"
                   target="_blank"
                   rel="noreferrer"
                 >
-                  Read the latest paper <Arrow />
+                  Read the original paper
                 </a>
               </div>
             </div>

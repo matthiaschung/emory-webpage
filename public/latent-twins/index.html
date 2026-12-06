@@ -1,0 +1,2169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Latent Twins | Matthias Chung</title>
+  <meta name="description" content="Explore the Latent Twins research initiative, its publications, and its research group.">
+  <meta property="og:title" content="Latent Twins | Matthias Chung">
+  <meta property="og:description" content="Explore the Latent Twins research initiative, its publications, and its research group.">
+  <meta property="og:image" content="https://matthiaschung.github.io/emory-webpage/public/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../favicon-tia.svg" type="image/svg+xml">
+  <style>@import "https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,500;0,600;1,500&family=Work+Sans:wght@400;500;600&display=swap";
+
+/* ../../..app/latent-twins/latent-twins.module.css */
+.latent_twins_page {
+  --blue: #002878;
+  --blue-deep: #061c46;
+  --blue-bright: #174f9b;
+  --gold: #ffb81c;
+  --gold-soft: #ffd678;
+  --paper: #fffefa;
+  --cream: #f7f5ef;
+  --ink: #111b2d;
+  --muted: #5f6877;
+  --line: #d8dce4;
+  --serif:
+    "Spectral",
+    Georgia,
+    "Times New Roman",
+    serif;
+  --sans:
+    "Work Sans",
+    Avenir,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+  min-height: 100vh;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.65;
+}
+.latent_twins_page * {
+  box-sizing: border-box;
+}
+.latent_twins_page a {
+  color: inherit;
+  text-decoration: none;
+}
+.latent_twins_page button {
+  font: inherit;
+}
+.latent_twins_page a:focus-visible,
+.latent_twins_page button:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+.latent_twins_shell {
+  width: min(1180px, calc(100% - 48px));
+  margin-inline: auto;
+}
+.latent_twins_skipLink {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  transform: translateY(-160%);
+  background: white;
+  color: var(--blue);
+  padding: 10px 16px;
+  font-weight: 600;
+}
+.latent_twins_skipLink:focus {
+  transform: translateY(0);
+}
+.latent_twins_header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 254, 250, .96);
+  border-bottom: 1px solid rgba(17, 27, 45, .1);
+  backdrop-filter: blur(12px);
+}
+.latent_twins_emoryBar {
+  background: var(--blue-deep);
+  color: #dbe5fb;
+  font-size: .75rem;
+}
+.latent_twins_emoryBar .latent_twins_shell {
+  min-height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.latent_twins_emoryBar a {
+  color: white;
+  font-weight: 600;
+}
+.latent_twins_nav {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+.latent_twins_wordmark {
+  flex: 0 0 auto;
+  font-family: var(--serif);
+  font-size: 1.45rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.latent_twins_wordmark span {
+  color: var(--blue);
+}
+.latent_twins_nav nav {
+  display: flex;
+  gap: 32px;
+  color: #344056;
+  font-size: .82rem;
+  font-weight: 600;
+}
+.latent_twins_nav nav a {
+  transition: color .2s ease;
+}
+.latent_twins_nav nav a:hover {
+  color: var(--blue);
+}
+.latent_twins_kicker {
+  margin: 0 0 18px;
+  color: var(--blue);
+  font-size: .76rem;
+  font-weight: 600;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+}
+.latent_twins_hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(
+      145deg,
+      #fffefa 0%,
+      #f2f5fb 100%);
+}
+.latent_twins_hero::before {
+  content: "";
+  position: absolute;
+  width: 560px;
+  height: 560px;
+  right: -180px;
+  top: -280px;
+  border: 1px solid rgba(0, 40, 120, .08);
+  border-radius: 50%;
+}
+.latent_twins_heroGrid {
+  min-height: 590px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(360px, .7fr);
+  align-items: center;
+  gap: clamp(50px, 8vw, 110px);
+  padding-block: 78px 88px;
+}
+.latent_twins_heroCopy,
+.latent_twins_conceptPanel {
+  position: relative;
+  z-index: 1;
+}
+.latent_twins_heroCopy h1 {
+  margin: 0 0 24px;
+  font-family: var(--serif);
+  font-size: clamp(4.5rem, 8vw, 7.4rem);
+  line-height: .86;
+  letter-spacing: -.065em;
+  font-weight: 600;
+}
+.latent_twins_heroCopy h1 em {
+  color: var(--blue);
+  font-weight: 500;
+}
+.latent_twins_lede {
+  max-width: 690px;
+  margin: 0;
+  color: #42506a;
+  font-family: var(--serif);
+  font-size: clamp(1.2rem, 1.8vw, 1.5rem);
+  line-height: 1.55;
+}
+.latent_twins_heroActions {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  margin-top: 34px;
+  font-size: .82rem;
+  font-weight: 600;
+}
+.latent_twins_primaryButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  min-width: 270px;
+  padding: 14px 18px;
+  background: var(--blue);
+  color: white !important;
+}
+.latent_twins_paperLink {
+  border-bottom: 1px solid var(--gold);
+}
+.latent_twins_conceptPanel {
+  margin: 0;
+  padding: clamp(14px, 2.5vw, 26px);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  background: var(--paper);
+  box-shadow: 0 18px 48px rgba(6, 28, 70, .09);
+}
+.latent_twins_conceptPanel figcaption {
+  margin: 0 0 16px;
+  color: var(--blue-deep);
+  font-family: var(--serif);
+  font-size: clamp(1.2rem, 2.1vw, 1.55rem);
+  line-height: 1.2;
+}
+.latent_twins_conceptDiagram {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: clamp(8px, 2vw, 20px);
+  font-size: .875rem;
+  text-align: center;
+}
+.latent_twins_conceptPhysical {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  color: var(--blue-deep);
+  font-weight: 600;
+}
+.latent_twins_conceptPhysical > span {
+  display: block;
+  padding: 6px 3px;
+}
+.latent_twins_conceptField {
+  height: 60px;
+  background:
+    repeating-radial-gradient(
+      ellipse at 24% 77%,
+      transparent 0 8px,
+      rgba(255, 255, 255, .5) 9px 10px,
+      transparent 11px 15px),
+    linear-gradient(
+      120deg,
+      #174f9b,
+      #a6c9e5 66%,
+      #e8eff9);
+}
+.latent_twins_conceptObservations {
+  background:
+    radial-gradient(
+      circle,
+      #ffe0a1 0 2px,
+      #153b72 2.5px 3.5px,
+      transparent 4px) 7px 3px / 24px 20px,
+    linear-gradient(
+      135deg,
+      #1d5596,
+      #d8e7f5);
+}
+.latent_twins_conceptConversion {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 10px;
+  padding: 9px 0;
+  color: var(--blue-bright);
+  line-height: 1.45;
+}
+.latent_twins_conceptConversion span {
+  white-space: nowrap;
+}
+.latent_twins_conceptLatent {
+  position: relative;
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  min-height: 74px;
+  justify-items: center;
+  align-content: center;
+  row-gap: 7px;
+  border-radius: 6px;
+  background: var(--blue-deep);
+  color: white;
+  line-height: 1.25;
+}
+.latent_twins_conceptLatent > strong {
+  grid-row: 2;
+  font-weight: 600;
+}
+.latent_twins_conceptLatent > :nth-child(2) {
+  grid-column: 1;
+}
+.latent_twins_conceptLatent > :last-child {
+  grid-column: 2;
+}
+.latent_twins_conceptCode {
+  display: flex;
+  gap: 4px;
+}
+.latent_twins_conceptCode i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #a6c9e5;
+}
+.latent_twins_conceptDataCode i {
+  background: var(--gold-soft);
+}
+.latent_twins_conceptMapping {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: 23%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  gap: 5px;
+  color: var(--gold-soft);
+  font-size: .8rem;
+}
+.latent_twins_conceptMapping i {
+  position: relative;
+  height: 1px;
+  background: currentColor;
+}
+.latent_twins_conceptMapping i::after {
+  position: absolute;
+  top: -2px;
+  right: 0;
+  width: 5px;
+  height: 5px;
+  border-top: 1px solid currentColor;
+  border-right: 1px solid currentColor;
+  content: "";
+  transform: rotate(45deg);
+}
+.latent_twins_conceptMapping i:nth-of-type(2) {
+  transform: scaleX(-1);
+}
+.latent_twins_manifesto {
+  padding: 66px 0;
+  background: var(--blue);
+  color: white;
+}
+.latent_twins_manifestoGrid {
+  display: grid;
+  grid-template-columns: .45fr 1.55fr;
+  gap: 70px;
+  align-items: start;
+}
+.latent_twins_manifesto .latent_twins_kicker {
+  color: var(--gold-soft);
+}
+.latent_twins_manifesto blockquote {
+  margin: 0;
+  max-width: 880px;
+  font-family: var(--serif);
+  font-size: clamp(1.7rem, 3.2vw, 2.8rem);
+  line-height: 1.25;
+}
+.latent_twins_connections,
+.latent_twins_papers,
+.latent_twins_people {
+  padding: 108px 0;
+}
+.latent_twins_sectionHeading {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(300px, .65fr);
+  gap: 70px;
+  align-items: end;
+  margin-bottom: 54px;
+}
+.latent_twins_sectionHeading h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(2.6rem, 4.6vw, 4rem);
+  line-height: 1.03;
+  letter-spacing: -.04em;
+}
+.latent_twins_sectionHeading > p {
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: 1.02rem;
+}
+.latent_twins_connections {
+  background: var(--paper);
+}
+.latent_twins_frontierExplorer {
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background:
+    linear-gradient(
+      125deg,
+      #f5f7fb 0%,
+      #fffefa 72%);
+}
+.latent_twins_frontierContent {
+  min-height: 420px;
+  display: grid;
+  grid-template-columns: .34fr 1fr;
+  grid-template-rows: auto auto 1fr;
+  column-gap: clamp(38px, 7vw, 92px);
+  padding: clamp(42px, 7vw, 84px);
+  animation: latent_twins_settleIn .45s cubic-bezier(.2, .8, .2, 1) both;
+}
+.latent_twins_frontierCount {
+  grid-row: 1 / 4;
+  margin: 6px 0 0;
+  color: var(--blue);
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .15em;
+}
+.latent_twins_frontierContent h3 {
+  margin: 0 0 20px;
+  max-width: 720px;
+  font-family: var(--serif);
+  font-size: clamp(2.6rem, 5vw, 4.6rem);
+  line-height: 1;
+  letter-spacing: -.04em;
+}
+.latent_twins_frontierDetail {
+  max-width: 760px;
+  margin: 0;
+  color: #44516a;
+  font-family: var(--serif);
+  font-size: clamp(1.1rem, 1.7vw, 1.35rem);
+  line-height: 1.55;
+}
+.latent_twins_frontierContent ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-self: end;
+  margin: 38px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.latent_twins_frontierContent li {
+  padding: 8px 13px;
+  border: 1px solid rgba(0, 40, 120, .17);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, .72);
+  color: var(--blue-deep);
+  font-size: .78rem;
+}
+.latent_twins_frontierControls {
+  min-height: 76px;
+  display: grid;
+  grid-template-columns: 76px 1fr 76px;
+  border-top: 1px solid var(--line);
+}
+.latent_twins_frontierControls > button {
+  border: 0;
+  background: white;
+  color: var(--blue);
+  cursor: pointer;
+  font-size: 1.25rem;
+  transition: color .2s ease, background .2s ease;
+}
+.latent_twins_frontierControls > button:first-child {
+  border-right: 1px solid var(--line);
+}
+.latent_twins_frontierControls > button:last-child {
+  border-left: 1px solid var(--line);
+}
+.latent_twins_frontierControls > button:hover {
+  background: var(--blue);
+  color: white;
+}
+.latent_twins_frontierDots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+}
+.latent_twins_frontierDots button {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 1px solid rgba(0, 40, 120, .45);
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+  transition:
+    width .25s ease,
+    border-radius .25s ease,
+    background .25s ease;
+}
+.latent_twins_frontierDots button.latent_twins_frontierDotActive {
+  width: 34px;
+  border-color: var(--blue);
+  border-radius: 999px;
+  background: var(--blue);
+}
+.latent_twins_papers {
+  background: var(--cream);
+}
+.latent_twins_publicationExplorer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 350px;
+  min-height: 710px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: white;
+}
+.latent_twins_publicationTree {
+  position: relative;
+  min-height: 710px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 50% 49%,
+      rgba(255, 184, 28, .1),
+      transparent 22%),
+    linear-gradient(rgba(0, 40, 120, .025) 1px, transparent 1px),
+    linear-gradient(
+      90deg,
+      rgba(0, 40, 120, .025) 1px,
+      transparent 1px);
+  background-size:
+    auto,
+    42px 42px,
+    42px 42px;
+}
+.latent_twins_publicationLines {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.latent_twins_publicationLines line {
+  stroke: rgba(0, 40, 120, .25);
+  stroke-width: .9;
+  vector-effect: non-scaling-stroke;
+  transition:
+    stroke .35s ease,
+    stroke-width .35s ease,
+    opacity .35s ease;
+}
+.latent_twins_publicationLines line.latent_twins_activeBranch {
+  stroke: var(--gold);
+  stroke-width: 1.8;
+}
+.latent_twins_publicationRoot,
+.latent_twins_publicationNode {
+  position: absolute;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  text-align: center;
+  transition:
+    transform .25s ease,
+    border-color .25s ease,
+    box-shadow .25s ease,
+    background .25s ease;
+}
+.latent_twins_publicationRoot {
+  width: 150px;
+  height: 150px;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 4px;
+  padding: 20px;
+  border: 5px solid white;
+  border-radius: 50%;
+  background: var(--blue);
+  color: white;
+  box-shadow: 0 12px 32px rgba(0, 40, 120, .18);
+}
+.latent_twins_publicationRoot small,
+.latent_twins_publicationNode small {
+  display: block;
+  color: inherit;
+  font-size: .62rem;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+.latent_twins_publicationRoot small {
+  color: var(--gold-soft);
+}
+.latent_twins_publicationRoot strong {
+  font-family: var(--serif);
+  font-size: 1.65rem;
+  line-height: 1;
+}
+.latent_twins_publicationRoot span,
+.latent_twins_publicationNode span {
+  font-size: .66rem;
+  font-weight: 600;
+}
+.latent_twins_publicationNode {
+  width: 142px;
+  min-height: 82px;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 3px;
+  padding: 12px 14px;
+  border: 1px solid rgba(0, 40, 120, .2);
+  border-radius: 5px;
+  background: rgba(255, 255, 255, .95);
+  color: var(--blue-deep);
+  box-shadow: 0 7px 20px rgba(17, 27, 45, .07);
+}
+.latent_twins_publicationNode strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1rem;
+  line-height: 1.08;
+}
+.latent_twins_publicationRoot:hover,
+.latent_twins_publicationNode:hover {
+  transform: translate(-50%, -50%) translateY(-3px);
+  box-shadow: 0 15px 34px rgba(6, 28, 70, .14);
+}
+.latent_twins_publicationRoot.latent_twins_publicationActive,
+.latent_twins_publicationNode.latent_twins_publicationActive {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px rgba(255, 184, 28, .2), 0 15px 34px rgba(6, 28, 70, .14);
+}
+.latent_twins_publicationDetail {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 42px;
+  border-left: 1px solid var(--line);
+  background: var(--paper);
+  animation: latent_twins_detailIn .35s ease both;
+}
+.latent_twins_detailEyebrow {
+  margin: 0 0 13px !important;
+  color: var(--blue) !important;
+  font-size: .7rem !important;
+  font-weight: 600;
+  letter-spacing: .11em;
+  text-transform: uppercase;
+}
+.latent_twins_publicationDetail h3 {
+  margin: 0 0 14px;
+  color: var(--blue-deep);
+  font-family: var(--serif);
+  font-size: 2rem;
+  line-height: 1.08;
+}
+.latent_twins_publicationDetail > p {
+  margin: 0 0 19px;
+  color: #48546a;
+  font-size: .94rem;
+}
+.latent_twins_publicationDetail .latent_twins_publicationAuthors {
+  margin-bottom: 24px;
+  color: var(--blue);
+  font-size: .75rem;
+  font-weight: 600;
+  line-height: 1.55;
+}
+.latent_twins_publicationDetail > a {
+  align-self: flex-start;
+  margin-top: 8px;
+  border-bottom: 1px solid var(--gold);
+  color: var(--blue);
+  font-size: .8rem;
+  font-weight: 600;
+}
+.latent_twins_people {
+  background: white;
+}
+.latent_twins_peopleGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+.latent_twins_person {
+  min-height: 142px;
+  padding: 28px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: white;
+}
+.latent_twins_person h3 {
+  margin: 0 0 10px;
+  font-family: var(--serif);
+  font-size: 1.18rem;
+  line-height: 1.2;
+}
+.latent_twins_person p {
+  margin: 0;
+  color: var(--muted);
+  font-size: .72rem;
+  line-height: 1.5;
+}
+.latent_twins_footer {
+  padding: 34px 0;
+  background: #071329;
+  color: #c4cede;
+}
+.latent_twins_footerInner {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 30px;
+  font-size: .72rem;
+}
+.latent_twins_footerInner > :last-child {
+  justify-self: end;
+}
+.latent_twins_footer .latent_twins_wordmark {
+  color: white;
+}
+.latent_twins_footer .latent_twins_wordmark span {
+  color: var(--gold);
+}
+@keyframes latent_twins_settleIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes latent_twins_detailIn {
+  from {
+    opacity: 0;
+    transform: translateX(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+@media (max-width: 980px) {
+  .latent_twins_heroGrid {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  .latent_twins_heroCopy {
+    max-width: 820px;
+  }
+  .latent_twins_conceptPanel {
+    max-width: 540px;
+  }
+  .latent_twins_publicationExplorer {
+    grid-template-columns: 1fr;
+  }
+  .latent_twins_publicationDetail {
+    min-height: 300px;
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+  .latent_twins_peopleGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 700px) {
+  .latent_twins_shell {
+    width: min(100% - 32px, 1180px);
+  }
+  .latent_twins_emoryBar span {
+    display: none;
+  }
+  .latent_twins_nav {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+    padding-block: 12px;
+  }
+  .latent_twins_nav nav {
+    width: 100%;
+    overflow-x: auto;
+    gap: 22px;
+    padding-bottom: 3px;
+  }
+  .latent_twins_heroGrid {
+    padding-block: 56px 66px;
+    gap: 48px;
+  }
+  .latent_twins_heroCopy h1 {
+    font-size: clamp(3.8rem, 19vw, 5.3rem);
+  }
+  .latent_twins_heroActions {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .latent_twins_manifestoGrid,
+  .latent_twins_sectionHeading {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .latent_twins_connections,
+  .latent_twins_papers,
+  .latent_twins_people {
+    padding: 78px 0;
+  }
+  .latent_twins_frontierContent {
+    min-height: 460px;
+    display: block;
+    padding: 36px 26px;
+  }
+  .latent_twins_frontierCount {
+    margin-bottom: 42px;
+  }
+  .latent_twins_frontierContent h3 {
+    font-size: 2.65rem;
+  }
+  .latent_twins_frontierControls {
+    grid-template-columns: 58px 1fr 58px;
+  }
+  .latent_twins_frontierDots {
+    gap: 8px;
+  }
+  .latent_twins_frontierDots button {
+    width: 7px;
+    height: 7px;
+  }
+  .latent_twins_frontierDots button.latent_twins_frontierDotActive {
+    width: 22px;
+  }
+  .latent_twins_publicationTree {
+    min-height: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 24px;
+  }
+  .latent_twins_publicationLines {
+    display: none;
+  }
+  .latent_twins_publicationRoot,
+  .latent_twins_publicationNode {
+    position: static;
+    width: 100%;
+    min-height: 84px;
+    transform: none;
+    border-radius: 4px;
+  }
+  .latent_twins_publicationRoot {
+    height: auto;
+    background: var(--blue);
+  }
+  .latent_twins_publicationRoot:hover,
+  .latent_twins_publicationNode:hover {
+    transform: translateY(-2px);
+  }
+  .latent_twins_publicationDetail {
+    padding: 34px 26px;
+  }
+  .latent_twins_peopleGrid {
+    grid-template-columns: 1fr;
+  }
+  .latent_twins_footerInner {
+    grid-template-columns: 1fr;
+  }
+  .latent_twins_footerInner > :last-child {
+    justify-self: start;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .latent_twins_page *,
+  .latent_twins_page *::before,
+  .latent_twins_page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+/* ../../..app/globals.css */
+:root {
+  --emory-blue: #002878;
+  --emory-blue-deep: #061c46;
+  --emory-blue-bright: #0c4da2;
+  --emory-gold: #ffb81c;
+  --emory-gold-soft: #ffd678;
+  --cream: #f7f5ef;
+  --paper: #fffefa;
+  --ink: #111b2d;
+  --muted: #5f6877;
+  --line: #d9d9d3;
+  --serif:
+    "Spectral",
+    Georgia,
+    "Times New Roman",
+    serif;
+  --sans:
+    "Work Sans",
+    Avenir,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+  --shell: 1180px;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 120px;
+}
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--emory-gold);
+  outline-offset: 4px;
+}
+img {
+  display: block;
+  max-width: 100%;
+}
+.shell {
+  width: min(var(--shell), calc(100% - 48px));
+  margin-inline: auto;
+}
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 100;
+  transform: translateY(-160%);
+  background: white;
+  color: var(--emory-blue);
+  padding: 10px 16px;
+  font-weight: 600;
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 254, 250, 0.96);
+  border-bottom: 1px solid rgba(0, 40, 120, 0.15);
+  backdrop-filter: blur(14px);
+}
+.emory-bar {
+  background: var(--emory-blue-deep);
+  color: white;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+.emory-bar .shell {
+  min-height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.emory-bar a {
+  color: var(--emory-gold-soft);
+  font-weight: 600;
+}
+.nav-shell {
+  min-height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+.wordmark {
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.wordmark span {
+  color: var(--emory-blue);
+}
+nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-size: 14px;
+  font-weight: 500;
+}
+nav > a,
+.nav-menu > a,
+.research-menu > summary {
+  padding: 9px 0;
+  border-bottom: 2px solid transparent;
+  transition: color 160ms ease, border-color 160ms ease;
+}
+.research-menu > summary {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 0 2px;
+  cursor: pointer;
+  list-style: none;
+}
+.research-menu > summary::-webkit-details-marker {
+  display: none;
+}
+.research-menu > summary::after {
+  width: 5px;
+  height: 5px;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  content: "";
+  transform: rotate(45deg);
+}
+nav > a:hover,
+.nav-menu:hover > a,
+.nav-menu:focus-within > a,
+.research-menu > summary:hover,
+.research-menu[open] > summary {
+  color: var(--emory-blue);
+  border-color: var(--emory-gold);
+}
+nav > a.active-nav,
+.nav-menu > a.active-nav {
+  color: var(--emory-blue);
+  border-color: var(--emory-gold);
+}
+.nav-menu {
+  position: relative;
+  padding-block: 9px;
+}
+.nav-submenu {
+  position: absolute;
+  top: calc(100% - 2px);
+  right: 0;
+  min-width: 178px;
+  display: grid;
+  gap: 2px;
+  padding: 8px;
+  border: 1px solid rgba(0, 40, 120, 0.15);
+  background: rgba(255, 254, 250, 0.98);
+  box-shadow: 0 18px 44px rgba(6, 28, 70, 0.12);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(6px);
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+.nav-menu:hover .nav-submenu,
+.nav-menu:focus-within .nav-submenu,
+.research-menu[open] .nav-submenu {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+.research-menu .nav-submenu {
+  left: 0;
+  right: auto;
+}
+.nav-submenu a {
+  padding: 8px 10px;
+  color: var(--ink);
+  font-size: 13px;
+}
+.nav-submenu a:hover,
+.nav-submenu a:focus-visible,
+.nav-submenu a.active-nav {
+  background: rgba(255, 184, 28, 0.16);
+  color: var(--emory-blue);
+}
+.hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 12% 90%,
+      rgba(255, 184, 28, 0.14),
+      transparent 28%),
+    linear-gradient(
+      135deg,
+      #fffefa 0%,
+      #f5f2e9 100%);
+}
+.hero::after {
+  content: "";
+  position: absolute;
+  right: -120px;
+  top: 0;
+  width: 43vw;
+  height: 100%;
+  background:
+    linear-gradient(
+      145deg,
+      rgba(0, 40, 120, 0.06),
+      transparent 58%);
+  clip-path: polygon(28% 0, 100% 0, 100% 100%, 0 100%);
+  pointer-events: none;
+}
+.hero-grid {
+  position: relative;
+  z-index: 1;
+  min-height: 360px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) 205px;
+  align-items: center;
+  gap: clamp(32px, 4vw, 52px);
+  padding-block: 18px 22px;
+}
+.kicker {
+  margin: 0 0 18px;
+  color: var(--emory-blue-bright);
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+}
+.kicker.light {
+  color: var(--emory-gold-soft);
+}
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+h1 {
+  margin-bottom: 18px;
+  font-family: var(--serif);
+  font-size: clamp(44px, 5vw, 62px);
+  line-height: 0.98;
+  letter-spacing: -0.045em;
+  font-weight: 600;
+}
+h1 em {
+  color: var(--emory-blue);
+  font-weight: 500;
+}
+.intro {
+  max-width: 650px;
+  margin-bottom: 20px;
+  color: #414b5c;
+  font-family: var(--serif);
+  font-size: clamp(17px, 1.55vw, 20px);
+  line-height: 1.42;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.button {
+  min-height: 50px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 12px 19px;
+  border: 1px solid var(--emory-blue);
+  font-size: 13px;
+  font-weight: 600;
+  transition:
+    transform 160ms ease,
+    background 160ms ease,
+    color 160ms ease;
+}
+.button:hover {
+  transform: translateY(-2px);
+}
+.button-primary {
+  background: var(--emory-blue);
+  color: white;
+}
+.button-primary:hover {
+  background: var(--emory-blue-deep);
+}
+.button-light {
+  background: transparent;
+  color: var(--emory-blue);
+}
+.button-light:hover {
+  background: white;
+}
+.button-gold {
+  border-color: var(--emory-gold);
+  background: var(--emory-gold);
+  color: var(--emory-blue-deep);
+}
+.button-gold:hover {
+  background: var(--emory-gold-soft);
+}
+.portrait-wrap {
+  position: relative;
+  width: 230px;
+  max-width: 100%;
+  justify-self: end;
+}
+.portrait-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--emory-blue);
+  padding: 9px;
+  border-radius: 50%;
+  box-shadow: 12px 12px 0 var(--emory-gold);
+}
+.portrait-frame::before {
+  content: "";
+  position: absolute;
+  inset: 12px -12px -12px 12px;
+  border: 1px solid rgba(0, 40, 120, 0.2);
+  border-radius: 50%;
+  z-index: -1;
+}
+.portrait-frame img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  transform: scale(1.08);
+  filter: saturate(0.9) contrast(1.03);
+}
+.portrait-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+.portrait-note strong {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 15px;
+  font-weight: 600;
+}
+.note-rule {
+  width: 34px;
+  height: 2px;
+  margin-top: 7px;
+  background: var(--emory-gold);
+}
+.latent-twins {
+  background: var(--emory-blue);
+  color: white;
+  padding: 68px 0;
+}
+.latent-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 80px;
+  align-items: end;
+}
+.latent-twins h2 {
+  margin: 0;
+  color: white;
+  font-family: var(--serif);
+  font-size: clamp(42px, 5vw, 65px);
+  line-height: 1;
+}
+.latent-copy > p {
+  max-width: 720px;
+  margin-bottom: 24px;
+  color: #dbe5fb;
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.5;
+}
+.latent-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  font-size: 13px;
+}
+.latent-actions a {
+  color: white;
+  font-weight: 600;
+  border-bottom: 1px solid var(--emory-gold);
+}
+.section {
+  padding: 106px 0;
+}
+.section-heading {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 0.65fr);
+  gap: 70px;
+  align-items: end;
+  margin-bottom: 54px;
+}
+.section-heading.compact {
+  grid-template-columns: 1fr;
+}
+.section-heading h2,
+.about h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(38px, 4.5vw, 58px);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+.section-heading > p {
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: 17px;
+}
+.research {
+  background: var(--paper);
+}
+.research-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 16px;
+}
+.research-card {
+  position: relative;
+  min-height: 350px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 30px;
+  border: 1px solid var(--line);
+  background-color: white;
+  isolation: isolate;
+  transition:
+    border-color 180ms ease,
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+.research-card-sciml {
+  --card-image: url(../research-sciml.jpg);
+  --card-image-position: 55% bottom;
+  --card-image-size: auto 138%;
+}
+.research-card-inverse {
+  --card-image: url(../research-inverse.jpg);
+  --card-image-position: 58% bottom;
+  --card-image-size: auto 138%;
+}
+.research-card-linear {
+  --card-image: url(../research-linear-algebra.jpg);
+  --card-image-position: center;
+  --card-image-size: cover;
+}
+.research-card::before,
+.research-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.research-card::before {
+  z-index: 0;
+  background-image: var(--card-image);
+  background-position: var(--card-image-position, center);
+  background-repeat: no-repeat;
+  background-size: var(--card-image-size, cover);
+  filter: saturate(1.7) contrast(1.28) brightness(0.92);
+}
+.research-card::after {
+  z-index: 1;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.08) 48%,
+      rgba(255, 255, 255, 0.72) 80%,
+      rgba(255, 255, 255, 0.94) 100%);
+}
+.research-card-sciml::after,
+.research-card-inverse::after {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0) 0%,
+      rgba(255, 255, 255, 0.04) 38%,
+      rgba(255, 255, 255, 0.78) 66%,
+      rgba(255, 255, 255, 0.97) 84%);
+}
+.research-card > * {
+  position: relative;
+  z-index: 2;
+}
+.research-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(0, 40, 120, 0.45);
+  box-shadow: 0 18px 44px rgba(6, 28, 70, 0.08);
+}
+.research-card.featured {
+  background-color: var(--cream);
+  border-top: 5px solid var(--emory-gold);
+}
+.card-topline {
+  margin-bottom: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.card-number,
+.card-page-status {
+  padding: 3px 7px;
+  border: 1px solid rgba(0, 40, 120, 0.12);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.78);
+}
+.card-number {
+  color: var(--emory-blue);
+  font-family: var(--serif);
+  font-size: 14px;
+  font-weight: 600;
+}
+.card-page-status {
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.research-card h3 {
+  margin-bottom: 12px;
+  font-family: var(--serif);
+  font-size: 28px;
+  line-height: 1.1;
+}
+.research-card p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.mini-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 20px;
+}
+.mini-tags span {
+  border: 1px solid rgba(0, 40, 120, 0.18);
+  border-radius: 999px;
+  padding: 4px 8px;
+  color: var(--emory-blue);
+  font-size: 10px;
+}
+.highlights {
+  background: var(--cream);
+}
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.highlights-grid article {
+  padding: 32px 34px;
+  border-right: 1px solid var(--line);
+}
+.highlights-grid article:first-child {
+  padding-left: 0;
+}
+.highlights-grid article:last-child {
+  padding-right: 0;
+  border-right: 0;
+}
+.highlight-year {
+  display: block;
+  margin-bottom: 28px;
+  color: var(--emory-blue);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+.highlights-grid h3 {
+  margin-bottom: 10px;
+  font-family: var(--serif);
+  font-size: 23px;
+  line-height: 1.2;
+}
+.highlights-grid p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.publications {
+  background: white;
+}
+.text-link {
+  justify-self: end;
+  margin-bottom: 8px;
+  color: var(--emory-blue);
+  border-bottom: 1px solid var(--emory-gold);
+  font-size: 13px;
+  font-weight: 600;
+}
+.publication-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--ink);
+}
+.publication-list li {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr) 60px;
+  gap: 22px;
+  align-items: start;
+  padding: 25px 0;
+  border-bottom: 1px solid var(--line);
+}
+.pub-index,
+.pub-year {
+  color: var(--emory-blue);
+  font-family: var(--serif);
+  font-size: 13px;
+  font-weight: 600;
+}
+.pub-year {
+  text-align: right;
+}
+.pub-authors,
+.pub-venue {
+  margin-bottom: 5px;
+  color: var(--muted);
+  font-size: 12px;
+}
+.pub-main h3 {
+  margin-bottom: 5px;
+  font-family: var(--serif);
+  font-size: 20px;
+  line-height: 1.35;
+  font-weight: 600;
+}
+.pub-main h3 a:hover {
+  color: var(--emory-blue);
+}
+.about {
+  color: white;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 40, 120, 0.97),
+      rgba(6, 28, 70, 0.99)),
+    var(--emory-blue);
+}
+.about .kicker {
+  color: var(--emory-gold-soft);
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 100px;
+}
+.about-copy {
+  color: #dbe5fb;
+  font-family: var(--serif);
+  font-size: 19px;
+}
+.about-copy p {
+  margin-bottom: 20px;
+}
+.about-quote {
+  margin: 34px 0 0;
+  padding: 24px 0 0 26px;
+  border-left: 2px solid var(--emory-gold);
+}
+.about-quote p {
+  margin-bottom: 8px;
+  color: white;
+  font-family: var(--serif);
+  font-size: clamp(25px, 3vw, 36px);
+  font-style: italic;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+.about-quote cite {
+  color: var(--emory-gold-soft);
+  font-family: var(--sans);
+  font-size: 11px;
+  font-style: normal;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.about-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px;
+  margin-top: 36px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 600;
+}
+.about-links a {
+  color: white;
+  border-bottom: 1px solid var(--emory-gold);
+}
+.sourdough-page {
+  --bread: #b35c1e;
+  --bread-deep: #71360f;
+  --herb: #2f6a4f;
+  background: var(--paper);
+}
+.sourdough-hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 18% 85%,
+      rgba(255, 184, 28, 0.2),
+      transparent 28%),
+    linear-gradient(
+      135deg,
+      #fffefa 0%,
+      #f5f2e9 100%);
+}
+.sourdough-hero::after {
+  content: "";
+  position: absolute;
+  inset: auto -140px 0 auto;
+  width: 46vw;
+  height: 100%;
+  background:
+    linear-gradient(
+      145deg,
+      rgba(0, 40, 120, 0.08),
+      transparent 64%);
+  clip-path: polygon(24% 0, 100% 0, 100% 100%, 0 100%);
+  pointer-events: none;
+}
+.sourdough-hero-grid {
+  position: relative;
+  z-index: 1;
+  min-height: 520px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(320px, 1.1fr);
+  align-items: center;
+  gap: clamp(34px, 5vw, 72px);
+  padding-block: 58px 64px;
+}
+.sourdough-copy h1 {
+  max-width: 620px;
+}
+.equation-title {
+  display: grid;
+  gap: 8px;
+  font-size: clamp(35px, 4.5vw, 58px);
+  line-height: 1.04;
+}
+.equation-line {
+  font-family: var(--serif);
+  font-weight: 600;
+}
+.equation-line sub {
+  font-size: 0.42em;
+}
+.equation-where {
+  color: var(--bread);
+  font-family: var(--serif);
+  font-size: clamp(20px, 2.2vw, 29px);
+  line-height: 1.25;
+}
+.formula-card {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 7px;
+  margin: 0 0 20px;
+  padding: 14px 18px;
+  border: 1px solid rgba(0, 40, 120, 0.18);
+  background: rgba(255, 255, 255, 0.82);
+  color: var(--emory-blue-deep);
+  font-family: var(--serif);
+  font-size: clamp(22px, 2.3vw, 31px);
+  line-height: 1.1;
+  box-shadow: 8px 8px 0 rgba(255, 184, 28, 0.34);
+}
+.formula-box {
+  border: 2px solid var(--emory-blue);
+  padding: 8px 13px 10px;
+}
+.formula-card sub {
+  font-size: 0.48em;
+}
+.sourdough-illustration {
+  margin: 0;
+  border: 1px solid rgba(0, 40, 120, 0.16);
+  background: white;
+  padding: 9px;
+  box-shadow: 16px 16px 0 var(--emory-gold);
+}
+.sourdough-illustration img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.sourdough-summary {
+  background: white;
+}
+.summary-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 0.85fr;
+  gap: 16px;
+}
+.summary-grid article {
+  padding: 30px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+}
+.summary-grid h2 {
+  margin-bottom: 18px;
+  font-family: var(--serif);
+  font-size: 28px;
+  line-height: 1.1;
+}
+.summary-grid h3 {
+  margin: 22px 0 10px;
+  color: var(--emory-blue);
+  font-family: var(--sans);
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.summary-grid ul {
+  margin: 0;
+  padding-left: 19px;
+}
+.summary-grid li {
+  margin-bottom: 9px;
+  color: #414b5c;
+}
+.summary-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-bottom: 20px;
+  border-radius: 50%;
+  background: var(--emory-blue);
+  color: white;
+  font-family: var(--serif);
+  font-weight: 600;
+}
+.inline-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 !important;
+  list-style: none;
+}
+.inline-list li {
+  margin: 0;
+  border: 1px solid rgba(47, 106, 79, 0.28);
+  border-radius: 999px;
+  padding: 5px 10px;
+  background: rgba(47, 106, 79, 0.08);
+  color: var(--herb);
+  font-size: 13px;
+  font-weight: 600;
+}
+.quick-method {
+  border-top: 5px solid var(--emory-gold) !important;
+}
+.quick-method p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-family: var(--serif);
+  font-size: 19px;
+  line-height: 1.45;
+}
+.recipe-section {
+  background: var(--cream);
+}
+.step-list {
+  display: grid;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.step-card {
+  display: grid;
+  grid-template-columns: minmax(160px, 0.28fr) minmax(0, 1fr);
+  gap: 24px;
+  padding: 26px;
+  border: 1px solid var(--line);
+  background: white;
+}
+.step-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+.step-heading span {
+  flex: 0 0 auto;
+  color: var(--bread);
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 600;
+}
+.step-heading h3 {
+  margin: 2px 0 0;
+  font-family: var(--serif);
+  font-size: clamp(24px, 2.2vw, 33px);
+  line-height: 1.05;
+}
+.instruction-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.instruction-panel {
+  padding: 19px 20px;
+  border-left: 5px solid;
+}
+.instruction-panel strong {
+  display: block;
+  margin-bottom: 11px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.instruction-panel p {
+  margin-bottom: 11px;
+  color: #354052;
+  font-size: 15px;
+}
+.instruction-panel p:last-child {
+  margin-bottom: 0;
+}
+.bake-list ul {
+  margin: -2px 0 0;
+  padding-left: 20px;
+}
+.bake-list li {
+  margin-bottom: 6px;
+  color: #354052;
+  font-size: 15px;
+}
+.do-panel {
+  border-color: var(--emory-blue);
+  background: rgba(0, 40, 120, 0.06);
+}
+.do-panel strong {
+  color: var(--emory-blue);
+}
+.tip-panel {
+  border-color: var(--emory-gold);
+  background: rgba(255, 184, 28, 0.15);
+}
+.tip-panel strong {
+  color: var(--bread-deep);
+}
+.philosophy {
+  color: white;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(0, 40, 120, 0.97),
+      rgba(6, 28, 70, 0.99)),
+    var(--emory-blue);
+}
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: clamp(42px, 7vw, 100px);
+}
+.philosophy h2 {
+  margin: 0;
+  color: white;
+  font-family: var(--serif);
+  font-size: clamp(38px, 4.5vw, 58px);
+  line-height: 1.08;
+  letter-spacing: -0.035em;
+}
+.philosophy-copy {
+  color: #dbe5fb;
+  font-family: var(--serif);
+  font-size: 19px;
+}
+.philosophy-mantra {
+  color: white;
+  font-size: clamp(23px, 2.6vw, 34px);
+  line-height: 1.24;
+}
+.formula-card-dark {
+  display: flex;
+  margin: 28px 0;
+  border-color: rgba(255, 255, 255, 0.24);
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  box-shadow: 8px 8px 0 rgba(255, 184, 28, 0.55);
+}
+.subject-line {
+  color: var(--emory-gold-soft);
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+footer {
+  padding-top: 76px;
+  background: #071329;
+  color: #c4cede;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 0.7fr;
+  gap: 70px;
+  padding-bottom: 70px;
+}
+.footer-wordmark {
+  display: inline-block;
+  color: white;
+  font-size: 28px;
+}
+.footer-wordmark span {
+  color: var(--emory-gold);
+}
+footer h2 {
+  margin-bottom: 16px;
+  color: white;
+  font-family: var(--serif);
+  font-size: 17px;
+}
+footer p,
+footer a {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+footer a:hover {
+  color: var(--emory-gold-soft);
+}
+.footer-bottom {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: #8692a8;
+  font-size: 11px;
+}
+@media (max-width: 900px) {
+  .nav-shell {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding-block: 14px;
+  }
+  nav {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 22px;
+    padding-bottom: 4px;
+  }
+  .nav-menu {
+    flex: 0 0 auto;
+  }
+  .hero-grid {
+    min-height: 340px;
+    grid-template-columns: minmax(0, 1fr) 210px;
+    gap: 28px;
+    padding-block: 20px 24px;
+  }
+  .portrait-wrap {
+    width: 210px;
+    justify-self: end;
+  }
+  .latent-grid,
+  .about-grid,
+  .philosophy-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .sourdough-hero-grid {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    padding-block: 42px 54px;
+  }
+  .summary-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .quick-method {
+    grid-column: 1 / -1;
+  }
+  .step-card {
+    grid-template-columns: 1fr;
+  }
+  .section-heading {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .text-link {
+    justify-self: start;
+  }
+  .research-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .research-card.featured {
+    grid-column: 1 / -1;
+  }
+  .highlights-grid {
+    grid-template-columns: 1fr;
+  }
+  .highlights-grid article,
+  .highlights-grid article:first-child,
+  .highlights-grid article:last-child {
+    padding: 28px 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .highlights-grid article:last-child {
+    border-bottom: 0;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .footer-grid > div:first-child {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 620px) {
+  .shell {
+    width: min(100% - 32px, var(--shell));
+  }
+  .emory-bar .shell {
+    min-height: 38px;
+    align-items: center;
+  }
+  .emory-bar span {
+    display: none;
+  }
+  .nav-shell {
+    min-height: auto;
+  }
+  nav {
+    font-size: 12px;
+  }
+  .hero-grid {
+    min-height: 330px;
+    grid-template-columns: minmax(0, 1fr) 150px;
+    gap: 18px;
+    padding-block: 18px 22px;
+  }
+  .portrait-wrap {
+    width: 150px;
+  }
+  h1 {
+    font-size: 48px;
+  }
+  .intro {
+    font-size: 18px;
+  }
+  .actions {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .button {
+    justify-content: space-between;
+  }
+  .portrait-note {
+    display: none;
+    margin-left: 0;
+  }
+  .latent-twins {
+    padding: 54px 0;
+  }
+  .section {
+    padding: 78px 0;
+  }
+  .research-grid {
+    grid-template-columns: 1fr;
+  }
+  .sourdough-hero::after {
+    display: none;
+  }
+  .sourdough-illustration {
+    box-shadow: 10px 10px 0 var(--emory-gold);
+  }
+  .summary-grid,
+  .instruction-grid {
+    grid-template-columns: 1fr;
+  }
+  .summary-grid article,
+  .step-card {
+    padding: 22px;
+  }
+  .formula-card {
+    width: 100%;
+    font-size: 22px;
+  }
+  .equation-title {
+    font-size: 36px;
+  }
+  .research-card.featured {
+    grid-column: auto;
+  }
+  .research-card {
+    min-height: 310px;
+  }
+  .publication-list li {
+    grid-template-columns: 34px minmax(0, 1fr);
+    gap: 12px;
+  }
+  .pub-year {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: end;
+  }
+  .pub-main {
+    grid-column: 2;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+  .footer-grid > div:first-child {
+    grid-column: auto;
+  }
+  .footer-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 18px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+</style>
+</head>
+<body>
+  <div id="site"><div class="latent_twins_page"><a class="latent_twins_skipLink" href="#main">Skip to main content</a><header class="latent_twins_header"><div class="latent_twins_emoryBar"><div class="latent_twins_shell"><a href="https://www.emory.edu/" target="_blank" rel="noreferrer">Emory University <span aria-hidden="true">↗</span></a><span>Department of Mathematics</span></div></div><div class="latent_twins_shell latent_twins_nav"><a class="latent_twins_wordmark" href="../../"><span>Matthias</span> Chung</a><nav aria-label="Latent Twins navigation"><a href="#idea">The idea</a><a href="#connections">Frontiers</a><a href="#papers">Papers</a><a href="#people">Research Group</a></nav></div></header><main id="main"><section class="latent_twins_hero" id="idea"><div class="latent_twins_shell latent_twins_heroGrid"><div class="latent_twins_heroCopy"><p class="latent_twins_kicker">A research program in scientific machine learning</p><h1>Latent <em>Twins</em></h1><p class="latent_twins_lede">Paired, compact representations of a scientific system—built to connect models and observations without discarding the structure that makes either meaningful.</p><div class="latent_twins_heroActions"><a class="latent_twins_primaryButton" href="#papers">Explore the publication family <span aria-hidden="true">↓</span></a><a class="latent_twins_paperLink" href="https://arxiv.org/abs/2608.27692" target="_blank" rel="noreferrer">Newest branch <span aria-hidden="true">↗</span></a></div></div><figure class="latent_twins_conceptPanel"><figcaption>Two views of the same system</figcaption><div class="latent_twins_conceptDiagram" role="img" aria-label="A model state and observed data are each encoded into their own compact representation. Learned forward and inverse maps connect those two representations. Decoding brings the result back into the original model or observation space."><div class="latent_twins_conceptPhysical"><div class="latent_twins_conceptField"></div><span>Model state</span></div><div class="latent_twins_conceptPhysical"><div class="latent_twins_conceptField latent_twins_conceptObservations"></div><span>Observed data</span></div><div class="latent_twins_conceptConversion"><span>↓ Encode</span><span>↑ Decode</span></div><div class="latent_twins_conceptConversion"><span>↓ Encode</span><span>↑ Decode</span></div><div class="latent_twins_conceptLatent"><div class="latent_twins_conceptCode"><i></i><i></i><i></i></div><strong>Latent model</strong><div class="latent_twins_conceptMapping"><span>Forward</span><i></i><i></i><span>Inverse</span></div><div class="latent_twins_conceptCode latent_twins_conceptDataCode"><i></i><i></i><i></i></div><strong>Latent data</strong></div></div></figure></div></section><section class="latent_twins_manifesto"><div class="latent_twins_shell latent_twins_manifestoGrid"><p class="latent_twins_kicker">The central question</p><blockquote>Can we learn the right coordinates for a scientific task—without losing the laws, geometry, and uncertainty that make the system meaningful?</blockquote></div></section><section class="latent_twins_connections" id="connections"><div class="latent_twins_shell"><div class="latent_twins_sectionHeading"><div><p class="latent_twins_kicker">Research frontiers</p><h2>Follow one connection at a time</h2></div><p>Move through the fields that meet in the Latent Twins framework. Each view keeps one question in focus.</p></div><div class="latent_twins_frontierExplorer"><article class="latent_twins_frontierContent" aria-live="polite"><p class="latent_twins_frontierCount">01<!-- --> / <!-- -->08</p><h3>Scientific machine learning</h3><p class="latent_twins_frontierDetail">Latent Twins places learned representations inside a scientific pipeline: the coordinates are compact, but the questions remain those of prediction, simulation, and inference.</p><ul><li>Operator learning</li><li>Physics-aware learning</li><li>Generalization</li><li>Data assimilation</li></ul></article><div class="latent_twins_frontierControls"><button type="button" aria-label="Previous research frontier">←</button><div class="latent_twins_frontierDots" aria-label="Choose a research frontier"><button type="button" class="latent_twins_frontierDotActive" aria-label="Scientific machine learning" aria-pressed="true"></button><button type="button" class="" aria-label="Inverse problems" aria-pressed="false"></button><button type="button" class="" aria-label="Physics and geometry" aria-pressed="false"></button><button type="button" class="" aria-label="Model reduction" aria-pressed="false"></button><button type="button" class="" aria-label="Uncertainty" aria-pressed="false"></button><button type="button" class="" aria-label="Scientific applications" aria-pressed="false"></button><button type="button" class="" aria-label="Dynamical systems" aria-pressed="false"></button><button type="button" class="" aria-label="Numerical linear algebra" aria-pressed="false"></button></div><button type="button" aria-label="Next research frontier">→</button></div></div></div></section><section class="latent_twins_papers" id="papers"><div class="latent_twins_shell"><div class="latent_twins_sectionHeading"><div><p class="latent_twins_kicker">Publication genealogy</p><h2>A growing family of work</h2></div><p>Select a branch to see how it develops the original paper, then follow the link to the work itself.</p></div><div class="latent_twins_publicationExplorer"><div class="latent_twins_publicationTree" role="group" aria-label="Latent Twins publication family tree"><svg class="latent_twins_publicationLines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><line class="" x1="50" y1="49" x2="16" y2="17"></line><line class="" x1="50" y1="49" x2="50" y2="17"></line><line class="" x1="50" y1="49" x2="84" y2="17"></line><line class="" x1="50" y1="49" x2="50" y2="83"></line><line class="" x1="50" y1="49" x2="84" y2="49"></line><line class="" x1="50" y1="49" x2="84" y2="83"></line><line class="" x1="50" y1="49" x2="16" y2="83"></line><line class="" x1="50" y1="49" x2="16" y2="49"></line></svg><button type="button" class="latent_twins_publicationRoot latent_twins_publicationActive" style="left:50%;top:49%" aria-pressed="true"><small>original</small><strong>Latent Twins</strong><span>2026</span></button><button type="button" class="latent_twins_publicationNode " style="left:16%;top:17%" aria-pressed="false"><small>Physical structure</small><strong>Physics-conforming</strong><span>2027</span></button><button type="button" class="latent_twins_publicationNode " style="left:50%;top:17%" aria-pressed="false"><small>Flexible sensor layouts</small><strong>Latent Twin Operator</strong><span>2026</span></button><button type="button" class="latent_twins_publicationNode " style="left:84%;top:17%" aria-pressed="false"><small>Stochastic dynamics</small><strong>Stochastic Latent Twins</strong><span>2026</span></button><button type="button" class="latent_twins_publicationNode " style="left:50%;top:83%" aria-pressed="false"><small>Uncertainty</small><strong>vsPAIR</strong><span>2026</span></button><button type="button" class="latent_twins_publicationNode " style="left:84%;top:49%" aria-pressed="false"><small>All-sky retrieval</small><strong>FORUM</strong><span>2026</span></button><button type="button" class="latent_twins_publicationNode " style="left:84%;top:83%" aria-pressed="false"><small>Clear-sky retrieval</small><strong>IASI</strong><span>2026</span></button><button type="button" class="latent_twins_publicationNode " style="left:16%;top:83%" aria-pressed="false"><small>Inconsistent observations</small><strong>Latent-space inference</strong><span>2026</span></button><button type="button" class="latent_twins_publicationNode " style="left:16%;top:49%" aria-pressed="false"><small>Decision-aware inversion</small><strong>Bayes risk</strong><span>2026</span></button></div><aside class="latent_twins_publicationDetail" aria-live="polite"><p class="latent_twins_detailEyebrow">Foundational framework<!-- --> · <!-- -->2026</p><h3>Latent Twins</h3><p class="latent_twins_publicationAuthors">Matthias Chung · Deepanshu Verma · Max Collins · Amit N. Subrahmanya · Varuni Katti Sastry · Vishwas Rao</p><p>Machine Learning: Science and Technology, 7(2), 025039 (2026)</p><p>The foundational paper introduces Latent Twins as a unifying framework for building hidden surrogates of mathematical systems in learned coordinates. Modeling, inversion, model reduction, and operator approximation become instances of the same principle: learn a compact representation together with the operator that acts on it.</p><a href="https://doi.org/10.1088/2632-2153/ae538e" target="_blank" rel="noreferrer">Read the paper</a></aside></div></div></section><section class="latent_twins_people" id="people"><div class="latent_twins_shell"><div class="latent_twins_sectionHeading"><h2>Latent Twins Research Group</h2></div><div class="latent_twins_peopleGrid"><article class="latent_twins_person"><h3>Deepanshu Verma</h3><p>Latent Twins · Physics-conforming · Latent Twin Operator · Stochastic Latent Twins</p></article><article class="latent_twins_person"><h3>Jack Michael Solomon</h3><p>Stochastic Latent Twins · vsPAIR</p></article><article class="latent_twins_person"><h3>Riley Chen</h3><p>Latent Twin Operator</p></article><article class="latent_twins_person"><h3>Yutong Bu</h3><p>Physics-conforming</p></article></div></div></section></main><footer class="latent_twins_footer"><div class="latent_twins_shell latent_twins_footerInner"><a class="latent_twins_wordmark" href="../../"><span>Matthias</span> Chung</a><span>Latent Twins</span><a href="mailto:matthias.chung@emory.edu">matthias.chung@emory.edu</a></div></footer></div></div>
+  <script defer src="interactive.js"></script>
+</body>
+</html>
