@@ -1,5 +1,24 @@
 [
   {
+    "id": "bio-mitosis",
+    "subject": "Biology",
+    "title": "Mitosis & the Cell Cycle",
+    "subtitle": "Guided reading • chromosomes, PMAT & cytokinesis",
+    "detail": "Mitosis, chromosome structures, cell-cycle phases (G₁, S, G₂), four mitotic stages, cytokinesis, and checkpoints/cancer. Includes phase diagrams.",
+    "date": "2026-12-06",
+    "length": "73 questions",
+    "tags": [
+      "Cell cycle",
+      "PMAT",
+      "Mitosis",
+      "Cytokinesis",
+      "Diagrams"
+    ],
+    "filename": "biology_mitosis_cell_cycle_quiz.html",
+    "icon": "leaf",
+    "time": "15–40 min"
+  },
+  {
     "id": "theo-service",
     "subject": "Theology",
     "title": "Holy Orders, Matrimony & Sacramentals",
