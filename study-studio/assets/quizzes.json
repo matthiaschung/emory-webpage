@@ -1,5 +1,24 @@
 [
   {
+    "id": "english-grammar-ch6-7",
+    "subject": "English",
+    "title": "Grammar & Punctuation · Chapters 6–7",
+    "subtitle": "Complete sentences, quotations and punctuation practice",
+    "detail": "Sentence fragments, missing subjects and verbs, fused sentences, comma splices, direct and indirect quotations, italics and titles, hyphens, colons, dashes and ellipses. Includes original correction challenges.",
+    "date": "2026-12-10",
+    "length": "114 questions",
+    "tags": [
+      "Grammar",
+      "Sentence fragments",
+      "Run-ons",
+      "Quotation marks",
+      "Punctuation"
+    ],
+    "filename": "grade9_grammar_punctuation_quiz.html",
+    "icon": "book",
+    "time": "15–60 min"
+  },
+  {
     "id": "bio-mitosis",
     "subject": "Biology",
     "title": "Mitosis & the Cell Cycle",
