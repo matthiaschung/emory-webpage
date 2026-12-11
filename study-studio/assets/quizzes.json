@@ -1,5 +1,23 @@
 [
   {
+    "id": "english-grammar-practice-ii",
+    "subject": "English",
+    "title": "Grammar & Punctuation · Practice II",
+    "subtitle": "Fresh Chapters 6–7 review · original questions",
+    "detail": "Additional practice on complete sentences, fragments, run-ons, quotation marks, titles, hyphens, colons, dashes, and ellipses. Includes 22 sentence rewriting challenges.",
+    "date": "2026-12-11",
+    "length": "86 questions",
+    "tags": [
+      "Grammar",
+      "Chapters 6–7",
+      "Sentence editing",
+      "Punctuation"
+    ],
+    "filename": "grade9_grammar_punctuation_practice_2.html",
+    "icon": "book",
+    "time": "15–55 min"
+  },
+  {
     "id": "english-grammar-ch6-7",
     "subject": "English",
     "title": "Grammar & Punctuation · Chapters 6–7",
