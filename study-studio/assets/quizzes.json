@@ -1,5 +1,24 @@
 [
   {
+    "id": "english-final-fall26",
+    "subject": "English",
+    "title": "English I · Fall 2026 Final Review",
+    "subtitle": "MLA, literary elements, Fahrenheit 451 & short stories",
+    "detail": "Original multiple-choice practice based on the teacher’s final-exam study guide: MLA essays, elements of fiction, Fahrenheit 451, five short stories, literary devices, motifs, themes, and connections. Links to vocabulary practice.",
+    "date": "2026-12-12",
+    "length": "114 questions",
+    "tags": [
+      "English Final",
+      "MLA",
+      "Literature",
+      "Fahrenheit 451",
+      "Short stories"
+    ],
+    "filename": "grade9_english_final_exam_review.html",
+    "icon": "book",
+    "time": "15–75 min"
+  },
+  {
     "id": "english-grammar-practice-ii",
     "subject": "English",
     "title": "Grammar & Punctuation · Practice II",
