@@ -1,5 +1,26 @@
 [
   {
+    "id": "spanish-practice-ii",
+    "subject": "Spanish",
+    "title": "Spanish I · Senderos Practice II",
+    "subtitle": "Translations, sentences, articles, verbs, ser & numbers",
+    "detail": "Another way to practice all 393 entries from the ten-page Fall Final review: Spanish and English translations, contextual sentences, articles, adjective agreement, infinitives, ser, and numbers 0–31. Tracks word mastery.",
+    "date": "2026-12-13",
+    "length": "393 words + contextual practice",
+    "tags": [
+      "Senderos",
+      "Spanish 1",
+      "Vocabulary",
+      "Sentences",
+      "SER",
+      "Family",
+      "Numbers"
+    ],
+    "filename": "spanish1_senderos_practice_2.html",
+    "icon": "languages",
+    "time": "10–60 min"
+  },
+  {
     "id": "english-final-fall26",
     "subject": "English",
     "title": "English I · Fall 2026 Final Review",
