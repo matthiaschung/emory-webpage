@@ -1,5 +1,25 @@
 [
   {
+    "id": "bio-cells-biochem",
+    "subject": "Biology",
+    "title": "Cells & Biochemistry · Science Review",
+    "subtitle": "Cell theory, biomolecules, membranes & energy",
+    "detail": "Grade 9 science final review from handwritten study notes: cell scientists, organelles, polarity, chemical functional groups, lipids and proteins, osmosis, photosynthesis, ATP, and respiration.",
+    "date": "2026-12-13",
+    "length": "82 questions",
+    "tags": [
+      "Science Final",
+      "Cell Theory",
+      "Biochemistry",
+      "Water",
+      "Photosynthesis",
+      "Respiration"
+    ],
+    "filename": "grade9_science_cells_biochemistry_review.html",
+    "icon": "leaf",
+    "time": "15–45 min"
+  },
+  {
     "id": "spanish-practice-ii",
     "subject": "Spanish",
     "title": "Spanish I · Senderos Practice II",
