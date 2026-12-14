@@ -1,5 +1,27 @@
 [
   {
+    "id": "bio-fall-cpa-2026",
+    "subject": "Biology",
+    "title": "Biology CPA · Fall Exam Review",
+    "subtitle": "Scientific method, chemistry, cells, energy & cell division",
+    "detail": "Full Grade 9 Biology CPA fall-exam practice from all ten scanned review pages: characteristics of life, experiments, atoms and water, macromolecules and enzymes, organelles, membrane transport, photosynthesis, cellular respiration, mitosis and diagrams.",
+    "date": "2026-12-14",
+    "length": "205 questions",
+    "tags": [
+      "Biology Final",
+      "Scientific Method",
+      "Chemistry of Life",
+      "Organelles",
+      "Cell Membranes",
+      "Photosynthesis",
+      "Cellular Respiration",
+      "Mitosis"
+    ],
+    "filename": "grade9_biology_cpa_fall_exam_review.html",
+    "icon": "leaf",
+    "time": "20–90 min"
+  },
+  {
     "id": "theo-comprehensive-2026",
     "subject": "Theology",
     "title": "Catholic Theology · Comprehensive Final Review",
