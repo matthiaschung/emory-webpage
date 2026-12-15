@@ -1,5 +1,30 @@
 [
   {
+    "id": "english-short-stories-dec2026",
+    "subject": "English",
+    "title": "English I · Short Stories & Literary Analysis",
+    "subtitle": "Five assigned stories · characters, symbols, themes & conflicts",
+    "detail": "New separate Grade 9 English quiz based on seven pages of handwritten notes. Covers short-story elements and The Scarlet Ibis, Lamb to the Slaughter, The Most Dangerous Game, The Lottery, and The Cask of Amontillado. Includes multiple choice, fill-in-the-blank, written analysis with model answers, study/exam mode, progress categories, and retry missed.",
+    "date": "2026-12-15",
+    "length": "117 activities",
+    "tags": [
+      "English",
+      "Short Stories",
+      "Literary Analysis",
+      "Theme",
+      "Symbolism",
+      "Conflict",
+      "The Scarlet Ibis",
+      "Lamb to the Slaughter",
+      "The Most Dangerous Game",
+      "The Lottery",
+      "The Cask of Amontillado"
+    ],
+    "filename": "grade9_english_short_stories_literary_analysis.html",
+    "icon": "book-open",
+    "time": "10–60 min"
+  },
+  {
     "id": "english-literary-devices-2026",
     "subject": "English",
     "title": "Common Literary Devices · Practice & Writing",
