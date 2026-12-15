@@ -1,7 +1,7 @@
 STUDY STUDIO — Grade 9 Quiz Library
 ===================================
 
-This package contains all 20 HTML quizzes across 6 subjects:
+This package contains all 21 HTML quizzes across 6 subjects:
 Biology, Geometry, Theology, English, Spanish, and Health & Wellness.
 The latest addition is Theology Unit 4: Introduction to the Sacraments
 (102 questions from three photographed lecture-note pages).
