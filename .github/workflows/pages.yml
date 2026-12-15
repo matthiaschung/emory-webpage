@@ -62,6 +62,9 @@ jobs:
           echo "The Pages artifact did not become available."
           exit 1
 
+      - name: Allow artifact metadata to settle
+        run: sleep 30
+
       - name: Publish website
         id: deployment
         uses: actions/deploy-pages@v4
